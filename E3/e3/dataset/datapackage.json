@@ -1,9 +1,9 @@
 {
   "name": "ocmc-comercio-menor-colima",
   "title": "Observatorio del Comercio al por Menor en Colima — dataset curado",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "created": "2026-12-02",
-  "homepage": "https://github.com/XFNeons/E0",
+  "homepage": "https://github.com/XFNeons/observatorio-comercio-colima",
   "description": "Series mensuales del comercio al por menor en Colima y estados vecinos, factores macroeconómicos y estructura espacial del comercio (DENUE), limpios, validados y con linaje hasta los datos crudos. Fecha de corte: 2026-12-02",
   "licenses": [
     {

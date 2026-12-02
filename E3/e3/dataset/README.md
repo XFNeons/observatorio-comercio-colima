@@ -1,6 +1,6 @@
 # Observatorio del Comercio al por Menor en Colima — dataset curado
 
-**Versión 1.0.0** · Fecha de corte de los datos: **2026-12-02** · Licencia: **CC BY 4.0** · Repositorio: https://github.com/XFNeons/E0
+**Versión 1.0.1** · Fecha de corte de los datos: **2026-12-02** · Licencia: **CC BY 4.0** · Repositorio: https://github.com/XFNeons/observatorio-comercio-colima
 
 Datos limpios, validados y trazables sobre el comercio al por menor en Colima, México: series mensuales
 de la EMEC (INEGI) con factores macroeconómicos (INPC, TIIE, tipo de cambio) y la estructura espacial

@@ -2,10 +2,10 @@ cff-version: 1.2.0
 message: "Si usas este dataset, cítalo así. Cita también a INEGI y Banco de México como fuentes."
 type: dataset
 title: "Observatorio del Comercio al por Menor en Colima — dataset curado"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-02"
 license: CC-BY-4.0
-repository-code: "https://github.com/XFNeons/E0"
+repository-code: "https://github.com/XFNeons/observatorio-comercio-colima"
 authors:
   - family-names: "García Morales"
     given-names: "Andrik Huemanc"

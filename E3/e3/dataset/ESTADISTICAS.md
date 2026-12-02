@@ -1,4 +1,4 @@
-# Estadísticas del dataset v1.0.0
+# Estadísticas del dataset v1.0.1
 
 Generado automáticamente el 2026-12-02. Fecha de corte: 2026-12-02.
 

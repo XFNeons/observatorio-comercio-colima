@@ -50,38 +50,50 @@ def asignar_id_registro(plata: pd.DataFrame) -> pd.DataFrame:
     return plata
 
 
+def _restar_meses(fechas: pd.Series, meses: pd.Series) -> pd.Series:
+    """fecha (día 1) - n meses, vectorizado. Sustituye a DateOffset por fila (optimización E3)."""
+    m = fechas.dt.year * 12 + fechas.dt.month - 1 - meses
+    return pd.to_datetime(pd.DataFrame({"year": m // 12, "month": m % 12 + 1, "day": 1})).astype("datetime64[ns]")
+
+
+def _ids(tabla: pd.Series, fecha: pd.Series, entidad: pd.Series) -> pd.Series:
+    """id_estable calculado una sola vez por combinación única (optimización E3)."""
+    llaves = pd.DataFrame({"t": tabla, "f": fecha.dt.strftime("%Y-%m-%d"), "e": entidad})
+    unicas = llaves.drop_duplicates()
+    unicas["id"] = [id_estable(t, f, e) for t, f, e in unicas.itertuples(index=False)]
+    return llaves.merge(unicas, on=["t", "f", "e"], how="left")["id"].set_axis(tabla.index)
+
+
+COLUMNAS_CELDA = ["tabla", "fecha", "entidad", "columna_oro", "col_ancho", "fecha_fuente", "transformacion"]
+
+
 def _celdas_colima(panel: pd.DataFrame) -> pd.DataFrame:
-    filas = []
-    for fecha in panel["fecha"]:
-        for col_oro, (fuentes, transf) in DICCIONARIO_COLIMA.items():
-            if col_oro not in panel.columns:
-                continue
-            for col_ancho, rezago in fuentes:
-                filas.append({"tabla": "panel_colima_mensual", "fecha": fecha, "entidad": "Colima",
-                              "columna_oro": col_oro, "col_ancho": col_ancho,
-                              "fecha_fuente": fecha - pd.DateOffset(months=rezago),
-                              "transformacion": transf})
-    return pd.DataFrame(filas)
+    reglas = pd.DataFrame([(c, col, rez, tr) for c, (fuentes, tr) in DICCIONARIO_COLIMA.items()
+                           if c in panel.columns for col, rez in fuentes],
+                          columns=["columna_oro", "col_ancho", "rezago", "transformacion"])
+    celdas = pd.DataFrame({"fecha": pd.to_datetime(panel["fecha"]).astype("datetime64[ns]").to_numpy()}).merge(reglas, how="cross")
+    celdas["fecha_fuente"] = _restar_meses(celdas["fecha"], celdas["rezago"])
+    celdas["tabla"], celdas["entidad"] = "panel_colima_mensual", "Colima"
+    return celdas[COLUMNAS_CELDA]
 
 
 def _celdas_entidades(panel: pd.DataFrame) -> pd.DataFrame:
     sufijo = {"Colima": "colima", "Jalisco": "jalisco", "Michoacán": "michoacan", "Nayarit": "nayarit"}
-    filas = []
-    for _, r in panel.iterrows():
-        suf = sufijo.get(r["entidad"], "")
-        mapa = {"ingresos": [(f"ingresos_{suf}", 0)],
-                "personal": [(f"personal_{suf}", 0)],
-                "remuneraciones": [(f"remuneraciones_{suf}", 0)],
-                "ingresos_crec_anual": [(f"ingresos_{suf}", 0), (f"ingresos_{suf}", 12)]}
-        for col_oro, fuentes in mapa.items():
-            if col_oro not in panel.columns or pd.isna(r.get(col_oro)):
-                continue
-            for col_ancho, rezago in fuentes:
-                filas.append({"tabla": "panel_entidades", "fecha": r["fecha"], "entidad": r["entidad"],
-                              "columna_oro": col_oro, "col_ancho": col_ancho,
-                              "fecha_fuente": r["fecha"] - pd.DateOffset(months=rezago),
-                              "transformacion": "limpieza" if rezago == 0 else "crecimiento anual"})
-    return pd.DataFrame(filas)
+    reglas = pd.DataFrame([("ingresos", "ingresos", 0, "limpieza"), ("personal", "personal", 0, "limpieza"),
+                           ("remuneraciones", "remuneraciones", 0, "limpieza"),
+                           ("ingresos_crec_anual", "ingresos", 0, "crecimiento anual"),
+                           ("ingresos_crec_anual", "ingresos", 12, "crecimiento anual")],
+                          columns=["columna_oro", "variable", "rezago", "transformacion"])
+    reglas = reglas[reglas["columna_oro"].isin(panel.columns)]
+    presentes = (panel[["fecha", "entidad", *reglas["columna_oro"].unique()]]
+                 .melt(id_vars=["fecha", "entidad"], var_name="columna_oro", value_name="v")
+                 .dropna(subset=["v"]))
+    celdas = presentes.merge(reglas, on="columna_oro")
+    celdas["fecha"] = pd.to_datetime(celdas["fecha"]).astype("datetime64[ns]")
+    celdas["col_ancho"] = celdas["variable"] + "_" + celdas["entidad"].map(sufijo).fillna("")
+    celdas["fecha_fuente"] = _restar_meses(celdas["fecha"], celdas["rezago"])
+    celdas["tabla"] = "panel_entidades"
+    return celdas[COLUMNAS_CELDA]
 
 
 def _vecinos_observados(plata: pd.DataFrame, llaves: pd.DataFrame) -> pd.DataFrame:
@@ -137,8 +149,7 @@ def construir_linaje(tablas: dict[str, pd.DataFrame], plata: pd.DataFrame, metod
     imputada = ~celdas["metodo"].fillna("").isin(["observado", ""])
     celdas.loc[~imputada, ["vecino_anterior", "vecino_posterior"]] = None
 
-    celdas["id_fila_oro"] = [id_estable(t, f.date(), e) for t, f, e in
-                             zip(celdas["tabla"], celdas["fecha"], celdas["entidad"])]
+    celdas["id_fila_oro"] = _ids(celdas["tabla"], celdas["fecha"], celdas["entidad"])
     celdas["ruta_bronce"] = celdas["ruta_bronce"].where(celdas["ruta_bronce"].fillna("").eq(""),
                                                         prefijo + celdas["ruta_bronce"].fillna(""))
     columnas = ["tabla", "id_fila_oro", "fecha", "entidad", "columna_oro", "transformacion", "fecha_fuente",
@@ -160,8 +171,8 @@ def construir_linaje(tablas: dict[str, pd.DataFrame], plata: pd.DataFrame, metod
         llaves = ["fecha", "entidad"]
         t = tabla.drop(columns=[c for c in ["id_fila_oro", "fecha_ingesta", "archivos_bronce"] if c in tabla])
         t = t.merge(r, on=llaves, how="left")
-        t["id_fila_oro"] = t["id_fila_oro"].fillna(pd.Series(
-            [id_estable(nombre, f.date(), e) for f, e in zip(t["fecha"], t["entidad"])], index=t.index))
+        t["id_fila_oro"] = t["id_fila_oro"].fillna(
+            _ids(pd.Series(nombre, index=t.index), pd.to_datetime(t["fecha"]), t["entidad"]))
         salida[nombre] = t[["id_fila_oro", "fecha_ingesta", "archivos_bronce"] +
                            [c for c in t.columns if c not in ("id_fila_oro", "fecha_ingesta", "archivos_bronce")]]
     return salida, celdas

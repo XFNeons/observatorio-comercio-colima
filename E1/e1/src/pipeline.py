@@ -7,6 +7,7 @@ Uso (desde E1/e1/):
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import logging
 import sys
@@ -132,12 +133,38 @@ def construir_oro(limpio: pd.DataFrame) -> tuple[dict[str, pd.DataFrame], dict]:
             "panel_entidades": panel_entidades}, info
 
 
-def correr(bronce: Path | None = None, salida: Path | None = None) -> dict:
+def huella_entrada(dir_bronce: Path) -> str:
+    """SHA-256 del contenido de Bronce (INEGI y Banxico) y del código del pipeline.
+    Si no cambió ninguno, las salidas serían idénticas: no hace falta recalcular (optimización E3)."""
+    h = hashlib.sha256()
+    for f in sorted([*dir_bronce.glob("inegi/*/*.json"), *dir_bronce.glob("banxico/*/*.json")]):
+        h.update(f.relative_to(dir_bronce).as_posix().encode())
+        h.update(hashlib.sha256(f.read_bytes()).digest())
+    for f in sorted(Path(__file__).parent.glob("*.py")):
+        h.update(f.read_bytes())
+    return h.hexdigest()
+
+
+def correr(bronce: Path | None = None, salida: Path | None = None, forzar: bool = False) -> dict:
     r = config.rutas(bronce, salida).crear()
     log.info("Bronce: %s", r.bronce)
 
+    huella = huella_entrada(r.bronce)
+    archivo_huella, archivo_reporte = r.reportes / "huella_entrada.txt", r.reportes / "reporte_calidad.json"
+    if (not forzar and archivo_huella.exists() and archivo_reporte.exists()
+            and archivo_huella.read_text().strip() == huella):
+        log.info("Bronce y código sin cambios desde la última corrida: se reutilizan Plata y Oro")
+        reporte = json.loads(archivo_reporte.read_text(encoding="utf-8"))
+        reporte["reutilizado_de_cache"] = True
+        return reporte
+
     largo, integ = integrar(r.bronce)
     integ["conflictos"].to_csv(r.reportes / "conflictos_revision.csv", index=False)
+    if len(integ["archivos_invalidos"]):
+        destino = r.cuarentena / "archivos_bronce_invalidos.csv"
+        integ["archivos_invalidos"].assign(corrida_utc=pd.Timestamp.now(tz="UTC").isoformat()).to_csv(
+            destino, mode="a", header=not destino.exists(), index=False)
+        log.warning("%d archivos Bronce ilegibles enviados a cuarentena", len(integ["archivos_invalidos"]))
 
     validos, cuarentena, puerta = aplicar_puerta(largo, r)
     log.info("Puerta de Calidad: %d válidos, %d a cuarentena", puerta["registros_validos"],
@@ -185,8 +212,8 @@ def correr(bronce: Path | None = None, salida: Path | None = None) -> dict:
             "archivos_con_problema": int(len(problemas)),
         },
     }
-    (r.reportes / "reporte_calidad.json").write_text(
-        json.dumps(reporte, indent=2, ensure_ascii=False, default=str), encoding="utf-8")
+    archivo_reporte.write_text(json.dumps(reporte, indent=2, ensure_ascii=False, default=str), encoding="utf-8")
+    archivo_huella.write_text(huella)
     log.info("Oro: %s", ", ".join(f"{k} ({len(v)} filas)" for k, v in tablas.items()))
     return reporte
 
@@ -195,6 +222,7 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--demo", action="store_true", help="Usar Bronce sintética (no son datos reales)")
     ap.add_argument("--bronce", type=Path, help="Carpeta Bronce alternativa")
+    ap.add_argument("--forzar", action="store_true", help="Recalcular aunque Bronce y código no hayan cambiado")
     args = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     try:
@@ -203,7 +231,7 @@ def main(argv: list[str] | None = None) -> int:
             with tempfile.TemporaryDirectory() as tmp:
                 correr(generar(Path(tmp)), config.PAQUETE / "data_demo")
         else:
-            correr(args.bronce)
+            correr(args.bronce, forzar=args.forzar)
     except PuertaCerrada as e:
         log.error("%s", e)
         return 2

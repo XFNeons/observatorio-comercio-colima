@@ -50,23 +50,49 @@ LECTORES = {"inegi": _filas_inegi, "banxico": _filas_banxico}
 
 
 def leer_bronce(dir_bronce: Path) -> pd.DataFrame:
-    """Lee TODAS las capturas crudas de Bronce a un formato largo, todavía como texto."""
-    registros = []
+    """Lee TODAS las capturas crudas de Bronce a un formato largo, todavía como texto.
+
+    Optimización E3:
+      * se acumulan listas por columna y se crea UN solo DataFrame al final (antes: un dict por
+        registro, que ocupa mucha más memoria);
+      * las columnas que se repiten por archivo se guardan como 'category';
+      * un archivo corrupto (JSON inválido, vacío o con estructura inesperada) ya no detiene la
+        corrida: se registra en df.attrs["archivos_invalidos"] con su motivo y se sigue con los demás.
+    """
+    col = {c: [] for c in ["serie", "fuente", "periodo_crudo", "valor_crudo", "captura", "archivo",
+                           "ruta_bronce", "sha256_bronce"]}
+    invalidos = []
     for fuente, lector in LECTORES.items():
         for archivo in sorted((dir_bronce / fuente).glob("*/*.json")):
-            serie = archivo.parent.name
-            crudo = archivo.read_bytes()
-            payload = json.loads(crudo)
             ruta = archivo.relative_to(dir_bronce).as_posix()
-            huella = hashlib.sha256(crudo).hexdigest()
-            captura = _fecha_captura(archivo)
-            for periodo, valor in lector(payload):
-                registros.append({"serie": serie, "fuente": fuente, "periodo_crudo": periodo,
-                                  "valor_crudo": None if valor is None else str(valor),
-                                  "captura": captura, "archivo": archivo.name, "ruta_bronce": ruta,
-                                  "sha256_bronce": huella, "id_bronce": f"{ruta}#{periodo}"})
-    return pd.DataFrame(registros, columns=["serie", "fuente", "periodo_crudo", "valor_crudo",
-                                            *COLUMNAS_LINAJE])
+            try:
+                crudo = archivo.read_bytes()
+                payload = json.loads(crudo)
+                if not isinstance(payload, dict):
+                    raise ValueError("la raíz del JSON no es un objeto")
+                filas = lector(payload)
+            except (ValueError, UnicodeDecodeError, AttributeError, IndexError, TypeError) as e:
+                invalidos.append({"ruta_bronce": ruta, "fuente": fuente, "serie": archivo.parent.name,
+                                  "motivo": f"archivo Bronce ilegible: {type(e).__name__}: {e}"[:200]})
+                continue
+            if not filas:
+                invalidos.append({"ruta_bronce": ruta, "fuente": fuente, "serie": archivo.parent.name,
+                                  "motivo": "archivo Bronce sin observaciones"})
+                continue
+            n = len(filas)
+            col["periodo_crudo"].extend(p for p, _ in filas)
+            col["valor_crudo"].extend(None if v is None else str(v) for _, v in filas)
+            for c, v in (("serie", archivo.parent.name), ("fuente", fuente), ("captura", _fecha_captura(archivo)),
+                         ("archivo", archivo.name), ("ruta_bronce", ruta),
+                         ("sha256_bronce", hashlib.sha256(crudo).hexdigest())):
+                col[c].extend([v] * n)
+    df = pd.DataFrame(col)
+    for c in ["serie", "fuente", "archivo", "ruta_bronce", "sha256_bronce"]:
+        df[c] = df[c].astype("category")
+    df["id_bronce"] = df["ruta_bronce"].astype(str) + "#" + df["periodo_crudo"].astype(str)
+    df = df[["serie", "fuente", "periodo_crudo", "valor_crudo", *COLUMNAS_LINAJE]]
+    df.attrs["archivos_invalidos"] = invalidos
+    return df
 
 
 # ------------------------------------------------------------------ tipado
@@ -104,15 +130,20 @@ def tipar(crudo: pd.DataFrame) -> pd.DataFrame:
 # ------------------------------------------------------------------ resolución de conflictos
 def resolver_revisiones(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
     """Para cada (serie, fecha) conserva la captura más reciente. Devuelve también la tabla
-    de conflictos (mismo periodo con valores distintos entre capturas) para documentarlos."""
+    de conflictos (mismo periodo con valores distintos entre capturas) para documentarlos.
+    Optimización E3: el texto de conflictos se arma solo para las llaves en conflicto."""
     df = df.sort_values(["serie", "periodo_crudo", "captura"])
     llave = ["serie", "periodo_crudo"]
-    distintos = df.groupby(llave)["valor_crudo"].transform("nunique") > 1
-    conflictos = (df[distintos]
-                  .groupby(llave)
-                  .agg(valores=("valor_crudo", lambda s: " -> ".join(map(str, s))),
-                       capturas=("captura", "count"))
-                  .reset_index())
+    n = df.groupby(llave, sort=False)["valor_crudo"].nunique()
+    en_conflicto = n[n > 1].index
+    if len(en_conflicto):
+        sub = df.set_index(llave).loc[en_conflicto].reset_index()
+        conflictos = (sub.groupby(llave, sort=True)
+                      .agg(valores=("valor_crudo", lambda s: " -> ".join(map(str, s))),
+                           capturas=("captura", "count"))
+                      .reset_index())
+    else:
+        conflictos = pd.DataFrame(columns=[*llave, "valores", "capturas"])
     ultimo = df.drop_duplicates(subset=llave, keep="last")
     return ultimo, conflictos
 
@@ -178,10 +209,12 @@ def completar_calendario(df: pd.DataFrame) -> pd.DataFrame:
 def integrar(dir_bronce: Path) -> tuple[pd.DataFrame, dict]:
     """Bronce -> tabla larga unificada, lista para la Puerta de Calidad."""
     crudo = leer_bronce(dir_bronce)
-    if crudo.empty:
+    if crudo.empty and not crudo.attrs.get("archivos_invalidos"):
         raise FileNotFoundError(f"No hay capturas en {dir_bronce}. Corre primero el extractor de E0 "
                                 "o usa --demo.")
     tipado = tipar(crudo)
+    for c in ["serie", "fuente", "archivo", "ruta_bronce", "sha256_bronce"]:
+        tipado[c] = tipado[c].astype(str)   # de vuelta a texto para la Puerta de Calidad
     unico, conflictos = resolver_revisiones(tipado)
     mensual = completar_calendario(a_mensual(unico))
     mensual = mensual.sort_values(["serie", "fecha"]).reset_index(drop=True)
@@ -190,6 +223,8 @@ def integrar(dir_bronce: Path) -> tuple[pd.DataFrame, dict]:
         "capturas_leidas": int(crudo[["serie", "archivo"]].drop_duplicates().shape[0]),
         "series": sorted(crudo["serie"].unique().tolist()),
         "conflictos_de_revision": int(len(conflictos)),
+        "archivos_bronce_invalidos": len(crudo.attrs.get("archivos_invalidos", [])),
         "registros_integrados": int(len(mensual)),
     }
-    return mensual, {"resumen": resumen, "conflictos": conflictos}
+    return mensual, {"resumen": resumen, "conflictos": conflictos,
+                     "archivos_invalidos": pd.DataFrame(crudo.attrs.get("archivos_invalidos", []))}

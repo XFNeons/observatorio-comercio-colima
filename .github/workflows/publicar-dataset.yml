@@ -1,0 +1,40 @@
+name: Publicar dataset (Release con licencia CC BY 4.0)
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Versión semántica del dataset (ej. 1.0.0)"
+        required: true
+        default: "1.0.0"
+
+permissions:
+  contents: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Dependencias
+        run: pip install "pandas>=2.2,<3"
+      - name: Construir el paquete (revisa privacidad antes de publicar)
+        run: python E3/e3/src/publicar.py --version ${{ github.event.inputs.version }}
+      - name: Guardar el dataset en el repositorio
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add E3/e3/dataset
+          git diff --cached --quiet || (git commit -m "dataset v${{ github.event.inputs.version }}" && git push)
+      - name: Crear Release con el ZIP
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          v=${{ github.event.inputs.version }}
+          gh release create "dataset-v$v" "E3/e3/dist/ocmc-comercio-menor-colima-v$v.zip" \
+            --title "Dataset v$v — Comercio al por menor en Colima" \
+            --notes-file E3/e3/dataset/README.md --target main

@@ -1,0 +1,6 @@
+fecha,inicio,fin,interrupcion_min,delta_min,fase,actividad,entregable,comentarios
+2026-11-30,,,0,,Planeacion,Lectura de la consigna E3 y perfilado del pipeline con cProfile,docs/E3/ENTREGA.md,Registrar horas reales
+2026-11-30,,,0,,Codificacion,Optimizaciones del pipeline E1 y linea base congelada,E1/e1/src; linea_base/,
+2026-11-30,,,0,,Codificacion,Benchmark antes vs despues,src/benchmark.py,
+2026-11-30,,,0,,Codificacion,Publicacion del dataset y revision de privacidad,src/publicar.py,
+2026-11-30,,,0,,Documentacion,Datasheet for Datasets,docs/E3/datasheet.md,

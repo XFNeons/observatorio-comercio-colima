@@ -119,6 +119,23 @@ class TestPipelineDemo(unittest.TestCase):
         self.assertTrue(tiie["id_bronce"].str.contains(r"#\d{2}/\d{2}/\d{4}\.\.").all())
         self.assertTrue(plata["id_registro"].is_unique)
 
+    # ---------------- optimización (E3)
+    def test_cache_incremental(self):
+        r = pipeline.correr(self.bronce, self.salida)
+        self.assertTrue(r.get("reutilizado_de_cache"))
+        r = pipeline.correr(self.bronce, self.salida, forzar=True)
+        self.assertFalse(r.get("reutilizado_de_cache", False))
+
+    def test_archivo_corrupto_no_detiene_la_corrida(self):
+        import shutil
+        b = self.tmp / "bronce_corrupta"
+        shutil.copytree(self.bronce, b)
+        (b / "banxico" / "tiie_28d" / "2026-11-30_000000.json").write_text('{"bmx": [', encoding="utf-8")
+        r = pipeline.correr(b, self.tmp / "salida_corrupta")
+        self.assertEqual(r["integracion"]["archivos_bronce_invalidos"], 1)
+        inv = pd.read_csv(self.tmp / "salida_corrupta" / "cuarentena" / "archivos_bronce_invalidos.csv")
+        self.assertIn("ilegible", inv["motivo"].iloc[0])
+
     def test_reporte_json(self):
         r = json.loads((self.salida / "reportes" / "reporte_calidad.json").read_text(encoding="utf-8"))
         self.assertIn("puerta_de_calidad", r)

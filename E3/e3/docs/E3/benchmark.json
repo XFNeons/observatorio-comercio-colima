@@ -1,0 +1,191 @@
+{
+  "fecha": "2026-11-30 13:44",
+  "repeticiones": 7,
+  "entorno": {
+    "python": "3.13.18",
+    "pandas": "3.0.5",
+    "pandera": "no disponible",
+    "cpus": 2,
+    "sistema": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39"
+  },
+  "rendimiento": {
+    "1_captura": {
+      "antes": {
+        "ok": true,
+        "repeticiones": 7,
+        "tiempo_mediana_s": 0.8276022599999351,
+        "tiempo_min_s": 0.7529663709999568,
+        "tiempo_max_s": 0.9150214889999688,
+        "pico_python_mb": 6.5327935218811035,
+        "rss_max_mb": 166.3984375
+      },
+      "despues": {
+        "ok": true,
+        "repeticiones": 7,
+        "tiempo_mediana_s": 0.7112248419999787,
+        "tiempo_min_s": 0.6519685150000214,
+        "tiempo_max_s": 0.756432984000071,
+        "pico_python_mb": 6.209798336029053,
+        "rss_max_mb": 165.25390625
+      }
+    },
+    "12_capturas_acumuladas": {
+      "antes": {
+        "ok": true,
+        "repeticiones": 7,
+        "tiempo_mediana_s": 0.8864820270000564,
+        "tiempo_min_s": 0.8517388689999734,
+        "tiempo_max_s": 0.9905890999999656,
+        "pico_python_mb": 15.595667839050293,
+        "rss_max_mb": 179.56640625
+      },
+      "despues": {
+        "ok": true,
+        "repeticiones": 7,
+        "tiempo_mediana_s": 0.8325194050000846,
+        "tiempo_min_s": 0.782082088999914,
+        "tiempo_max_s": 1.0606225270000778,
+        "pico_python_mb": 13.73392629623413,
+        "rss_max_mb": 175.4375
+      }
+    }
+  },
+  "robustez": {
+    "archivo_json_corrupto": {
+      "antes": {
+        "ok": false,
+        "error": "JSONDecodeError: Expecting value: line 1 column 21 (char 20)",
+        "tiempo_s": 0.011777880000067853,
+        "pico_python_mb": 0.0,
+        "rss_max_mb": 155.953125,
+        "registros_validos": 0,
+        "registros_cuarentena": 0,
+        "archivos_invalidos": 0,
+        "cache": false
+      },
+      "despues": {
+        "ok": true,
+        "error": "",
+        "tiempo_s": 1.0255482649999976,
+        "pico_python_mb": 0.0,
+        "rss_max_mb": 165.21484375,
+        "registros_validos": 1852,
+        "registros_cuarentena": 8,
+        "archivos_invalidos": 1,
+        "cache": false
+      }
+    },
+    "archivo_vacio": {
+      "antes": {
+        "ok": false,
+        "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+        "tiempo_s": 0.007957244000067476,
+        "pico_python_mb": 0.0,
+        "rss_max_mb": 153.328125,
+        "registros_validos": 0,
+        "registros_cuarentena": 0,
+        "archivos_invalidos": 0,
+        "cache": false
+      },
+      "despues": {
+        "ok": true,
+        "error": "",
+        "tiempo_s": 0.6765063259999806,
+        "pico_python_mb": 0.0,
+        "rss_max_mb": 165.10546875,
+        "registros_validos": 1852,
+        "registros_cuarentena": 8,
+        "archivos_invalidos": 1,
+        "cache": false
+      }
+    },
+    "raiz_json_inesperada": {
+      "antes": {
+        "ok": false,
+        "error": "AttributeError: 'list' object has no attribute 'get'",
+        "tiempo_s": 0.005573632000050566,
+        "pico_python_mb": 0.0,
+        "rss_max_mb": 153.18359375,
+        "registros_validos": 0,
+        "registros_cuarentena": 0,
+        "archivos_invalidos": 0,
+        "cache": false
+      },
+      "despues": {
+        "ok": true,
+        "error": "",
+        "tiempo_s": 0.737921746999973,
+        "pico_python_mb": 0.0,
+        "rss_max_mb": 164.953125,
+        "registros_validos": 1852,
+        "registros_cuarentena": 8,
+        "archivos_invalidos": 1,
+        "cache": false
+      }
+    },
+    "serie_sin_observaciones": {
+      "antes": {
+        "ok": true,
+        "error": "",
+        "tiempo_s": 0.9309113199999501,
+        "pico_python_mb": 0.0,
+        "rss_max_mb": 166.23828125,
+        "registros_validos": 1852,
+        "registros_cuarentena": 8,
+        "archivos_invalidos": 0,
+        "cache": false
+      },
+      "despues": {
+        "ok": true,
+        "error": "",
+        "tiempo_s": 0.6863740400000324,
+        "pico_python_mb": 0.0,
+        "rss_max_mb": 165.25,
+        "registros_validos": 1852,
+        "registros_cuarentena": 8,
+        "archivos_invalidos": 1,
+        "cache": false
+      }
+    },
+    "codificacion_invalida": {
+      "antes": {
+        "ok": false,
+        "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+        "tiempo_s": 0.0147733920000519,
+        "pico_python_mb": 0.0,
+        "rss_max_mb": 157.28125,
+        "registros_validos": 0,
+        "registros_cuarentena": 0,
+        "archivos_invalidos": 0,
+        "cache": false
+      },
+      "despues": {
+        "ok": true,
+        "error": "",
+        "tiempo_s": 0.9563042930000165,
+        "pico_python_mb": 0.0,
+        "rss_max_mb": 165.2109375,
+        "registros_validos": 1852,
+        "registros_cuarentena": 8,
+        "archivos_invalidos": 1,
+        "cache": false
+      }
+    }
+  },
+  "equivalencia": {
+    "plata/plata_largo.csv": "idéntico",
+    "oro/panel_colima_mensual.csv": "idéntico",
+    "oro/panel_entidades.csv": "idéntico",
+    "oro/linaje_oro.csv": "idéntico (excepto `transformacion`: la etiqueta del crecimiento anual en panel_entidades decía 'limpieza' para el mes t; ahora dice 'crecimiento anual' (corrección))",
+    "cuarentena/cuarentena.csv": "idéntico"
+  },
+  "incremental": {
+    "antes_s": 0.9131759439999314,
+    "despues_s": 0.0018009840000559052
+  },
+  "resumen_errores": {
+    "escenarios": 5,
+    "fallidas_antes": 4,
+    "fallidas_despues": 0
+  }
+}

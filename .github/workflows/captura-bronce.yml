@@ -22,7 +22,7 @@ defaults:
 jobs:
   capturar:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
 
@@ -45,6 +45,8 @@ jobs:
         run: python src/extractor_bronce.py
 
       - name: E2 - captura DENUE (primer lunes del mes o ejecución manual)
+        continue-on-error: true      # si el DENUE no responde, el resto del pipeline sigue
+        timeout-minutes: 25
         env:
           DENUE_TOKEN: ${{ secrets.DENUE_TOKEN }}
         run: |
@@ -92,6 +94,10 @@ jobs:
         working-directory: E1/e1
         run: |
           if [ -f data/oro/linaje_oro.csv ]; then python -m src.linaje --verificar; fi
+
+      - name: E3 - pruebas de publicación del dataset
+        run: python -m unittest discover -s E3/e3/tests -v
+        working-directory: .
 
       - name: Guardar datos en el repositorio
         working-directory: .

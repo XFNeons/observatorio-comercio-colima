@@ -59,7 +59,8 @@ def _guardar(clave: str, payload: dict, url: str, token: str, n: int) -> dict:
 
 
 def _get_json(url: str, headers: dict):
-    r = e0.get_con_reintentos(url, headers)
+    # El DENUE tarda en responder consultas grandes: se le da más tiempo que a las otras APIs.
+    r = e0.get_con_reintentos(url, headers, intentos=3, timeout=180)
     r.raise_for_status()
     datos = r.json()
     if not isinstance(datos, list):          # la API devuelve texto o dict cuando no hay resultados
@@ -78,7 +79,11 @@ def capturar_cuantificar(token: str, headers: dict) -> list[dict]:
     filas = []
     for estrato in range(0, 8):
         url = _url("Cuantificar", actividades, areas, estrato, token=token)
-        datos = _get_json(url, headers)
+        try:
+            datos = _get_json(url, headers)
+        except Exception as e:  # noqa: BLE001 - un estrato que falla no detiene a los demás
+            log.error("[denue/cuantificar_estrato%d] %s", estrato, e0.ocultar_token(str(e), token))
+            continue
         payload = {"_captura": {"metodo": "Cuantificar", "actividad": actividades, "areas": areas,
                                 "estrato": estrato}, "respuesta": datos}
         filas.append(_guardar(f"cuantificar_estrato{estrato}", payload, url, token, len(datos)))
@@ -94,12 +99,19 @@ def capturar_establecimientos(token: str, headers: dict) -> list[dict]:
             fin = inicio + config.TAM_PAGINA - 1
             url = _url("BuscarAreaActEstr", config.ENTIDAD, mun, 0, 0, 0, config.SECTOR, 0, 0, 0, 0,
                        inicio, fin, 0, 0, token=token)
-            pagina = _get_json(url, headers)
+            try:
+                pagina = _get_json(url, headers)
+            except Exception as e:  # noqa: BLE001
+                log.error("[denue/%s%s] página %d falló: %s", config.ENTIDAD, mun, inicio, e0.ocultar_token(str(e), token))
+                registros = None
+                break
             registros += pagina
             time.sleep(config.PAUSA_SEG)
             if len(pagina) < config.TAM_PAGINA:
                 break
             inicio = fin + 1
+        if registros is None:
+            continue                       # municipio incompleto: no se guarda a medias
         conservados = minimizar(registros)
         payload = {"_captura": {"metodo": "BuscarAreaActEstr", "entidad": config.ENTIDAD, "municipio": mun,
                                 "sector": config.SECTOR, "campos_conservados": config.CAMPOS_CONSERVADOS,

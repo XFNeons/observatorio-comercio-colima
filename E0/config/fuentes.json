@@ -50,13 +50,6 @@
           "area": "18",
           "banco": "BIE-BISE",
           "descripcion": "EMEC - Comercio al por menor - Ingresos reales - Nayarit (grupo de comparación E3)"
-        },
-        {
-          "clave": "inpc_general_nacional",
-          "id": "628194",
-          "area": "00",
-          "banco": "BIE-BISE",
-          "descripcion": "INPC índice general (base 2Q jul 2018=100) - Nacional. Verificar ID en el Constructor de consultas."
         }
       ]
     },
@@ -75,6 +68,11 @@
           "clave": "tipo_cambio_fix",
           "id": "SF43718",
           "descripcion": "Tipo de cambio FIX pesos por dólar"
+        },
+        {
+          "clave": "inpc_general_nacional",
+          "id": "SP1",
+          "descripcion": "INPC índice general (dato de INEGI difundido por Banxico en el SIE). Sustituye a la clave 628194 del BIE, que dejó de actualizarse en 2024-07."
         }
       ]
     }

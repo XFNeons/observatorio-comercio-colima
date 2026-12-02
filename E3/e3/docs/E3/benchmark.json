@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-02 19:20",
+  "fecha": "2026-12-02 20:40",
   "repeticiones": 7,
   "entorno": {
     "python": "3.12.16",
@@ -13,40 +13,40 @@
       "antes": {
         "ok": true,
         "repeticiones": 7,
-        "tiempo_mediana_s": 0.6570496040000009,
-        "tiempo_min_s": 0.6522353649999957,
-        "tiempo_max_s": 0.6677501810000024,
-        "pico_python_mb": 6.617563724517822,
-        "rss_max_mb": 199.94140625
+        "tiempo_mediana_s": 0.9338812020000091,
+        "tiempo_min_s": 0.9286048759999943,
+        "tiempo_max_s": 0.9752970699999963,
+        "pico_python_mb": 6.617423057556152,
+        "rss_max_mb": 199.6328125
       },
       "despues": {
         "ok": true,
         "repeticiones": 7,
-        "tiempo_mediana_s": 0.5816271820000054,
-        "tiempo_min_s": 0.5789992960000063,
-        "tiempo_max_s": 0.6005624370000078,
-        "pico_python_mb": 8.705163955688477,
-        "rss_max_mb": 200.15625
+        "tiempo_mediana_s": 0.7820128710000063,
+        "tiempo_min_s": 0.7786684750000035,
+        "tiempo_max_s": 0.7970641510000007,
+        "pico_python_mb": 6.583247661590576,
+        "rss_max_mb": 197.6015625
       }
     },
     "12_capturas_acumuladas": {
       "antes": {
         "ok": true,
         "repeticiones": 7,
-        "tiempo_mediana_s": 0.741734742999995,
-        "tiempo_min_s": 0.7352071119999977,
-        "tiempo_max_s": 0.7463004760000018,
-        "pico_python_mb": 19.228532314300537,
-        "rss_max_mb": 211.9296875
+        "tiempo_mediana_s": 1.050996438999988,
+        "tiempo_min_s": 1.0423880290000085,
+        "tiempo_max_s": 1.0804497300000122,
+        "pico_python_mb": 19.22764778137207,
+        "rss_max_mb": 211.33984375
       },
       "despues": {
         "ok": true,
         "repeticiones": 7,
-        "tiempo_mediana_s": 0.6994535219999989,
-        "tiempo_min_s": 0.6925618810000174,
-        "tiempo_max_s": 0.7304235659999847,
-        "pico_python_mb": 26.289812564849854,
-        "rss_max_mb": 218.76171875
+        "tiempo_mediana_s": 0.904767803999988,
+        "tiempo_min_s": 0.9020188419999897,
+        "tiempo_max_s": 0.9202540789999887,
+        "pico_python_mb": 20.066100120544434,
+        "rss_max_mb": 207.77734375
       }
     }
   },
@@ -55,9 +55,9 @@
       "antes": {
         "ok": false,
         "error": "JSONDecodeError: Expecting value: line 1 column 21 (char 20)",
-        "tiempo_s": 0.010822502999985772,
+        "tiempo_s": 0.013123105000005353,
         "pico_python_mb": 0.0,
-        "rss_max_mb": 187.40625,
+        "rss_max_mb": 186.10546875,
         "registros_validos": 0,
         "registros_cuarentena": 0,
         "archivos_invalidos": 0,
@@ -66,9 +66,9 @@
       "despues": {
         "ok": true,
         "error": "",
-        "tiempo_s": 0.587719146000012,
+        "tiempo_s": 0.7742055800000003,
         "pico_python_mb": 0.0,
-        "rss_max_mb": 200.04296875,
+        "rss_max_mb": 196.93359375,
         "registros_validos": 1852,
         "registros_cuarentena": 8,
         "archivos_invalidos": 1,
@@ -79,9 +79,9 @@
       "antes": {
         "ok": false,
         "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-        "tiempo_s": 0.00596835800001827,
+        "tiempo_s": 0.0074405549999880805,
         "pico_python_mb": 0.0,
-        "rss_max_mb": 184.8671875,
+        "rss_max_mb": 183.84375,
         "registros_validos": 0,
         "registros_cuarentena": 0,
         "archivos_invalidos": 0,
@@ -90,9 +90,9 @@
       "despues": {
         "ok": true,
         "error": "",
-        "tiempo_s": 0.581096586000001,
+        "tiempo_s": 0.7789494929999989,
         "pico_python_mb": 0.0,
-        "rss_max_mb": 200.05859375,
+        "rss_max_mb": 197.38671875,
         "registros_validos": 1852,
         "registros_cuarentena": 8,
         "archivos_invalidos": 1,
@@ -103,9 +103,9 @@
       "antes": {
         "ok": false,
         "error": "AttributeError: 'list' object has no attribute 'get'",
-        "tiempo_s": 0.004901165999996238,
+        "tiempo_s": 0.0062087800000085736,
         "pico_python_mb": 0.0,
-        "rss_max_mb": 184.72265625,
+        "rss_max_mb": 183.5,
         "registros_validos": 0,
         "registros_cuarentena": 0,
         "archivos_invalidos": 0,
@@ -114,9 +114,9 @@
       "despues": {
         "ok": true,
         "error": "",
-        "tiempo_s": 0.6105852249999941,
+        "tiempo_s": 0.8178353050000169,
         "pico_python_mb": 0.0,
-        "rss_max_mb": 200.1171875,
+        "rss_max_mb": 197.41796875,
         "registros_validos": 1852,
         "registros_cuarentena": 8,
         "archivos_invalidos": 1,
@@ -127,9 +127,9 @@
       "antes": {
         "ok": true,
         "error": "",
-        "tiempo_s": 0.6529175010000188,
+        "tiempo_s": 0.9451574890000245,
         "pico_python_mb": 0.0,
-        "rss_max_mb": 200.11328125,
+        "rss_max_mb": 199.79296875,
         "registros_validos": 1852,
         "registros_cuarentena": 8,
         "archivos_invalidos": 0,
@@ -138,9 +138,9 @@
       "despues": {
         "ok": true,
         "error": "",
-        "tiempo_s": 0.5898708129999761,
+        "tiempo_s": 0.8223868700000025,
         "pico_python_mb": 0.0,
-        "rss_max_mb": 200.03515625,
+        "rss_max_mb": 197.3125,
         "registros_validos": 1852,
         "registros_cuarentena": 8,
         "archivos_invalidos": 1,
@@ -151,9 +151,9 @@
       "antes": {
         "ok": false,
         "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-        "tiempo_s": 0.013833610999995472,
+        "tiempo_s": 0.017705704000007927,
         "pico_python_mb": 0.0,
-        "rss_max_mb": 189.1875,
+        "rss_max_mb": 187.63671875,
         "registros_validos": 0,
         "registros_cuarentena": 0,
         "archivos_invalidos": 0,
@@ -162,9 +162,9 @@
       "despues": {
         "ok": true,
         "error": "",
-        "tiempo_s": 0.5916507729999978,
+        "tiempo_s": 0.7822267119999822,
         "pico_python_mb": 0.0,
-        "rss_max_mb": 199.9453125,
+        "rss_max_mb": 197.5078125,
         "registros_validos": 1852,
         "registros_cuarentena": 8,
         "archivos_invalidos": 1,
@@ -180,8 +180,8 @@
     "cuarentena/cuarentena.csv": "idéntico"
   },
   "incremental": {
-    "antes_s": 0.65871276499999,
-    "despues_s": 0.002000139000017498
+    "antes_s": 0.9360223870000084,
+    "despues_s": 0.0026665089999937663
   },
   "resumen_errores": {
     "escenarios": 5,

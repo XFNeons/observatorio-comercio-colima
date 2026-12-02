@@ -1,6 +1,6 @@
 # Benchmark del pipeline: antes vs. después
 
-Generado por `E3/e3/src/benchmark.py` el 2026-12-02 19:20 · Python 3.12.16 · pandas 2.3.3 · pandera 0.36.0 · 4 CPU · Linux-7.0.0-1020-azure-x86_64-with-glibc2.43
+Generado por `E3/e3/src/benchmark.py` el 2026-12-02 20:40 · Python 3.12.16 · pandas 2.3.3 · pandera 0.36.0 · 4 CPU · Linux-7.0.0-1020-azure-x86_64-with-glibc2.43
 
 Datos: Bronce sintética con el mismo formato que las APIs reales. Repeticiones por medición: 7 (cada una en un proceso nuevo). Se reporta la mediana.
 
@@ -8,18 +8,18 @@ Datos: Bronce sintética con el mismo formato que las APIs reales. Repeticiones 
 
 | Escenario | Métrica | Antes | Después | Mejora |
 |---|---|---|---|---|
-| 1_captura | Tiempo (s) | 0.66 | 0.58 | 11.5 % |
-| 1_captura | Pico de memoria Python (MB) | 6.6 | 8.7 | -31.5 % |
-| 1_captura | Memoria máxima del proceso (MB) | 200 | 200 | -0.1 % |
-| 12_capturas_acumuladas | Tiempo (s) | 0.74 | 0.70 | 5.7 % |
-| 12_capturas_acumuladas | Pico de memoria Python (MB) | 19.2 | 26.3 | -36.7 % |
-| 12_capturas_acumuladas | Memoria máxima del proceso (MB) | 212 | 219 | -3.2 % |
+| 1_captura | Tiempo (s) | 0.93 | 0.78 | 16.3 % |
+| 1_captura | Pico de memoria Python (MB) | 6.6 | 6.6 | 0.5 % |
+| 1_captura | Memoria máxima del proceso (MB) | 200 | 198 | 1.0 % |
+| 12_capturas_acumuladas | Tiempo (s) | 1.05 | 0.90 | 13.9 % |
+| 12_capturas_acumuladas | Pico de memoria Python (MB) | 19.2 | 20.1 | -4.4 % |
+| 12_capturas_acumuladas | Memoria máxima del proceso (MB) | 211 | 208 | 1.7 % |
 
 ## 2. Corrida incremental (Bronce sin cambios)
 
 | Versión | Tiempo (s) | ¿Recalcula todo? |
 |---|---|---|
-| Antes | 0.66 | sí |
+| Antes | 0.94 | sí |
 | Después | 0.00 | no (huella SHA-256 igual, reutiliza Plata y Oro) |
 
 Mejora: **99.7 %**. En producción, la mayoría de las corridas semanales no traen datos nuevos (la EMEC es mensual).

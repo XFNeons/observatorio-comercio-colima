@@ -55,7 +55,9 @@ def leer_bronce(dir_bronce: Path) -> pd.DataFrame:
     Optimización E3:
       * se acumulan listas por columna y se crea UN solo DataFrame al final (antes: un dict por
         registro, que ocupa mucha más memoria);
-      * las columnas que se repiten por archivo se guardan como 'category';
+      * las columnas que se repiten por archivo comparten UNA sola cadena por archivo ([valor] * n),
+        en lugar de crear una cadena nueva por registro (con pandas 2 convertir a 'category' y de
+        regreso a texto duplicaba esas cadenas y subía el pico de memoria; el benchmark lo detectó);
       * un archivo corrupto (JSON inválido, vacío o con estructura inesperada) ya no detiene la
         corrida: se registra en df.attrs["archivos_invalidos"] con su motivo y se sigue con los demás.
     """
@@ -86,10 +88,8 @@ def leer_bronce(dir_bronce: Path) -> pd.DataFrame:
                          ("archivo", archivo.name), ("ruta_bronce", ruta),
                          ("sha256_bronce", hashlib.sha256(crudo).hexdigest())):
                 col[c].extend([v] * n)
+    col["id_bronce"] = [f"{r}#{p}" for r, p in zip(col["ruta_bronce"], col["periodo_crudo"])]
     df = pd.DataFrame(col)
-    for c in ["serie", "fuente", "archivo", "ruta_bronce", "sha256_bronce"]:
-        df[c] = df[c].astype("category")
-    df["id_bronce"] = df["ruta_bronce"].astype(str) + "#" + df["periodo_crudo"].astype(str)
     df = df[["serie", "fuente", "periodo_crudo", "valor_crudo", *COLUMNAS_LINAJE]]
     df.attrs["archivos_invalidos"] = invalidos
     return df
@@ -213,8 +213,6 @@ def integrar(dir_bronce: Path) -> tuple[pd.DataFrame, dict]:
         raise FileNotFoundError(f"No hay capturas en {dir_bronce}. Corre primero el extractor de E0 "
                                 "o usa --demo.")
     tipado = tipar(crudo)
-    for c in ["serie", "fuente", "archivo", "ruta_bronce", "sha256_bronce"]:
-        tipado[c] = tipado[c].astype(str)   # de vuelta a texto para la Puerta de Calidad
     unico, conflictos = resolver_revisiones(tipado)
     mensual = completar_calendario(a_mensual(unico))
     mensual = mensual.sort_values(["serie", "fecha"]).reset_index(drop=True)

@@ -14,10 +14,11 @@
       "tipo_cambio_fix"
     ],
     "conflictos_de_revision": 0,
+    "archivos_bronce_invalidos": 0,
     "registros_integrados": 1780
   },
   "puerta_de_calidad": {
-    "corrida_utc": "2026-12-02T18:20:46+00:00",
+    "corrida_utc": "2026-12-02T21:23:48+00:00",
     "registros_evaluados": 1780,
     "registros_validos": 1780,
     "registros_en_cuarentena": 0,

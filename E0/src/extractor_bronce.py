@@ -154,7 +154,11 @@ def capturar_serie(fuente: str, serie: dict, url: str, token: str | None, header
         crudo = r.content
         payload = json.loads(crudo)
     except Exception as e:  # noqa: BLE001 - se registra cualquier fallo en el manifiesto
-        fila["resultado"] = f"error: {type(e).__name__}: {ocultar_token(str(e), token)}"[:300]
+        detalle = ""
+        resp = getattr(e, "response", None)
+        if resp is not None and resp.text:
+            detalle = " | respuesta: " + " ".join(resp.text.split())[:200]
+        fila["resultado"] = f"error: {type(e).__name__}: {ocultar_token(str(e) + detalle, token)}"[:400]
         log.error("[%s/%s] %s", fuente, serie["clave"], fila["resultado"])
         registrar(fila)
         return fila
@@ -184,8 +188,20 @@ def capturar_serie(fuente: str, serie: dict, url: str, token: str | None, header
     return fila
 
 
+def leer_token(nombre: str) -> str | None:
+    """Lee un token de las variables de entorno quitando espacios, saltos de línea y comillas
+    que a veces se cuelan al pegarlo en GitHub Secrets."""
+    valor = os.getenv(nombre)
+    if valor is None:
+        return None
+    limpio = valor.strip().strip('"').strip("'").strip()
+    if limpio != valor:
+        log.warning("%s traía espacios, saltos de línea o comillas extra: se limpiaron", nombre)
+    return limpio or None
+
+
 def correr_inegi(cfg: dict, comun: dict, dry: bool) -> list[dict]:
-    token = os.getenv(cfg["token_env"])
+    token = leer_token(cfg["token_env"])
     resultados = []
     for s in cfg["series"]:
         if "PENDIENTE" in s["id"]:
@@ -204,7 +220,7 @@ def correr_inegi(cfg: dict, comun: dict, dry: bool) -> list[dict]:
 
 
 def correr_banxico(cfg: dict, comun: dict, dry: bool) -> list[dict]:
-    token = os.getenv(cfg["token_env"])
+    token = leer_token(cfg["token_env"])
     fin = dt.date.today().isoformat()
     resultados = []
     for s in cfg["series"]:

@@ -1,5 +1,5 @@
 {
-  "_comentario": "Catálogo de series de la capa Bronce. En el BIE las series estatales de la EMEC usan la misma clave de indicador que la nacional; la entidad se elige con 'area' (06 Colima, 14 Jalisco, 16 Michoacán, 18 Nayarit). Claves verificadas en el BIE de INEGI (EMEC base 2018, Entidades Federativas).",
+  "_comentario": "Catálogo de series de la capa Bronce. En el BIE las series estatales de la EMEC usan la misma clave de indicador que la nacional; la entidad se elige con 'area' (06 Colima, 14 Jalisco, 16 Michoacán, 18 Nayarit). Claves verificadas en el BIE de INEGI (EMEC base 2018, Entidades Federativas). La API v2 pide la fuente 'BIE-BISE' (no 'BIE') para estas series.",
   "user_agent": "ObservatorioComercioColima/0.1 (proyecto academico TecNM Colima; contacto: CORREO_DEL_EQUIPO)",
   "pausa_entre_peticiones_seg": 2,
   "min_periodos": 36,
@@ -13,49 +13,49 @@
           "clave": "emec_menor_ingresos_colima",
           "id": "718506",
           "area": "06",
-          "banco": "BIE",
+          "banco": "BIE-BISE",
           "descripcion": "EMEC - Comercio al por menor (46) - Ingresos reales por suministro de bienes y servicios, índice 2018=100 - Colima"
         },
         {
           "clave": "emec_menor_personal_colima",
           "id": "718482",
           "area": "06",
-          "banco": "BIE",
+          "banco": "BIE-BISE",
           "descripcion": "EMEC - Comercio al por menor (46) - Personal ocupado total, índice 2018=100 - Colima"
         },
         {
           "clave": "emec_menor_remuneraciones_colima",
           "id": "718498",
           "area": "06",
-          "banco": "BIE",
+          "banco": "BIE-BISE",
           "descripcion": "EMEC - Comercio al por menor (46) - Remuneración media, índice 2018=100 - Colima"
         },
         {
           "clave": "emec_menor_ingresos_jalisco",
           "id": "718506",
           "area": "14",
-          "banco": "BIE",
+          "banco": "BIE-BISE",
           "descripcion": "EMEC - Comercio al por menor - Ingresos reales - Jalisco (grupo de comparación E3)"
         },
         {
           "clave": "emec_menor_ingresos_michoacan",
           "id": "718506",
           "area": "16",
-          "banco": "BIE",
+          "banco": "BIE-BISE",
           "descripcion": "EMEC - Comercio al por menor - Ingresos reales - Michoacán (grupo de comparación E3)"
         },
         {
           "clave": "emec_menor_ingresos_nayarit",
           "id": "718506",
           "area": "18",
-          "banco": "BIE",
+          "banco": "BIE-BISE",
           "descripcion": "EMEC - Comercio al por menor - Ingresos reales - Nayarit (grupo de comparación E3)"
         },
         {
           "clave": "inpc_general_nacional",
           "id": "628194",
           "area": "00",
-          "banco": "BIE",
+          "banco": "BIE-BISE",
           "descripcion": "INPC índice general (base 2Q jul 2018=100) - Nacional. Verificar ID en el Constructor de consultas."
         }
       ]

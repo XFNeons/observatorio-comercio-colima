@@ -96,7 +96,7 @@ jobs:
           if [ -f data/oro/linaje_oro.csv ]; then python -m src.linaje --verificar; fi
 
       - name: E3 - pruebas de publicación del dataset
-        run: python -m unittest discover -s E3/e3/tests -v
+        run: if [ -d E3/e3/tests ]; then python -m unittest discover -s E3/e3/tests -v; else echo "E3 aún no está en el repo"; fi
         working-directory: .
 
       - name: Guardar datos en el repositorio

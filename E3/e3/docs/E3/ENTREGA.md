@@ -3,12 +3,12 @@
 | Campo | Valor |
 |---|---|
 | Proyecto | Observatorio del Comercio al por Menor en Colima (OCMC) |
-| Repositorio | https://github.com/XFNeons/E0 (carpeta `E3/e3/`) |
+| Repositorio | https://github.com/XFNeons/observatorio-comercio-colima (carpeta `E3/e3/`) |
 | Tag | `e3` |
 | Fecha de entrega | `[AAAA-MM-DD]` |
 | Integrantes | Andrik H. García Morales `[agregar resto del equipo]` |
-| Corrida del benchmark | `[URL de la acción "Benchmark E3"]` |
-| Release del dataset | `[URL del Release dataset-v1.0.0]` |
+| Corrida del benchmark | https://github.com/XFNeons/observatorio-comercio-colima/actions/runs/46965794637 |
+| Release del dataset | https://github.com/XFNeons/observatorio-comercio-colima/releases/tag/dataset-v1.0.1 |
 
 ## 1. Optimización medida del pipeline
 
@@ -33,29 +33,23 @@
 
 Están en **[`benchmark.md`](benchmark.md)**, con `benchmark.json` y la gráfica `img/benchmark.png`.
 
-> La versión que está ahora en el repo se generó en un entorno sin pandera real (los tiempos de la Puerta de Calidad no son representativos). **Antes de entregar**, corre la acción **Benchmark E3** en GitHub Actions: reemplaza los archivos con los números oficiales y copia la tabla de abajo.
+Números oficiales del benchmark en GitHub Actions (Python 3.12, pandas 2.3.3, Pandera 0.36, 4 CPU, 7 repeticiones, mediana). En la primera corrida oficial la memoria **empeoraba** entre 31 y 37 %: la conversión a `category` duplicaba cadenas con pandas 2. Se corrigió, y la memoria quedó prácticamente igual. Lo reportamos tal cual.
 
 | Métrica | Antes | Después | Mejora |
 |---|---|---|---|
-| Tiempo, 1 captura (s) | `[ ]` | `[ ]` | `[ ]` |
-| Tiempo, 12 capturas acumuladas (s) | `[ ]` | `[ ]` | `[ ]` |
-| Pico de memoria Python, 12 capturas (MB) | `[ ]` | `[ ]` | `[ ]` |
-| Tiempo de corrida sin cambios en Bronce (s) | `[ ]` | `[ ]` | `[ ]` |
-| Corridas fallidas ante 5 fallas en Bronce | `[ ]` | `[ ]` | `[ ]` |
-| ¿Mismos resultados en Plata y Oro? | — | `[ ]` | — |
-
-Resultados preliminares (entorno de desarrollo):
-- tiempo: −14 % con 1 captura y −6 % con 12;
-- memoria: −12 % con 12 capturas;
-- corrida sin cambios: −99.8 %;
-- corridas fallidas: de 4 de 5 a 0 de 5;
-- salidas idénticas.
+| Tiempo, 1 captura (s) | 0.93 | 0.78 | −16.3 % |
+| Tiempo, 12 capturas acumuladas (s) | 1.05 | 0.90 | −13.9 % |
+| Pico de memoria Python, 12 capturas (MB) | 19.2 | 20.1 | +4.4 % (sin mejora) |
+| Memoria máxima del proceso, 12 capturas (MB) | 211 | 208 | −1.7 % |
+| Tiempo de corrida sin cambios en Bronce (s) | 0.66 | 0.00 | −99.7 % |
+| Corridas fallidas ante 5 fallas en Bronce | 4 | 0 | −100 % |
+| ¿Mismos resultados en Plata y Oro? | — | Sí, idénticos (salvo una etiqueta de linaje corregida a propósito) | — |
 
 ## 2. Publicación del dataset
 
 | Entregable | Dónde |
 |---|---|
-| Dataset limpio | `E3/e3/dataset/datos/` y Release `dataset-v1.0.0` (ZIP) |
+| Dataset limpio | `E3/e3/dataset/datos/` y Release [`dataset-v1.0.1`](https://github.com/XFNeons/observatorio-comercio-colima/releases/tag/dataset-v1.0.1) (ZIP) |
 | Licencia abierta | **CC BY 4.0**, en `E3/e3/dataset/LICENSE.md` (más los términos de INEGI y Banxico) |
 | Metadatos estándar | `datapackage.json` (Frictionless Data), `CITATION.cff` |
 | Diccionario de datos | `diccionario_datos.csv` |
@@ -91,6 +85,4 @@ En GitHub: **Actions → Benchmark E3 → Run workflow** y **Actions → Publica
 
 ## 5. Pendientes
 
-1. Correr **Benchmark E3** en Actions y copiar la tabla oficial a §1.
-2. Con datos reales en Oro (requiere los tokens y los IDs de E0), correr **Publicar dataset** y pegar la URL del Release.
-3. Completar los `[ ]` de `datasheet.md` con los números de `dataset/ESTADISTICAS.md`.
+1. Agregar integrantes del equipo.

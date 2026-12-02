@@ -39,7 +39,7 @@ TITULO = "Observatorio del Comercio al por Menor en Colima — dataset curado"
 NOMBRE = "ocmc-comercio-menor-colima"
 AUTORES = [{"family-names": "García Morales", "given-names": "Andrik Huemanc",
             "affiliation": "Instituto Tecnológico de Colima"}]   # agregar al resto del equipo
-REPO_URL = "https://github.com/XFNeons/E0"
+REPO_URL = "https://github.com/XFNeons/observatorio-comercio-colima"
 
 # tabla publicada -> (archivo de origen relativo a la raíz, descripción)
 TABLAS = {

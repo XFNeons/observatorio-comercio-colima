@@ -1,7 +1,7 @@
 # Relatoría de etapa — E3: optimización y publicación del dataset
 
 **Proyecto:** Observatorio del Comercio al por Menor en Colima
-**Periodo:** `[fecha inicio]` – `[fecha fin]`
+**Periodo:** 30 de noviembre – 2 de diciembre de 2026
 **Integrantes:** Andrik H. García Morales `[agregar]`
 
 ## 1. Qué nos propusimos
@@ -45,7 +45,20 @@
 
 ## 4. Resultados
 
-`[COMPLETAR con benchmark.md oficial: tabla de tiempo, memoria y errores; y con la URL del Release y ESTADISTICAS.md.]`
+Benchmark oficial ([corrida](https://github.com/XFNeons/observatorio-comercio-colima/actions/runs/46965794637)), 7 repeticiones, mediana:
+
+| Métrica | Antes | Después | Mejora |
+|---|---|---|---|
+| Tiempo, 1 captura | 0.93 s | 0.78 s | −16.3 % |
+| Tiempo, 12 capturas acumuladas | 1.05 s | 0.90 s | −13.9 % |
+| Memoria máxima del proceso | 211 MB | 208 MB | −1.7 % |
+| Pico de memoria Python | 19.2 MB | 20.1 MB | +4.4 % |
+| Corrida sin cambios en Bronce | 0.66 s | 0.00 s | −99.7 % |
+| Corridas fallidas ante 5 fallas | 4 | 0 | −100 % |
+
+Plata, Oro, linaje y cuarentena quedaron **idénticos**.
+
+Dataset publicado: [`dataset-v1.0.1`](https://github.com/XFNeons/observatorio-comercio-colima/releases/tag/dataset-v1.0.1), con licencia CC BY 4.0, `datapackage.json`, diccionario de datos, SHA-256 y `CITATION.cff`. La primera publicación, v1.0.0, salió con la URL vieja del repositorio; se corrigió como versión de parche.
 
 Lectura honesta de los resultados preliminares:
 - **Lo que más mejora es la robustez** (de 4 de 5 corridas fallidas a 0) y **la corrida sin cambios** (de recalcular todo a menos de 0.01 s).
@@ -58,18 +71,18 @@ Lectura honesta de los resultados preliminares:
 | La primera versión "optimizada" de la lectura de Bronce era **más lenta**: crear un DataFrame por archivo cuesta más que lo que ahorra | El benchmark lo detectó. Se cambió a listas por columna y un solo DataFrame |
 | Las fechas calculadas con aritmética de meses salían en `datetime64[us]` y no se podían unir con las de Plata (`[ns]`) | Conversión explícita a `datetime64[ns]` |
 | La prueba de equivalencia mostró una diferencia en `transformacion` | Era un error de etiqueta de la versión anterior; se documentó como corrección intencional |
-| `[ ]` | `[ ]` |
+| Con pandas 2.3 (el de GitHub Actions) la versión optimizada usaba **más** memoria: +31 a +37 % | El benchmark oficial lo detectó. La causa era convertir a `category` y de vuelta a texto, que duplicaba cadenas. Se quitó la conversión y la memoria quedó igual que antes |
 
 ## 6. Aprendizajes
 
-1. `[ ]`
-2. `[ ]`
-3. `[ ]`
+1. Medir en el mismo entorno que producción: en el entorno de desarrollo (pandas 3) la memoria mejoraba, y en Actions (pandas 2) empeoraba.
+2. Una optimización se valida con datos idénticos antes y después, no solo con el tiempo.
+3. Para un pipeline semanal, evitar trabajo repetido (la caché por huella) vale más que hacer más rápido el trabajo.
 
 ## 7. Objetivos de calidad (PSP)
 
 | Objetivo | Meta | Resultado E3 |
 |---|---|---|
-| Ejecuciones de Actions en verde | ≥ 95 % | `[ ]` |
-| Salidas idénticas antes/después | 100 % de las tablas | `[ ]` |
-| Defectos encontrados antes del push | ≥ 70 % | `[ ]` |
+| Ejecuciones de Actions en verde | ≥ 95 % | 100 % (benchmark 2 de 2, publicación 2 de 2) |
+| Salidas idénticas antes/después | 100 % de las tablas | 100 % (5 de 5 tablas) |
+| Defectos encontrados antes del push | ≥ 70 % | 4 de 5 (80 %): el de memoria se encontró después, en el benchmark oficial |

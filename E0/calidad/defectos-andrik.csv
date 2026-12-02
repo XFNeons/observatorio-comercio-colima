@@ -1,2 +1,5 @@
 id,fecha,tipo,fase_inyeccion,fase_remocion,tiempo_correccion_min,archivo,descripcion
-1,2026-11-18,20-Sintaxis,Codificacion,Pruebas,,src/extractor_bronce.py,Ejemplo - reemplazar con defectos reales o borrar esta fila
+1,2026-12-02,100-Entorno,Diseno,Pruebas,,config/fuentes.json,La API de INEGI ya no acepta la fuente BIE; las series requieren BIE-BISE (respuesta: No se encontraron resultados)
+2,2026-12-02,70-Datos,Diseno,Pruebas,,config/fuentes.json,La clave 628194 del INPC dejo de actualizarse en 2024-07; se cambio a Banxico SP1
+3,2026-12-02,100-Entorno,Codificacion,Pruebas,,GitHub Secrets,Token de Banxico invalido; el extractor no mostraba el mensaje de la API y se agrego al log
+4,2026-12-02,90-Sistema,Diseno,Pruebas,,.github/workflows/captura-bronce.yml,El DENUE tardaba mas de 60 s y su falla detenia todo el workflow sin guardar datos

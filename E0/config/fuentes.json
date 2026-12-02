@@ -1,6 +1,6 @@
 {
   "_comentario": "Catálogo de series de la capa Bronce. En el BIE las series estatales de la EMEC usan la misma clave de indicador que la nacional; la entidad se elige con 'area' (06 Colima, 14 Jalisco, 16 Michoacán, 18 Nayarit). Claves verificadas en el BIE de INEGI (EMEC base 2018, Entidades Federativas). La API v2 pide la fuente 'BIE-BISE' (no 'BIE') para estas series.",
-  "user_agent": "ObservatorioComercioColima/0.1 (proyecto academico TecNM Colima; contacto: CORREO_DEL_EQUIPO)",
+  "user_agent": "ObservatorioComercioColima/0.1 (proyecto academico TecNM Colima; contacto: andrikjack55@gmail.com)",
   "pausa_entre_peticiones_seg": 2,
   "min_periodos": 36,
   "fuentes": {

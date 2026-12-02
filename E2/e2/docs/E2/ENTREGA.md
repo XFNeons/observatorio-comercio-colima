@@ -3,11 +3,11 @@
 | Campo | Valor |
 |---|---|
 | Proyecto | Observatorio del Comercio al por Menor en Colima (OCMC) |
-| Repositorio | https://github.com/XFNeons/E0 (carpeta `E2/e2/`) |
+| Repositorio | https://github.com/XFNeons/observatorio-comercio-colima (carpeta `E2/e2/`) |
 | Tag | `e2` |
 | Fecha de entrega | `[AAAA-MM-DD]` |
 | Integrantes | Andrik H. García Morales `[agregar resto del equipo]` |
-| Corrida de Actions | `[URL de la corrida en verde]` |
+| Corrida de Actions | https://github.com/XFNeons/observatorio-comercio-colima/actions/runs/46936911051 |
 
 ## 1. Fuente especializada elegida: geoespacial (DENUE + GeoPandas)
 
@@ -61,11 +61,11 @@ La Puerta de Calidad de E1 tiene una regla nueva, `linaje_completo`: un registro
 
 | Requisito | Estado |
 |---|---|
-| Fuente especializada integrada (geoespacial con GeoPandas y mapas) | ☑ código · ☐ datos reales |
-| `docs/etica-datos.md` | ☑ · ☐ pegar evidencia de robots.txt |
+| Fuente especializada integrada (geoespacial con GeoPandas y mapas) | ☑ código y datos reales (14,401 establecimientos) |
+| `docs/etica-datos.md` | ☑ (robots.txt verificado en la corrida) |
 | Linaje Oro → Bronce con fecha de ingesta | ☑ |
 | Pruebas automáticas (E1: 17, E2: 10) | ☑ |
-| `docs/E2/ENTREGA.md` y `docs/relatoria-E2.md` | ☑ · ☐ completar resultados |
+| `docs/E2/ENTREGA.md` y `docs/relatoria-E2.md` | ☑ |
 
 ## 5. Cómo ejecutar
 
@@ -86,13 +86,11 @@ Capa opcional de límites municipales: descarga el **Marco Geoestadístico** de 
 
 | Métrica | Valor |
 |---|---|
-| Establecimientos descargados / válidos / en cuarentena | `[ ]` |
-| Diferencia contra Cuantificar (mediana por municipio) | `[ ]` |
-| Hexágonos publicados / suprimidos | `[ ]` |
-| % de puntos cuyo municipio coincide con el polígono del Marco | `[ ]` |
+| Establecimientos descargados / válidos / en cuarentena | 14,401 / 14,401 / 0 |
+| Diferencia contra Cuantificar (mediana por municipio) | 0.0 % (coinciden en los 10 municipios) |
+| Hexágonos publicados / suprimidos | 144 / 38 (de 182 con al menos un establecimiento) |
+| % de puntos cuyo municipio coincide con el polígono del Marco | No calculado: no se agregó la capa opcional del Marco Geoestadístico |
 
 ## 7. Pendientes
 
-1. Crear el secret `DENUE_TOKEN` y correr el workflow (botón *Run workflow*).
-2. (Opcional) Subir los límites municipales a `data/referencia/`.
-3. Pegar la evidencia de robots.txt en `docs/etica-datos.md`.
+1. (Opcional) Subir los límites municipales del Marco Geoestadístico a `data/referencia/` para el mapa coroplético y la densidad por km².

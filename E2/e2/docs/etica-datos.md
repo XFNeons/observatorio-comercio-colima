@@ -1,7 +1,7 @@
 # Declaración de Ética y Legalidad de los Datos
 
 **Observatorio del Comercio al por Menor en Colima (OCMC)** · Proyecto integrador, Ingeniería de Datos, Instituto Tecnológico de Colima
-**Versión:** E2 · `[AAAA-MM-DD]` · **Responsables:** Andrik H. García Morales `[agregar equipo]`
+**Versión:** E2 · 2026-12-02 · **Responsables:** Andrik H. García Morales `[agregar equipo]`
 
 Este documento declara qué datos usa el observatorio, con qué permiso, cómo se protegen las personas y los negocios, qué sesgos tienen las fuentes y qué hacemos para mitigarlos. Aplica a todo el repositorio (`E0/`, `E1/`, `E2/`).
 
@@ -52,13 +52,19 @@ rp = urllib.robotparser.RobotFileParser(); rp.parse(texto_robots)
 rp.can_fetch(USER_AGENT, "/app/api/...")   # si devuelve False, la fuente se omite
 ```
 
-| Sitio | Ruta consultada | Resultado (log de GitHub Actions del `[fecha]`) |
+| Sitio | Ruta consultada | Resultado (log de GitHub Actions del 2 de diciembre de 2026) |
 |---|---|---|
-| `www.inegi.org.mx/robots.txt` | `/app/api/indicadores/...` | `[PERMITIDO / PROHIBIDO]` |
-| `www.inegi.org.mx/robots.txt` | `/app/api/denue/...` | `[PERMITIDO / PROHIBIDO]` |
-| `www.banxico.org.mx/robots.txt` | `/SieAPIRest/...` | `[PERMITIDO / PROHIBIDO]` |
+| `www.inegi.org.mx/robots.txt` | `/app/api/indicadores/...` | **PERMITIDO** |
+| `www.inegi.org.mx/robots.txt` | `/app/api/denue/...` | **PERMITIDO** |
+| `www.banxico.org.mx/robots.txt` | `/SieAPIRest/...` | **PERMITIDO** |
 
-> **[Pegar aquí las capturas del log de Actions con las líneas `robots.txt ... PERMITIDO`, o el texto de cada robots.txt revisado ese día.]**
+Líneas del log de la corrida https://github.com/XFNeons/observatorio-comercio-colima/actions/runs/46936911051:
+
+```
+INFO robots.txt https://www.inegi.org.mx/robots.txt -> ['app', 'api', 'indicadores', 'desarrolladores', 'jsonxml']: PERMITIDO
+INFO robots.txt https://www.banxico.org.mx/robots.txt -> ['SieAPIRest', 'service', 'v1', 'series', '']: PERMITIDO
+INFO robots.txt https://www.inegi.org.mx/robots.txt -> ['app', 'api', 'denue', 'v1', 'consulta']: PERMITIDO
+```
 
 Otras prácticas de buen ciudadano de la red:
 - `User-Agent` que identifica al proyecto con correo de contacto.
@@ -139,6 +145,6 @@ Este documento se revisa en cada entrega. Cambios:
 
 | Versión | Fecha | Cambio |
 |---|---|---|
-| E2 | `[ ]` | Primera versión: fuentes INEGI BIE, Banxico SIE y DENUE |
+| E2 | 2026-12-02 | Primera versión: fuentes INEGI BIE, Banxico SIE y DENUE. El INPC pasa a tomarse de Banxico (`SP1`) |
 
 *Fuente de datos: INEGI (EMEC, INPC, DENUE, Marco Geoestadístico); Banco de México (SIE). Este trabajo no representa una postura oficial del INEGI ni de Banco de México.*

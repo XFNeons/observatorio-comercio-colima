@@ -1,7 +1,7 @@
 # Relatoría de etapa — E1: capas Plata y Oro
 
 **Proyecto:** Observatorio del Comercio al por Menor en Colima
-**Periodo de la etapa:** `[fecha inicio]` – `[fecha fin]`
+**Periodo de la etapa:** 22 de noviembre – 2 de diciembre de 2026
 **Integrantes:** Andrik H. García Morales `[agregar]`
 
 ## 1. Qué nos propusimos
@@ -46,30 +46,39 @@ Todo debía quedar automatizado y ningún dato inválido podía perderse sin dej
 
 ## 4. Resultados
 
-`[COMPLETAR con data/reportes/reporte_calidad.json de la corrida real: tasa de aprobación, motivos más frecuentes de cuarentena, mecanismo de faltantes por serie, atípicos tratados y conservados, variables finales en Oro.]`
+Corrida del 2 de diciembre de 2026 ([log](https://github.com/XFNeons/observatorio-comercio-colima/actions/runs/46936911051)):
+
+- **Integración**: 7,486 registros leídos de 9 capturas → 1,780 registros mensuales (los datos diarios de Banxico se redujeron a promedios mensuales).
+- **Puerta de Calidad**: 1,780 evaluados, 1,780 válidos, **0 en cuarentena (100 % de aprobación)**. Con datos sintéticos las pruebas confirman que cada regla sí manda a cuarentena lo que debe.
+- **Faltantes**: ninguna serie tiene huecos interiores. Las 6 series de la EMEC y el INPC terminan antes que la TIIE (rezago de publicación de 2 a 3 meses): se clasificó como **estructural** y no se imputó. TIIE y tipo de cambio empiezan en 2015 (fuera de cobertura antes de esa fecha).
+- **Atípicos**: 121 detecciones. Se **reemplazaron 8 picos aislados** (p. ej. ingresos de Colima en septiembre de 2012, z robusto = 10.4) y se **conservaron 19** de 2020 por el cierre por COVID-19. Isolation Forest marcó 7 meses multivariados raros, entre ellos abril y mayo de 2020 y abril y mayo de 2021 (efecto base de la recuperación).
+- **Oro**: 144 meses en `panel_colima_mensual` (2015-01 a 2026-12) y 564 filas en `panel_entidades`. Entrenamiento hasta 2025-09; los últimos 12 meses con dato quedan para prueba.
+- **Dato más reciente**: en septiembre de 2026 el índice de ingresos del comercio al por menor de Colima fue 115.8, un **3.0 % más** que un año antes.
+- **Adelanto de E2** (crecimiento anual promedio de ingresos): temporada alta con TIIE alta 2.24 % (24 meses); alta con TIIE baja 4.37 % (18); baja con TIIE alta 2.51 % (43); baja con TIIE baja 4.40 % (44). Con TIIE baja el crecimiento es casi el doble, en ambas temporadas.
 
 ## 5. Problemas que encontramos y cómo los resolvimos
 
 | Problema | Solución |
 |---|---|
-| `[ej. Banxico manda días con 'N/E']` | `[se excluyen del promedio mensual y no van a cuarentena porque la fuente los declara]` |
-| `[ ]` | `[ ]` |
+| Banxico manda días con `N/E` (días inhábiles) | Se excluyen del promedio mensual y no van a cuarentena, porque la fuente los declara como no disponibles |
+| El INPC de INEGI (clave 628194) dejó de actualizarse en 2024-07 | Se toma de Banxico (`SP1`); la Puerta de Calidad valida el mismo rango |
+| Con datos reales todos los eneros salían como atípicos | El Z robusto se aplica a la variación mensual sin su patrón estacional |
 
 ## 6. Aprendizajes del equipo
 
-1. `[ ]`
-2. `[ ]`
-3. `[ ]`
+1. Una Puerta de Calidad que aprueba el 100 % no significa que no sirva: las pruebas con defectos sembrados demuestran que sí detiene lo que debe.
+2. Un atípico no siempre es un error: 2020 es información real y borrarlo sesgaría el pronóstico.
+3. Los faltantes del final de una serie no se imputan: son justo lo que el modelo de E1 tiene que pronosticar.
 
 ## 7. Seguimiento de objetivos de calidad (PSP)
 
 | Objetivo (definido en E0) | Meta | Resultado en E1 |
 |---|---|---|
-| Ejecuciones de Actions en verde | ≥ 95 % | `[ ]` |
-| Series con ≥ 36 periodos y sin error | 100 % | `[ ]` |
-| Defectos encontrados antes del push | ≥ 70 % | `[ ]` |
+| Ejecuciones de Actions en verde | ≥ 95 % | 100 % desde la corrección del 2 de diciembre; 1 de 6 en total por la puesta en marcha (ver relatoría de E0) |
+| Series con ≥ 36 periodos y sin error | 100 % | 100 % (9 de 9) |
+| Defectos encontrados antes del push | ≥ 70 % | 100 % (4 de 4, todos en pruebas con datos sintéticos) |
 
-Horas totales de la etapa: `[sumar calidad/tiempo-*.csv]` · Defectos registrados: `[ ]`
+Horas totales de la etapa: `[sumar calidad/tiempo-*.csv]` · Defectos registrados: 4 (`calidad/defectos-andrik.csv`)
 
 ## 8. Siguiente etapa (E2)
 

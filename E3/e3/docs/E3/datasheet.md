@@ -1,8 +1,8 @@
 # Datasheet for Datasets — Observatorio del Comercio al por Menor en Colima
 
 Ficha técnica según el formato *Datasheets for Datasets* (Gebru et al., 2021, *Communications of the ACM* 64(12)).
-Versión del dataset: **`[1.0.0]`** · Fecha de corte: **`[AAAA-MM-DD]`** · Licencia: **CC BY 4.0**
-Descarga: Release `dataset-v[1.0.0]` del repositorio https://github.com/XFNeons/E0 (archivo `ocmc-comercio-menor-colima-v[1.0.0].zip`) o la carpeta `E3/e3/dataset/`.
+Versión del dataset: **1.0.1** · Fecha de corte: **2026-12-02** · Licencia: **CC BY 4.0**
+Descarga: Release [`dataset-v1.0.1`](https://github.com/XFNeons/observatorio-comercio-colima/releases/tag/dataset-v1.0.1) del repositorio https://github.com/XFNeons/observatorio-comercio-colima (archivo `ocmc-comercio-menor-colima-v1.0.1.zip`) o la carpeta `E3/e3/dataset/`.
 
 Los números entre corchetes se copian de `E3/e3/dataset/ESTADISTICAS.md`, que se genera automáticamente al publicar.
 
@@ -28,12 +28,12 @@ Nadie. Es un proyecto académico que usa datos públicos e infraestructura gratu
 
 | Tabla | Una fila es… | Filas |
 |---|---|---|
-| `panel_colima_mensual.csv` | un mes en Colima (2015 a la fecha de corte) | `[ ]` |
-| `panel_entidades.csv` | un mes en una entidad (Colima, Jalisco, Michoacán, Nayarit) | `[ ]` |
+| `panel_colima_mensual.csv` | un mes en Colima (2015-01 a 2026-12) | 144 |
+| `panel_entidades.csv` | un mes en una entidad (Colima, Jalisco, Michoacán, Nayarit) | 564 |
 | `comercio_municipios.csv` / `.geojson` | un municipio de Colima | 10 |
-| `comercio_hexagonos.geojson` | un hexágono de 1 km de lado con al menos un establecimiento | `[ ]` |
+| `comercio_hexagonos.geojson` | un hexágono de 1 km de lado con al menos un establecimiento | 182 (38 con conteo suprimido) |
 | `comparativo_estados.csv` | una entidad federativa | 4 |
-| `linaje_series.csv`, `linaje_geo.csv` | una celda o un establecimiento de origen de una fila de Oro | `[ ]` |
+| `linaje_series.csv`, `linaje_geo.csv` | una celda o un establecimiento de origen de una fila de Oro | 3,318 y 28,748 |
 
 **¿Es una muestra o la población completa?**
 - Las series de la EMEC son **estimaciones de una encuesta por muestreo** de INEGI. Cubren empresas comerciales formales; no son un censo.
@@ -95,7 +95,7 @@ Con extractores automáticos (`E0/src/extractor_bronce.py` y `E2/e2/src/extracto
 Solo el equipo de estudiantes; no hubo trabajo pagado ni *crowdsourcing*.
 
 **¿En qué periodo se recolectó?**
-Desde `[fecha de la primera captura]` hasta la fecha de corte. Los datos cubren periodos anteriores (series históricas de 2008 en adelante).
+La primera captura completa fue el 2 de diciembre de 2026, que también es la fecha de corte de esta versión. Los datos cubren periodos anteriores (series históricas de 2008 en adelante).
 
 **¿Hubo revisión ética?**
 Sí, la declaración `E2/e2/docs/etica-datos.md`: términos de uso, robots.txt, licencias, minimización, supresión y sesgos. No intervinieron personas como sujetos de estudio. La única persona consultada fue la de la entrevista de campo, que dio su consentimiento informado y no aparece en el dataset.
@@ -169,7 +169,7 @@ Sí, en el mismo repositorio: `E1/e1/src`, `E2/e2/src` y `E3/e3/src`, con prueba
 
 ## 7. Mantenimiento
 
-- **Responsable:** el equipo del observatorio (`[correo de contacto]`). Los errores se reportan en *Issues* del repositorio.
+- **Responsable:** el equipo del observatorio (andrikjack55@gmail.com). Los errores se reportan en *Issues* del repositorio.
 - **Actualización:** las capas Plata y Oro se recalculan solas cada semana cuando hay datos nuevos. Se publica una **versión nueva** del dataset (versionado semántico) cuando cambian datos o esquema:
   - *mayor*: cambio de esquema
   - *menor*: nuevos meses o fuentes

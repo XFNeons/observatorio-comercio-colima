@@ -3,11 +3,11 @@
 | Campo | Valor |
 |---|---|
 | Proyecto | Observatorio del Comercio al por Menor en Colima (OCMC) |
-| Repositorio | https://github.com/XFNeons/E0 (carpeta `E1/e1/`) |
+| Repositorio | https://github.com/XFNeons/observatorio-comercio-colima (carpeta `E1/e1/`) |
 | Tag | `e1` |
 | Fecha de entrega | `[AAAA-MM-DD]` |
 | Integrantes | Andrik H. García Morales `[agregar resto del equipo]` |
-| Corrida de Actions que generó Plata/Oro | `[URL de la corrida en verde]` |
+| Corrida de Actions que generó Plata/Oro | https://github.com/XFNeons/observatorio-comercio-colima/actions/runs/46936911051 |
 
 ## 1. Arquitectura
 
@@ -47,7 +47,7 @@ Todo corre en automático en GitHub Actions (`.github/workflows/captura-bronce.y
 | Puerta de Calidad con Pandera y cuarentena con motivo | `src/calidad.py`, notebook §2 | ☑ |
 | Pruebas automáticas | `tests/test_pipeline.py` (13 pruebas) | ☑ |
 | Notebook ejecutado con salidas y datos reales | `docs/E1/limpieza.ipynb` | ☐ |
-| Relatoría de etapa | `docs/relatoria-E1.md` | ☐ completar |
+| Relatoría de etapa | `docs/relatoria-E1.md` | ☑ |
 
 ## 3. Cómo ejecutar
 
@@ -79,14 +79,14 @@ Códigos de salida del pipeline: `0` correcto, `2` Puerta cerrada por falla de e
 
 | Métrica | Valor |
 |---|---|
-| Registros evaluados | `[ ]` |
-| Registros válidos → Plata | `[ ]` |
-| Registros en cuarentena | `[ ]` |
-| Tasa de aprobación | `[ ]` |
-| Conflictos de revisión resueltos | `[ ]` |
-| Celdas imputadas (lineal / estacional) | `[ ]` |
-| Atípicos reemplazados / conservados | `[ ]` |
-| Variables seleccionadas para Oro | `[ ]` |
+| Registros evaluados | 1,780 (9 series mensuales; 7,486 registros leídos de Bronce) |
+| Registros válidos → Plata | 1,780 |
+| Registros en cuarentena | 0 (las pruebas con datos sintéticos sí ejercitan cada regla) |
+| Tasa de aprobación | 100 % |
+| Conflictos de revisión resueltos | 0 (primera captura; se activarán cuando INEGI revise cifras preliminares) |
+| Celdas imputadas (lineal / estacional) | 0 / 0: no hay huecos interiores. Faltan los 3 meses que INEGI aún no publica (estructural, no se imputa) |
+| Atípicos reemplazados / conservados | 8 picos aislados reemplazados · 19 conservados por COVID-19 · 45 marcados para revisión |
+| Variables seleccionadas para Oro | ingresos, personal y remuneraciones de Colima, INPC, TIIE y tipo de cambio (ninguna con \|r\| ≥ 0.95) |
 
 ## 6. Pendientes conocidos
 

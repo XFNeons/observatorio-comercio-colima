@@ -2,7 +2,7 @@
 
 **Observatorio del Comercio al por Menor en Colima (OCMC)**
 Proyecto integrador · Instituto Tecnológico de Colima · Noviembre de 2026
-Repositorio: `XFNeons/E0` (carpeta `E0/`) · Integrantes: Andrik Huemanc García Morales *(agregar al resto del equipo)*
+Repositorio: `XFNeons/observatorio-comercio-colima` (carpeta `E0/`) · Integrantes: Andrik Huemanc García Morales *(agregar al resto del equipo)*
 
 ---
 
@@ -100,8 +100,8 @@ El comercio al por menor es uno de los principales empleadores de Colima y es mu
 
 | # | Fuente | Qué aportamos | Acceso | Frecuencia | Periodos disponibles |
 |---|---|---|---|---|---|
-| 1 | **INEGI — Banco de Información Económica (BIE)**, Encuesta Mensual sobre Empresas Comerciales (EMEC) e INPC | Variable objetivo (E1), grupos de E3, factor inflación (E2) | API de Indicadores v2.0 (JSON), con token gratuito | Mensual | EMEC por entidad: desde 2008 (más de 200 meses) |
-| 2 | **Banco de México — Sistema de Información Económica (SIE)** | Factores de E2: TIIE a 28 días y tipo de cambio FIX | API REST SIE (JSON), con token gratuito enviado en el encabezado `Bmx-Token` | Diaria / mensual | Desde 2015 en la configuración (más de 130 meses) |
+| 1 | **INEGI — Banco de Información Económica (BIE)**, Encuesta Mensual sobre Empresas Comerciales (EMEC) | Variable objetivo (E1) y grupos de E3 | API de Indicadores v2.0 (JSON), con token gratuito | Mensual | EMEC por entidad: desde 2008 (más de 200 meses) |
+| 2 | **Banco de México — Sistema de Información Económica (SIE)** | Factores de E2: TIIE a 28 días, tipo de cambio FIX e INPC (dato de INEGI difundido por Banxico) | API REST SIE (JSON), con token gratuito enviado en el encabezado `Bmx-Token` | Diaria / mensual | Desde 2015 en la configuración (más de 130 meses) |
 
 Ambas fuentes superan holgadamente el mínimo de 36 periodos requeridos.
 
@@ -110,7 +110,7 @@ Ambas fuentes superan holgadamente el mínimo de 36 periodos requeridos.
 | Criterio | INEGI | Banxico |
 |---|---|---|
 | **Tipo de acceso** | API oficial documentada para desarrolladores; no se hace scraping de páginas HTML. | API oficial documentada; no se hace scraping. |
-| **robots.txt** | El extractor descarga y evalúa `https://www.inegi.org.mx/robots.txt` con `urllib.robotparser` en cada ejecución y se detiene si la ruta `/app/api/` está prohibida. El resultado queda en el log de GitHub Actions. `[Pegar aquí captura o texto del robots.txt revisado el día de la entrega]` | Mismo procedimiento con `https://www.banxico.org.mx/robots.txt` para la ruta `/SieAPIRest/`. `[Pegar captura]` |
+| **robots.txt** | El extractor descarga y evalúa `https://www.inegi.org.mx/robots.txt` con `urllib.robotparser` en cada ejecución y se detiene si la ruta `/app/api/` está prohibida. El resultado queda en el log de GitHub Actions. **Verificado el 2 de diciembre de 2026:** `robots.txt https://www.inegi.org.mx/robots.txt -> ['app', 'api', 'indicadores', 'desarrolladores', 'jsonxml']: PERMITIDO` ([corrida](https://github.com/XFNeons/observatorio-comercio-colima/actions/runs/46936911051)). | Mismo procedimiento con `https://www.banxico.org.mx/robots.txt` para la ruta `/SieAPIRest/`. **Verificado el 2 de diciembre de 2026:** `robots.txt https://www.banxico.org.mx/robots.txt -> ['SieAPIRest', 'service', 'v1', 'series']: PERMITIDO`. |
 | **Términos de uso** | Los Términos de Libre Uso de la Información del INEGI permiten copiar, distribuir y usar la información, siempre que no se alteren los metadatos, se cite la fuente ("Fuente: INEGI, EMEC") y no se presente el trabajo como postura oficial del INEGI. | El uso del API requiere un token personal de consulta y está sujeto a límites de número de consultas y a la "Salvedad de uso" publicada por Banxico; se citará "Fuente: Banco de México, SIE". |
 | **Datos personales** | No hay: son agregados estadísticos por entidad. La EMEC protege la confidencialidad de los informantes por ley. | No hay: indicadores financieros agregados. |
 | **Carga al servidor** | Una petición por serie, pausa de 2 s entre peticiones, reintentos con espera exponencial y ejecución semanal. Si el contenido no cambió, no se guarda de nuevo. | Igual; dos peticiones por ejecución. |

@@ -1,7 +1,7 @@
 # Relatoría de etapa — E2: fuente geoespacial, linaje y ética
 
 **Proyecto:** Observatorio del Comercio al por Menor en Colima
-**Periodo:** `[fecha inicio]` – `[fecha fin]`
+**Periodo:** 23 de noviembre – 2 de diciembre de 2026
 **Integrantes:** Andrik H. García Morales `[agregar]`
 
 ## 1. Qué nos propusimos
@@ -41,7 +41,15 @@
 
 ## 4. Resultados
 
-`[COMPLETAR con reporte_geo.json y los mapas: establecimientos por municipio, municipio con más competencia (menor distancia mediana), % de micronegocios, diferencia contra Cuantificar, celdas suprimidas.]`
+Corrida del 2 de diciembre de 2026 ([log](https://github.com/XFNeons/observatorio-comercio-colima/actions/runs/46936911051)):
+
+- **14,401 establecimientos** de comercio al por menor en Colima pasaron la Puerta de Calidad. No hubo cuarentena ni duplicados, y el total coincide **exactamente** con el conteo oficial de `Cuantificar` en los 10 municipios.
+- **Concentración**: Colima (3,698), Manzanillo (3,582), Tecomán (2,601) y Villa de Álvarez (2,366) suman el **85 %** del comercio del estado.
+- **Tamaño**: el **89.3 %** son micronegocios (0 a 5 personas). La proporción es menor en la capital (85.1 %) y mayor en los municipios rurales (94–95 %). En Jalisco es 92.7 %, en Michoacán 95.8 % y en Nayarit 93.6 %.
+- **Competencia**: la distancia mediana al competidor más cercano del mismo giro va de 37 m (Minatitlán) y 42 m (Manzanillo) a 65–66 m (Villa de Álvarez y Comala).
+- **Altas recientes en el directorio** (últimos 24 meses): 6.1 % en Colima y 5.0 % en Villa de Álvarez, contra menos de 3 % en el resto.
+- **Hexágonos de 1 km**: 182 con al menos un establecimiento. Se publican 144 y se suprimen 38 que tienen menos de 3. La celda más densa supera los 300 establecimientos por km², en el centro de Tecomán.
+- **Linaje**: 28,802 filas que llevan de 192 filas de Oro hasta su CLEE y su archivo Bronce.
 
 ![Densidad de comercio](E2/img/mapa_densidad_hexagonos.png)
 
@@ -51,21 +59,21 @@
 |---|---|
 | La API del DENUE devuelve texto en lugar de una lista cuando no hay resultados | `_get_json` trata cualquier respuesta que no sea lista como página vacía |
 | El mismo establecimiento aparecía dos veces | Duplicado exacto: se conserva el primero y la copia va a cuarentena |
-| `[ ]` | `[ ]` |
+| La consulta `Cuantificar` del DENUE tardaba más de 60 s y el workflow se detenía sin guardar nada | Tiempo de espera de 180 s, un estrato que falla no detiene a los demás, y el paso del DENUE ya no bloquea el resto del pipeline |
 
 ## 6. Aprendizajes
 
-1. `[ ]`
-2. `[ ]`
-3. `[ ]`
+1. Un dato público no es lo mismo que un dato que debamos publicar: el DENUE trae nombres y teléfonos, y no los necesitamos.
+2. Contrastar dos métodos de la misma fuente (puntos contra `Cuantificar`) es una prueba de calidad barata y muy convincente.
+3. El tamaño de la celda cambia el mapa (MAUP), así que conviene publicar dos escalas: municipio y hexágono.
 
 ## 7. Objetivos de calidad (PSP)
 
 | Objetivo | Meta | Resultado E2 |
 |---|---|---|
-| Ejecuciones de Actions en verde | ≥ 95 % | `[ ]` |
-| Filas de Oro con linaje completo | 100 % | `[ ]` |
-| Defectos encontrados antes del push | ≥ 70 % | `[ ]` |
+| Ejecuciones de Actions en verde | ≥ 95 % | 100 % desde la corrección del DENUE |
+| Filas de Oro con linaje completo | 100 % | 100 % (E1: 0 filas sin linaje; E2: 192 de 192) |
+| Defectos encontrados antes del push | ≥ 70 % | 80 % (4 de 5; el tiempo de espera del DENUE apareció en producción) |
 
 ## 8. Siguiente etapa
 

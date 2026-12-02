@@ -1,0 +1,10 @@
+serie,faltantes,pct,al_inicio,interiores,al_final,p_valor_minimo,mecanismo,accion
+ingresos_colima,3,1.32,0,0,3,,estructural (rezago de publicación),no imputar; el modelo de E1 pronostica esos meses
+ingresos_jalisco,3,1.32,0,0,3,,estructural (rezago de publicación),no imputar; el modelo de E1 pronostica esos meses
+ingresos_michoacan,3,1.32,0,0,3,,estructural (rezago de publicación),no imputar; el modelo de E1 pronostica esos meses
+ingresos_nayarit,3,1.32,0,0,3,,estructural (rezago de publicación),no imputar; el modelo de E1 pronostica esos meses
+inpc,86,37.72,84,0,2,,estructural (rezago de publicación),no imputar; el modelo de E1 pronostica esos meses
+personal_colima,3,1.32,0,0,3,,estructural (rezago de publicación),no imputar; el modelo de E1 pronostica esos meses
+remuneraciones_colima,3,1.32,0,0,3,,estructural (rezago de publicación),no imputar; el modelo de E1 pronostica esos meses
+tiie,84,36.84,84,0,0,,fuera de cobertura (la fuente inicia en 2015-01-01),no imputar; el análisis usa la ventana común desde 2015-01-01
+tipo_cambio,84,36.84,84,0,0,,fuera de cobertura (la fuente inicia en 2015-01-01),no imputar; el análisis usa la ventana común desde 2015-01-01

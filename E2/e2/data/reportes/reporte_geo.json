@@ -1,0 +1,96 @@
+{
+  "puerta": {
+    "evaluados": 14401,
+    "validos": 14401,
+    "cuarentena": 0,
+    "por_regla": {},
+    "duplicados_exactos": 0
+  },
+  "municipios": 10,
+  "consistencia_cuantificar": [
+    {
+      "cve_mun": "001",
+      "municipio": "Armería",
+      "establecimientos": 572,
+      "total_cuantificar": 572,
+      "diferencia_pct": 0.0
+    },
+    {
+      "cve_mun": "002",
+      "municipio": "Colima",
+      "establecimientos": 3698,
+      "total_cuantificar": 3698,
+      "diferencia_pct": 0.0
+    },
+    {
+      "cve_mun": "003",
+      "municipio": "Comala",
+      "establecimientos": 340,
+      "total_cuantificar": 340,
+      "diferencia_pct": 0.0
+    },
+    {
+      "cve_mun": "004",
+      "municipio": "Coquimatlán",
+      "establecimientos": 358,
+      "total_cuantificar": 358,
+      "diferencia_pct": 0.0
+    },
+    {
+      "cve_mun": "005",
+      "municipio": "Cuauhtémoc",
+      "establecimientos": 585,
+      "total_cuantificar": 585,
+      "diferencia_pct": 0.0
+    },
+    {
+      "cve_mun": "006",
+      "municipio": "Ixtlahuacán",
+      "establecimientos": 106,
+      "total_cuantificar": 106,
+      "diferencia_pct": 0.0
+    },
+    {
+      "cve_mun": "007",
+      "municipio": "Manzanillo",
+      "establecimientos": 3582,
+      "total_cuantificar": 3582,
+      "diferencia_pct": 0.0
+    },
+    {
+      "cve_mun": "008",
+      "municipio": "Minatitlán",
+      "establecimientos": 193,
+      "total_cuantificar": 193,
+      "diferencia_pct": 0.0
+    },
+    {
+      "cve_mun": "009",
+      "municipio": "Tecomán",
+      "establecimientos": 2601,
+      "total_cuantificar": 2601,
+      "diferencia_pct": 0.0
+    },
+    {
+      "cve_mun": "010",
+      "municipio": "Villa de Álvarez",
+      "establecimientos": 2366,
+      "total_cuantificar": 2366,
+      "diferencia_pct": 0.0
+    }
+  ],
+  "hexagonos": {
+    "total": 182,
+    "suprimidos": 38
+  },
+  "mapas": [
+    "mapa_densidad_hexagonos.png",
+    "mapa_municipios.png",
+    "mapa_interactivo.html"
+  ],
+  "geopandas": true,
+  "linaje": {
+    "filas": 28802,
+    "filas_oro_rastreadas": 192
+  }
+}

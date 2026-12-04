@@ -1,0 +1,14 @@
+{
+  "titulo": "Observatorio del Comercio al por Menor en Colima",
+  "subtitulo": "Reporte técnico ejecutivo final · Entrega E4",
+  "institucion": "Tecnológico Nacional de México · Instituto Tecnológico de Colima",
+  "carrera": "Ingeniería Informática",
+  "materia": "Ingeniería de Datos · Proyecto integrador",
+  "integrantes": [
+    {"nombre": "Andrik Huemanc García Morales", "numero_control": "22460467"}
+  ],
+  "fecha": "4 de diciembre de 2026",
+  "lugar": "Villa de Álvarez, Colima",
+  "portada_imagen": "portada.png",
+  "entrevista": null
+}

@@ -99,6 +99,13 @@ jobs:
         run: if [ -d E3/e3/tests ]; then python -m unittest discover -s E3/e3/tests -v; else echo "E3 aún no está en el repo"; fi
         working-directory: .
 
+      - name: E4 - pruebas y pronóstico a 6 meses
+        working-directory: .
+        run: |
+          if [ -d E4/e4/tests ]; then
+            cd E4/e4 && python -m unittest discover -s tests -v && python -m src.analisis > /dev/null
+          fi
+
       - name: Guardar datos en el repositorio
         working-directory: .
         run: |
@@ -107,9 +114,10 @@ jobs:
           git add E0/data/bronze
           git add E1/e1/data 2>/dev/null || true
           git add E2/e2/data E2/e2/docs/E2/img 2>/dev/null || true
+          git add E4/e4/data E4/e4/docs/E4/img 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "Sin cambios en los datos"
           else
             git commit -m "datos: captura Bronce y pipeline Plata/Oro $(date -u +%Y-%m-%dT%H:%MZ)"
-            git push
+            git pull --rebase && git push
           fi

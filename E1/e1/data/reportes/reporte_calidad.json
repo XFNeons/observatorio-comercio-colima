@@ -1,7 +1,7 @@
 {
   "integracion": {
-    "registros_bronce": 7486,
-    "capturas_leidas": 9,
+    "registros_bronce": 13483,
+    "capturas_leidas": 11,
     "series": [
       "emec_menor_ingresos_colima",
       "emec_menor_ingresos_jalisco",
@@ -18,7 +18,7 @@
     "registros_integrados": 1780
   },
   "puerta_de_calidad": {
-    "corrida_utc": "2026-12-02T21:23:48+00:00",
+    "corrida_utc": "2026-12-04T17:03:15+00:00",
     "registros_evaluados": 1780,
     "registros_validos": 1780,
     "registros_en_cuarentena": 0,

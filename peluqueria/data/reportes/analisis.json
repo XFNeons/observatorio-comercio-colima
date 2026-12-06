@@ -225,8 +225,29 @@
     "pct_citas_sin_cliente_id": 56.5
   },
   "competencia": {
-    "disponible": false,
-    "nota": "Sin captura del DENUE de peluquerías (requiere DENUE_TOKEN)"
+    "disponible": true,
+    "establecimientos_estado": 2402,
+    "conteo_oficial_estado": 2402,
+    "diferencia_vs_oficial_pct": 0.0,
+    "en_cuarentena": 0,
+    "municipio_del_negocio": "Villa de Álvarez",
+    "establecimientos_municipio": 569,
+    "anillos": {
+      "500m": {
+        "establecimientos": 20,
+        "altas_ultimos_24m": 12
+      },
+      "1000m": {
+        "establecimientos": 100,
+        "altas_ultimos_24m": 49
+      }
+    },
+    "competidor_mas_cercano_m": 89.0,
+    "micro_pct_estado": 98.8,
+    "altas_ultimos_24m_estado": 1340,
+    "fecha_alta_mas_reciente": "2026-11-01",
+    "celdas_publicadas": 282,
+    "celdas_suprimidas": 167
   },
   "meses_casi_llenos": [],
   "recomendaciones": [
@@ -234,6 +255,7 @@
     "Turnos casi llenos (≥85 % de sillas): Sábado 18:00, Viernes 18:00, Domingo 12:00. Ten a todo el personal en esas horas y evita programar servicios largos (mechas, keratina) ahí.",
     "Horas valle (<35 % ocupado): Miércoles 10:00. Úsalas para promociones (2×1 en barba, descuento a estudiantes) o para citas de color, que tardan más.",
     "En los últimos 12 meses no llegaron 339 citas (≈$91,600 perdidos). El canal con más faltas es Redes sociales (8.9 %): confirma por WhatsApp un día antes y pide anticipo en servicios de más de una hora.",
-    "En días de quincena llegan 6 % más clientes que en un día comparable. Lanza las promociones fuera de quincena, cuando hay sillas libres."
+    "En días de quincena llegan 6 % más clientes que en un día comparable. Lanza las promociones fuera de quincena, cuando hay sillas libres.",
+    "Hay 20 salones y peluquerías a menos de 500 m (100 a menos de 1 km); 12 abrieron en los últimos dos años. Diferénciate por especialidad y por puntualidad en la cita, no por precio."
   ]
 }

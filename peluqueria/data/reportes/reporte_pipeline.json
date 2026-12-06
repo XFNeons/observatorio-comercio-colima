@@ -1,0 +1,47 @@
+{
+  "generado_utc": "2026-12-06T21:21:22+00:00",
+  "negocio": "Peluquería de ejemplo",
+  "datos_de_ejemplo": true,
+  "bronce": {
+    "archivos": 48,
+    "filas": 29702
+  },
+  "integracion": {
+    "duplicados_exactos_eliminados": 2785,
+    "correcciones_de_formato": {
+      "precio_con_formato": 16,
+      "servicio_normalizado": 7,
+      "fecha_dd_mm_aaaa": 6186
+    }
+  },
+  "puerta_de_calidad": {
+    "corrida_utc": "2026-12-06T21:21:21+00:00",
+    "citas_evaluadas": 26917,
+    "citas_validas": 26893,
+    "citas_en_cuarentena": 24,
+    "tasa_aprobacion": 0.9991,
+    "cuarentena_por_regla": {
+      "precio_plausible": 8,
+      "isin": 6,
+      "multiple_fields_uniqueness": 6,
+      "dentro_de_horario": 4,
+      "no_negativo": 3,
+      "not_nullable": 2,
+      "propina_razonable": 1
+    }
+  },
+  "plata": {
+    "citas": 26893,
+    "desde": "2022-12-01",
+    "hasta": "2026-11-29"
+  },
+  "oro": {
+    "dias": 1460,
+    "meses": 48,
+    "pesos_reales_de": "2026-10-01"
+  },
+  "competencia": {
+    "disponible": false,
+    "nota": "Sin captura del DENUE de peluquerías (requiere DENUE_TOKEN)"
+  }
+}

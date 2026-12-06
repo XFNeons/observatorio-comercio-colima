@@ -1,5 +1,8 @@
 # Observatorio del Comercio al por Menor en Colima
 
+> **Rama `peluqueria`:** esta rama adapta el observatorio a una peluquería o salón de belleza: citas del negocio + competencia del DENUE (SCIAN 812110) + INPC. Todo está en [`peluqueria/`](peluqueria), y su guía es [`peluqueria/README.md`](peluqueria/README.md). Las entregas E0–E4 del comercio al por menor siguen intactas en `main` y en sus tags.
+
+
 Proyecto integrador de **Ingeniería de Datos** · Instituto Tecnológico de Colima (TecNM)
 
 **Pregunta detonadora:** ¿cómo se comportarán los ingresos del comercio al por menor en Colima en los próximos seis meses, qué factores los explican (temporada, tasas de interés, inflación, tipo de cambio) y en qué se diferencia Colima de sus estados vecinos?

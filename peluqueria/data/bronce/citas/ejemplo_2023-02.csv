@@ -1,0 +1,426 @@
+id_cita,fecha,hora_inicio,servicio,estilista,cliente_id,canal,estado,precio,propina,metodo_pago
+10882,29/01/2023,10:00,Alaciado o planchado,Estilista B,,Sin cita,atendida,260,45,efectivo
+10879,29/01/2023,10:15,Corte dama,Estilista B,C-0009,WhatsApp,atendida,210,0,efectivo
+10881,29/01/2023,11:15,Corte dama,Estilista A,,WhatsApp,atendida,210,25,tarjeta
+10886,29/01/2023,11:30,Peinado,Estilista B,C-0073,WhatsApp,atendida,300,25,efectivo
+10884,29/01/2023,11:45,Peinado,Estilista A,C-0017,WhatsApp,no_show,0,0,
+10885,29/01/2023,12:30,Barba,Estilista A,,Sin cita,atendida,90,0,efectivo
+10880,29/01/2023,13:15,Corte dama,Estilista A,,Teléfono,atendida,210,25,efectivo
+10883,29/01/2023,13:15,Corte dama,Estilista A,,Sin cita,atendida,210,30,efectivo
+10887,29/01/2023,14:00,Peinado,Estilista A,C-0106,WhatsApp,no_show,0,0,
+10900,31/01/2023,10:15,Corte y barba,Estilista B,,Sin cita,atendida,190,0,efectivo
+10892,31/01/2023,11:00,Corte caballero,Estilista B,C-0067,Teléfono,atendida,130,0,efectivo
+10888,31/01/2023,11:15,Corte caballero,Estilista B,,Sin cita,atendida,130,0,transferencia
+10898,31/01/2023,11:45,Corte caballero,Estilista A,,Sin cita,atendida,130,0,efectivo
+10903,31/01/2023,12:30,Corte caballero,Estilista A,,Sin cita,atendida,130,0,efectivo
+10890,31/01/2023,13:00,Tratamiento o keratina,Estilista B,C-0107,WhatsApp,atendida,1020,190,efectivo
+10894,31/01/2023,13:15,Corte caballero,Estilista A,,Sin cita,atendida,130,20,efectivo
+10897,31/01/2023,14:15,Alaciado o planchado,Estilista A,,WhatsApp,atendida,260,0,efectivo
+10896,31/01/2023,14:45,Corte caballero,Estilista B,,WhatsApp,cancelada,0,0,
+10889,31/01/2023,15:15,Corte y barba,Estilista B,,Sin cita,atendida,190,20,efectivo
+10902,31/01/2023,15:45,Corte caballero,Estilista B,,WhatsApp,atendida,130,20,efectivo
+10893,31/01/2023,16:30,Barba,Estilista B,,Teléfono,atendida,90,10,efectivo
+10895,31/01/2023,17:00,Mechas o rayitos,Estilista A,,Sin cita,atendida,770,65,transferencia
+10891,31/01/2023,17:30,Corte infantil,Estilista B,,Sin cita,atendida,100,15,transferencia
+10899,31/01/2023,18:00,Corte caballero,Estilista A,,Sin cita,atendida,130,0,tarjeta
+10904,31/01/2023,19:15,Corte infantil,Estilista B,C-0092,WhatsApp,atendida,100,0,efectivo
+10901,31/01/2023,19:30,Corte caballero,Estilista B,,Sin cita,atendida,130,0,efectivo
+10918,01/02/2023,10:00,Peinado,Estilista A,,Teléfono,atendida,300,40,efectivo
+10912,01/02/2023,10:30,Tinte,Estilista A,,WhatsApp,atendida,550,0,efectivo
+10913,01/02/2023,10:45,Mechas o rayitos,Estilista B,C-0017,WhatsApp,no_show,0,0,
+10914,01/02/2023,11:15,Peinado,Estilista A,,Sin cita,atendida,300,60,efectivo
+10908,01/02/2023,12:45,Mechas o rayitos,Estilista A,,Sin cita,atendida,770,100,efectivo
+10916,01/02/2023,12:45,Corte dama,Estilista A,,Sin cita,atendida,210,0,efectivo
+10911,01/02/2023,13:45,Corte dama,Estilista B,,Sin cita,atendida,210,0,efectivo
+10910,01/02/2023,14:30,Corte caballero,Estilista B,,Sin cita,atendida,130,25,tarjeta
+10907,01/02/2023,15:15,Corte caballero,Estilista A,C-0066,Redes sociales,atendida,130,0,efectivo
+10909,01/02/2023,15:30,Corte dama,Estilista B,,WhatsApp,atendida,210,0,efectivo
+10915,01/02/2023,16:15,Alaciado o planchado,Estilista B,C-0079,WhatsApp,atendida,260,0,tarjeta
+10917,01/02/2023,16:30,Peinado,Estilista A,C-0079,WhatsApp,atendida,300,0,efectivo
+10905,01/02/2023,17:30,Mechas o rayitos,Estilista B,,WhatsApp,atendida,770,0,efectivo
+10906,01/02/2023,17:30,Tratamiento o keratina,Estilista B,,WhatsApp,atendida,1020,130,transferencia
+10937,02/02/2023,10:00,Corte y barba,Estilista A,,WhatsApp,atendida,190,30,tarjeta
+10938,02/02/2023,10:00,Corte y barba,Estilista B,,Teléfono,atendida,190,0,tarjeta
+10931,02/02/2023,10:45,Tratamiento o keratina,Estilista B,,WhatsApp,atendida,1020,90,efectivo
+10919,02/02/2023,11:00,Corte dama,Estilista B,C-0108,Teléfono,atendida,210,0,tarjeta
+10929,02/02/2023,11:30,Tratamiento o keratina,Estilista A,C-0109,WhatsApp,no_show,0,0,
+10928,02/02/2023,11:45,Tinte,Estilista A,,WhatsApp,atendida,550,0,transferencia
+10932,02/02/2023,13:15,Alaciado o planchado,Estilista A,C-0041,Teléfono,atendida,260,0,efectivo
+10921,02/02/2023,13:45,Tinte,Estilista B,,WhatsApp,atendida,550,0,efectivo
+10939,02/02/2023,14:15,Corte caballero,Estilista A,,Sin cita,atendida,130,0,transferencia
+10920,02/02/2023,14:45,Corte caballero,Estilista A,,Sin cita,atendida,130,0,efectivo
+10930,02/02/2023,15:15,Corte caballero,Estilista B,C-0040,WhatsApp,atendida,130,0,efectivo
+10934,02/02/2023,16:00,Corte caballero,Estilista A,,WhatsApp,atendida,130,0,efectivo
+10935,02/02/2023,16:00,Corte caballero,Estilista A,,WhatsApp,atendida,130,15,transferencia
+10927,02/02/2023,16:30,Corte caballero,Estilista A,,Sin cita,atendida,130,0,efectivo
+10922,02/02/2023,16:45,Corte caballero,Estilista A,C-0076,Teléfono,atendida,130,0,efectivo
+10924,02/02/2023,17:15,Barba,Estilista B,C-0100,WhatsApp,atendida,90,0,efectivo
+10925,02/02/2023,17:30,Tinte,Estilista B,C-0045,Teléfono,atendida,550,75,efectivo
+10923,02/02/2023,17:45,Corte caballero,Estilista B,,WhatsApp,atendida,130,0,efectivo
+10933,02/02/2023,18:15,Corte caballero,Estilista A,C-0100,WhatsApp,atendida,130,0,efectivo
+10936,02/02/2023,18:45,Corte caballero,Estilista A,,Sin cita,atendida,130,0,efectivo
+10926,02/02/2023,19:15,Corte dama,Estilista B,C-0036,WhatsApp,atendida,210,25,tarjeta
+10947,03/02/2023,10:30,Corte caballero,Estilista A,,WhatsApp,atendida,130,0,efectivo
+10950,03/02/2023,10:30,Corte caballero,Estilista B,C-0014,WhatsApp,atendida,130,0,efectivo
+10952,03/02/2023,11:45,Corte dama,Estilista B,C-0063,WhatsApp,atendida,210,35,tarjeta
+10954,03/02/2023,11:45,Corte caballero,Estilista B,C-0110,WhatsApp,atendida,130,0,transferencia
+10943,03/02/2023,13:00,Corte caballero,Estilista B,,Sin cita,atendida,130,0,efectivo
+10945,03/02/2023,13:15,Corte caballero,Estilista B,,Sin cita,atendida,130,20,tarjeta
+10958,03/02/2023,13:30,Tinte,Estilista B,,WhatsApp,atendida,550,55,efectivo
+10953,03/02/2023,13:45,Peinado,Estilista A,,Sin cita,atendida,300,0,efectivo
+10957,03/02/2023,13:45,Corte caballero,Estilista B,C-0111,Teléfono,no_show,0,0,
+10951,03/02/2023,15:15,Corte caballero,Estilista A,,WhatsApp,atendida,130,0,efectivo
+10942,03/02/2023,15:30,Corte y barba,Estilista A,C-0015,WhatsApp,atendida,190,0,efectivo
+10949,03/02/2023,16:45,Barba,Estilista A,C-0109,WhatsApp,atendida,90,0,efectivo
+10946,03/02/2023,17:15,Corte caballero,Estilista A,,Sin cita,atendida,130,10,transferencia
+10956,03/02/2023,17:15,Corte dama,Estilista A,,Sin cita,atendida,210,0,tarjeta
+10940,03/02/2023,18:00,Barba,Estilista A,,WhatsApp,atendida,90,0,efectivo
+10955,03/02/2023,18:15,Corte infantil,Estilista B,C-0050,WhatsApp,atendida,100,0,efectivo
+10944,03/02/2023,18:45,Corte dama,Estilista B,C-0042,WhatsApp,atendida,210,30,efectivo
+10948,03/02/2023,18:45,Corte caballero,Estilista A,,WhatsApp,atendida,130,0,efectivo
+10941,03/02/2023,19:15,Corte dama,Estilista B,,Redes sociales,atendida,210,0,efectivo
+10971,04/02/2023,09:00,Corte caballero,Estilista A,,Sin cita,atendida,130,10,efectivo
+10974,04/02/2023,09:15,Mechas o rayitos,Estilista B,C-0110,WhatsApp,atendida,770,85,efectivo
+10962,04/02/2023,09:45,Corte caballero,Estilista B,C-0061,Teléfono,cancelada,0,0,
+10973,04/02/2023,10:15,Corte dama,Estilista A,C-0078,Teléfono,atendida,210,40,efectivo
+10967,04/02/2023,11:15,Tinte,Estilista B,,Redes sociales,atendida,550,0,efectivo
+10969,04/02/2023,11:45,Corte y barba,Estilista B,,WhatsApp,atendida,190,0,transferencia
+10968,04/02/2023,12:45,Barba,Estilista B,,Sin cita,atendida,90,0,efectivo
+10960,04/02/2023,13:15,Peinado,Estilista B,,Sin cita,atendida,300,0,efectivo
+10966,04/02/2023,13:15,Corte dama,Estilista B,,Sin cita,atendida,210,20,efectivo
+10979,04/02/2023,14:00,Corte dama,Estilista B,C-0025,WhatsApp,atendida,210,30,tarjeta
+10981,04/02/2023,14:15,Barba,Estilista A,C-0070,WhatsApp,atendida,90,0,tarjeta
+10959,04/02/2023,15:00,Corte caballero,Estilista B,C-0112,WhatsApp,atendida,130,0,efectivo
+10978,04/02/2023,15:00,Corte y barba,Estilista B,C-0080,WhatsApp,atendida,190,0,tarjeta
+10980,04/02/2023,15:45,Corte caballero,Estilista A,C-0113,WhatsApp,atendida,130,0,transferencia
+10982,04/02/2023,16:00,Alaciado o planchado,Estilista B,C-0055,WhatsApp,atendida,260,0,efectivo
+10976,04/02/2023,16:45,Corte caballero,Estilista B,,Sin cita,atendida,130,0,tarjeta
+10975,04/02/2023,17:15,Corte dama,Estilista A,,Sin cita,atendida,210,40,tarjeta
+10972,04/02/2023,17:30,Barba,Estilista B,C-0101,WhatsApp,no_show,0,0,
+10977,04/02/2023,17:30,Corte dama,Estilista B,,WhatsApp,atendida,210,0,efectivo
+10965,04/02/2023,18:00,Corte dama,Estilista B,C-0075,WhatsApp,atendida,210,0,transferencia
+10961,04/02/2023,18:15,Corte caballero,Estilista B,,Sin cita,atendida,130,0,efectivo
+10964,04/02/2023,18:45,Corte dama,Estilista B,C-0026,WhatsApp,atendida,210,0,transferencia
+10970,04/02/2023,18:45,Alaciado o planchado,Estilista A,,Redes sociales,atendida,260,0,efectivo
+10963,04/02/2023,19:30,Corte caballero,Estilista B,,Sin cita,atendida,130,0,efectivo
+10988,05/02/2023,10:00,Corte dama,Estilista A,,WhatsApp,atendida,210,0,efectivo
+10989,05/02/2023,10:30,Tinte,Estilista B,,Sin cita,atendida,550,85,transferencia
+10986,05/02/2023,10:45,Corte infantil,Estilista A,,Sin cita,atendida,100,0,efectivo
+10990,05/02/2023,11:15,Corte dama,Estilista B,,WhatsApp,atendida,210,0,tarjeta
+10984,05/02/2023,12:00,Corte infantil,Estilista A,C-0103,WhatsApp,atendida,100,0,efectivo
+10983,05/02/2023,12:45,Corte dama,Estilista B,,Sin cita,atendida,210,0,efectivo
+10987,05/02/2023,12:45,Corte y barba,Estilista A,,Sin cita,atendida,190,25,efectivo
+10991,05/02/2023,13:45,Corte dama,Estilista B,C-0019,WhatsApp,atendida,210,0,efectivo
+10985,05/02/2023,14:30,Corte infantil,Estilista B,,Sin cita,atendida,100,0,efectivo
+10997,07/02/2023,10:00,Corte y barba,Estilista B,C-0114,WhatsApp,atendida,190,0,tarjeta
+10998,07/02/2023,10:00,Barba,Estilista A,C-0059,Teléfono,atendida,90,10,transferencia
+10992,07/02/2023,11:00,Corte y barba,Estilista B,C-0046,WhatsApp,atendida,190,0,efectivo
+10996,07/02/2023,11:15,Corte infantil,Estilista B,,Sin cita,atendida,100,0,efectivo
+11002,07/02/2023,12:00,Corte dama,Estilista A,,Sin cita,atendida,210,0,efectivo
+11000,07/02/2023,12:45,Barba,Estilista B,C-0022,Teléfono,atendida,90,10,efectivo
+10999,07/02/2023,13:30,Tinte,Estilista A,,Sin cita,atendida,550,80,transferencia
+10995,07/02/2023,14:45,Corte caballero,Estilista A,C-0097,WhatsApp,cancelada,0,0,
+11003,07/02/2023,16:00,Corte y barba,Estilista A,,Sin cita,atendida,190,0,efectivo
+11001,07/02/2023,17:45,Barba,Estilista B,C-0115,Teléfono,atendida,90,0,efectivo
+10993,07/02/2023,19:00,Alaciado o planchado,Estilista A,C-0075,WhatsApp,atendida,260,0,transferencia
+10994,07/02/2023,19:00,Corte caballero,Estilista A,,Teléfono,atendida,130,0,tarjeta
+11015,08/02/2023,10:30,Barba,Estilista B,,Sin cita,atendida,90,10,efectivo
+11008,08/02/2023,12:15,Alaciado o planchado,Estilista A,,Sin cita,atendida,260,0,efectivo
+11009,08/02/2023,12:15,Corte caballero,Estilista A,C-0044,WhatsApp,atendida,130,0,efectivo
+11005,08/02/2023,13:15,Barba,Estilista A,,Sin cita,atendida,90,0,efectivo
+11014,08/02/2023,13:30,Corte caballero,Estilista A,,Sin cita,atendida,130,0,tarjeta
+11007,08/02/2023,14:45,Corte y barba,Estilista A,,WhatsApp,atendida,190,0,efectivo
+11016,08/02/2023,14:45,Tinte,Estilista A,,Sin cita,atendida,550,90,tarjeta
+11004,08/02/2023,16:00,Corte infantil,Estilista B,,Sin cita,atendida,100,10,tarjeta
+11010,08/02/2023,16:45,Corte caballero,Estilista B,,WhatsApp,atendida,130,0,efectivo
+11006,08/02/2023,17:30,Corte caballero,Estilista A,,Sin cita,atendida,130,15,efectivo
+11012,08/02/2023,17:30,Peinado,Estilista A,C-0010,Teléfono,atendida,300,45,efectivo
+11013,08/02/2023,18:00,Barba,Estilista B,,WhatsApp,atendida,90,0,efectivo
+11011,08/02/2023,18:15,Corte y barba,Estilista A,C-0101,WhatsApp,no_show,0,0,
+11028,09/02/2023,12:15,Corte caballero,Estilista B,,Sin cita,atendida,130,10,efectivo
+11017,09/02/2023,13:15,Corte y barba,Estilista A,,Sin cita,atendida,190,0,transferencia
+11021,09/02/2023,13:45,Corte y barba,Estilista A,C-0104,WhatsApp,atendida,190,0,efectivo
+11027,09/02/2023,14:30,Tinte,Estilista A,C-0034,Teléfono,atendida,550,0,efectivo
+11025,09/02/2023,15:00,Corte infantil,Estilista B,C-0117,WhatsApp,cancelada,0,0,
+11020,09/02/2023,15:45,Corte y barba,Estilista A,C-0113,WhatsApp,cancelada,0,0,
+11022,09/02/2023,16:30,Corte caballero,Estilista A,,Sin cita,atendida,130,0,efectivo
+11023,09/02/2023,17:30,Corte caballero,Estilista A,C-0047,Redes sociales,atendida,130,20,efectivo
+11024,09/02/2023,17:30,Corte dama,Estilista B,,Sin cita,atendida,210,0,efectivo
+11018,09/02/2023,18:45,Corte caballero,Estilista B,C-0116,Teléfono,atendida,130,0,efectivo
+11019,09/02/2023,19:00,Barba,Estilista B,,Sin cita,atendida,90,0,efectivo
+11029,09/02/2023,19:15,Corte y barba,Estilista B,,Sin cita,atendida,190,35,efectivo
+11026,09/02/2023,19:30,Corte caballero,Estilista A,C-0118,WhatsApp,atendida,130,0,transferencia
+11038,10/02/2023,10:00,Corte caballero,Estilista A,,Sin cita,atendida,130,0,transferencia
+11049,10/02/2023,10:30,Corte caballero,Estilista A,,WhatsApp,atendida,130,15,efectivo
+11040,10/02/2023,10:45,Barba,Estilista A,,WhatsApp,atendida,90,5,efectivo
+11046,10/02/2023,11:15,Corte caballero,Estilista B,C-0048,Teléfono,atendida,130,0,efectivo
+11045,10/02/2023,11:30,Corte dama,Estilista A,,WhatsApp,atendida,210,0,efectivo
+11033,10/02/2023,11:45,Corte y barba,Estilista A,,WhatsApp,atendida,190,40,transferencia
+11041,10/02/2023,11:45,Corte y barba,Estilista B,C-0122,Redes sociales,cancelada,0,0,
+11031,10/02/2023,12:30,Tinte,Estilista B,C-0119,WhatsApp,atendida,550,0,efectivo
+11032,10/02/2023,12:45,Corte caballero,Estilista A,,Teléfono,atendida,130,0,transferencia
+11050,10/02/2023,13:15,Corte caballero,Estilista B,,Sin cita,atendida,130,20,efectivo
+11039,10/02/2023,13:45,Corte y barba,Estilista B,C-0121,WhatsApp,atendida,190,30,efectivo
+11030,10/02/2023,14:30,Corte caballero,Estilista A,,Sin cita,atendida,130,25,efectivo
+11047,10/02/2023,14:45,Corte y barba,Estilista A,C-0022,WhatsApp,atendida,190,0,tarjeta
+11044,10/02/2023,15:45,Peinado,Estilista A,C-0123,WhatsApp,atendida,300,0,efectivo
+11048,10/02/2023,15:45,Alaciado o planchado,Estilista A,C-0052,WhatsApp,atendida,260,25,tarjeta
+11043,10/02/2023,17:15,Barba,Estilista B,C-0060,WhatsApp,atendida,90,0,efectivo
+11034,10/02/2023,18:00,Corte infantil,Estilista B,C-0120,WhatsApp,atendida,100,20,efectivo
+11035,10/02/2023,18:00,Corte dama,Estilista B,,WhatsApp,atendida,210,0,transferencia
+11042,10/02/2023,18:30,Corte dama,Estilista A,,WhatsApp,atendida,210,0,efectivo
+11036,10/02/2023,19:15,Corte caballero,Estilista B,C-0073,WhatsApp,atendida,130,0,tarjeta
+11037,10/02/2023,19:15,Corte y barba,Estilista B,,Sin cita,atendida,190,0,transferencia
+11057,11/02/2023,09:15,Alaciado o planchado,Estilista A,,Redes sociales,no_show,0,0,
+11071,11/02/2023,09:15,Alaciado o planchado,Estilista B,,Sin cita,atendida,260,0,efectivo
+11066,11/02/2023,10:30,Corte y barba,Estilista B,C-0129,WhatsApp,atendida,190,0,tarjeta
+11070,11/02/2023,10:30,Corte y barba,Estilista A,,Sin cita,atendida,190,0,efectivo
+11054,11/02/2023,11:00,Tinte,Estilista A,,Teléfono,no_show,0,0,
+11067,11/02/2023,11:30,Tinte,Estilista B,C-0068,WhatsApp,atendida,550,0,tarjeta
+11062,11/02/2023,11:45,Peinado,Estilista A,C-0126,Redes sociales,atendida,300,0,efectivo
+11053,11/02/2023,13:00,Corte dama,Estilista B,,WhatsApp,atendida,210,25,efectivo
+11052,11/02/2023,13:30,Corte caballero,Estilista A,,Sin cita,atendida,130,0,efectivo
+11056,11/02/2023,13:45,Corte caballero,Estilista B,C-0040,WhatsApp,no_show,0,0,
+11069,11/02/2023,13:45,Corte infantil,Estilista A,C-0030,WhatsApp,atendida,100,15,efectivo
+11060,11/02/2023,14:45,Corte caballero,Estilista B,C-0090,Redes sociales,atendida,130,0,efectivo
+11068,11/02/2023,14:45,Corte caballero,Estilista A,,Sin cita,atendida,130,25,efectivo
+11064,11/02/2023,16:45,Corte infantil,Estilista A,C-0128,WhatsApp,atendida,100,15,tarjeta
+11059,11/02/2023,17:15,Corte caballero,Estilista B,C-0057,WhatsApp,atendida,130,0,tarjeta
+11061,11/02/2023,17:15,Corte y barba,Estilista A,,Sin cita,atendida,190,30,efectivo
+11055,11/02/2023,18:30,Barba,Estilista B,C-0124,Teléfono,atendida,90,0,tarjeta
+11063,11/02/2023,18:30,Alaciado o planchado,Estilista B,C-0127,WhatsApp,atendida,260,0,efectivo
+11065,11/02/2023,19:00,Corte caballero,Estilista A,,Sin cita,atendida,130,0,tarjeta
+11051,11/02/2023,19:30,Barba,Estilista A,,WhatsApp,atendida,90,0,efectivo
+11058,11/02/2023,19:30,Corte caballero,Estilista B,C-0125,WhatsApp,atendida,130,0,tarjeta
+11075,12/02/2023,10:00,Corte infantil,Estilista A,C-0014,WhatsApp,atendida,100,20,efectivo
+11078,12/02/2023,10:15,Peinado,Estilista B,C-0085,WhatsApp,atendida,300,35,transferencia
+11080,12/02/2023,10:30,Corte y barba,Estilista A,,WhatsApp,no_show,0,0,
+11081,12/02/2023,10:45,Corte caballero,Estilista B,C-0132,WhatsApp,atendida,130,15,tarjeta
+11072,12/02/2023,11:15,Mechas o rayitos,Estilista A,C-0080,WhatsApp,atendida,770,0,efectivo
+11074,12/02/2023,11:15,Corte dama,Estilista B,,Sin cita,atendida,210,0,transferencia
+11076,12/02/2023,12:15,Corte caballero,Estilista B,,Sin cita,atendida,130,0,efectivo
+11073,12/02/2023,13:00,Corte infantil,Estilista B,,Sin cita,atendida,100,20,transferencia
+11077,12/02/2023,13:30,Peinado,Estilista A,C-0130,WhatsApp,atendida,300,0,efectivo
+11079,12/02/2023,14:00,Peinado,Estilista A,C-0131,WhatsApp,atendida,300,0,tarjeta
+11092,14/02/2023,10:45,Corte y barba,Estilista A,,Sin cita,atendida,190,0,transferencia
+11090,14/02/2023,11:15,Corte caballero,Estilista A,,WhatsApp,atendida,130,20,efectivo
+11086,14/02/2023,11:30,Barba,Estilista A,C-0042,Teléfono,atendida,90,15,tarjeta
+11085,14/02/2023,11:45,Corte caballero,Estilista A,,Sin cita,atendida,130,15,efectivo
+11087,14/02/2023,12:15,Corte caballero,Estilista A,C-0133,Teléfono,atendida,130,0,tarjeta
+11084,14/02/2023,13:15,Tinte,Estilista B,,Sin cita,atendida,550,95,efectivo
+11082,14/02/2023,14:15,Tratamiento o keratina,Estilista A,,Redes sociales,atendida,1020,0,tarjeta
+11083,14/02/2023,15:45,Alaciado o planchado,Estilista A,C-0041,WhatsApp,atendida,260,45,efectivo
+11089,14/02/2023,17:00,Corte infantil,Estilista B,,WhatsApp,no_show,0,0,
+11094,14/02/2023,17:00,Mechas o rayitos,Estilista A,C-0105,WhatsApp,atendida,770,0,transferencia
+11091,14/02/2023,18:15,Corte caballero,Estilista B,C-0085,WhatsApp,atendida,130,0,tarjeta
+11093,14/02/2023,19:00,Peinado,Estilista B,,Sin cita,atendida,300,0,tarjeta
+11088,14/02/2023,19:30,Corte infantil,Estilista A,,Sin cita,atendida,100,0,tarjeta
+11100,15/02/2023,10:15,Mechas o rayitos,Estilista A,,WhatsApp,atendida,770,0,efectivo
+11096,15/02/2023,11:00,Corte caballero,Estilista A,C-0134,WhatsApp,atendida,130,0,tarjeta
+11105,15/02/2023,11:30,Corte infantil,Estilista A,C-0042,WhatsApp,atendida,100,20,efectivo
+11107,15/02/2023,12:15,Alaciado o planchado,Estilista A,C-0104,WhatsApp,atendida,260,40,tarjeta
+11102,15/02/2023,12:45,Corte caballero,Estilista A,C-0023,WhatsApp,cancelada,0,0,
+11112,15/02/2023,12:45,Peinado,Estilista B,,Sin cita,atendida,300,0,efectivo
+11098,15/02/2023,13:30,Corte y barba,Estilista A,C-0129,WhatsApp,atendida,190,35,transferencia
+11110,15/02/2023,13:45,Corte dama,Estilista B,C-0136,WhatsApp,atendida,210,0,efectivo
+11111,15/02/2023,14:15,Tinte,Estilista A,,WhatsApp,atendida,550,95,efectivo
+11106,15/02/2023,15:15,Corte y barba,Estilista B,C-0092,WhatsApp,atendida,190,35,efectivo
+11104,15/02/2023,16:15,Corte dama,Estilista B,C-0062,WhatsApp,atendida,210,0,efectivo
+11108,15/02/2023,16:15,Corte infantil,Estilista B,,Sin cita,atendida,100,0,efectivo
+11097,15/02/2023,16:45,Corte y barba,Estilista B,,Sin cita,atendida,190,0,efectivo
+11109,15/02/2023,17:00,Corte caballero,Estilista A,C-0057,WhatsApp,atendida,130,0,efectivo
+11095,15/02/2023,17:30,Tinte,Estilista B,C-0101,WhatsApp,atendida,550,0,efectivo
+11103,15/02/2023,17:30,Corte caballero,Estilista A,C-0135,WhatsApp,atendida,130,15,transferencia
+11099,15/02/2023,18:15,Corte dama,Estilista B,,Sin cita,atendida,210,0,efectivo
+11101,15/02/2023,19:15,Corte dama,Estilista B,C-0059,WhatsApp,atendida,210,0,efectivo
+11132,16/02/2023,10:15,Corte y barba,Estilista B,,Sin cita,atendida,190,0,efectivo
+11131,16/02/2023,10:45,Corte caballero,Estilista A,C-0013,WhatsApp,atendida,130,0,efectivo
+11116,16/02/2023,11:00,Corte caballero,Estilista B,C-0108,Teléfono,no_show,0,0,
+11120,16/02/2023,11:00,Tinte,Estilista A,,WhatsApp,atendida,550,0,efectivo
+11124,16/02/2023,11:00,Barba,Estilista A,,WhatsApp,cancelada,0,0,
+11113,16/02/2023,11:30,Corte caballero,Estilista A,,Sin cita,atendida,130,0,efectivo
+11129,16/02/2023,12:15,Mechas o rayitos,Estilista A,,Teléfono,atendida,770,0,efectivo
+11127,16/02/2023,13:30,Corte caballero,Estilista B,,Sin cita,atendida,130,25,efectivo
+11115,16/02/2023,14:30,Tratamiento o keratina,Estilista B,C-0114,WhatsApp,atendida,1020,130,efectivo
+11119,16/02/2023,15:15,Peinado,Estilista B,C-0037,WhatsApp,atendida,300,0,efectivo
+11128,16/02/2023,16:30,Corte dama,Estilista A,,WhatsApp,atendida,210,0,efectivo
+11118,16/02/2023,17:15,Corte caballero,Estilista A,C-0138,WhatsApp,atendida,130,20,efectivo
+11123,16/02/2023,17:30,Corte dama,Estilista B,C-0113,WhatsApp,atendida,210,0,transferencia
+11121,16/02/2023,17:45,Corte caballero,Estilista A,,Sin cita,atendida,130,0,efectivo
+11117,16/02/2023,18:00,Peinado,Estilista A,,Redes sociales,cancelada,0,0,
+11114,16/02/2023,18:15,Barba,Estilista A,C-0137,WhatsApp,atendida,90,0,efectivo
+11126,16/02/2023,18:30,Corte caballero,Estilista B,C-0041,WhatsApp,atendida,130,0,efectivo
+11130,16/02/2023,18:45,Corte caballero,Estilista A,,Sin cita,atendida,130,0,efectivo
+11125,16/02/2023,19:00,Alaciado o planchado,Estilista A,C-0028,WhatsApp,atendida,260,25,efectivo
+11122,16/02/2023,19:15,Corte caballero,Estilista A,,Sin cita,atendida,130,0,efectivo
+11146,17/02/2023,10:15,Corte caballero,Estilista A,C-0029,WhatsApp,atendida,130,15,efectivo
+11151,17/02/2023,10:15,Corte y barba,Estilista B,C-0099,WhatsApp,atendida,190,0,efectivo
+11143,17/02/2023,10:45,Alaciado o planchado,Estilista B,,Sin cita,atendida,260,45,transferencia
+11137,17/02/2023,11:00,Corte caballero,Estilista B,C-0062,WhatsApp,atendida,130,0,efectivo
+11150,17/02/2023,11:45,Corte dama,Estilista B,,WhatsApp,atendida,210,0,efectivo
+11138,17/02/2023,12:30,Corte caballero,Estilista A,,Sin cita,atendida,130,25,efectivo
+11140,17/02/2023,12:45,Alaciado o planchado,Estilista A,,Sin cita,atendida,260,0,efectivo
+11142,17/02/2023,13:00,Tinte,Estilista A,,Sin cita,atendida,550,0,transferencia
+11144,17/02/2023,14:00,Corte caballero,Estilista B,C-0135,Teléfono,atendida,130,25,transferencia
+11147,17/02/2023,14:30,Tinte,Estilista B,,Sin cita,atendida,550,0,efectivo
+11141,17/02/2023,15:00,Corte dama,Estilista B,,Teléfono,atendida,210,0,efectivo
+11133,17/02/2023,16:15,Mechas o rayitos,Estilista A,C-0090,WhatsApp,cancelada,0,0,
+11134,17/02/2023,16:15,Tinte,Estilista A,,Sin cita,atendida,550,95,tarjeta
+11135,17/02/2023,16:45,Barba,Estilista B,,WhatsApp,atendida,90,15,efectivo
+11148,17/02/2023,17:15,Corte y barba,Estilista A,,WhatsApp,atendida,190,0,efectivo
+11136,17/02/2023,18:00,Corte dama,Estilista B,C-0016,WhatsApp,atendida,210,15,tarjeta
+11139,17/02/2023,18:15,Corte caballero,Estilista A,C-0139,WhatsApp,atendida,130,0,efectivo
+11152,17/02/2023,18:45,Corte caballero,Estilista A,C-0113,WhatsApp,atendida,130,15,efectivo
+11149,17/02/2023,19:00,Peinado,Estilista B,,Sin cita,atendida,300,25,efectivo
+11145,17/02/2023,19:15,Corte dama,Estilista A,,Sin cita,atendida,210,0,efectivo
+11161,18/02/2023,09:00,Corte dama,Estilista B,C-0142,WhatsApp,atendida,210,0,efectivo
+11165,18/02/2023,09:00,Corte dama,Estilista A,C-0100,WhatsApp,atendida,210,20,efectivo
+11153,18/02/2023,10:00,Corte caballero,Estilista B,C-0084,WhatsApp,atendida,130,0,efectivo
+11155,18/02/2023,10:00,Corte y barba,Estilista B,,Sin cita,atendida,190,0,efectivo
+11171,18/02/2023,10:30,Corte y barba,Estilista A,C-0105,Teléfono,atendida,190,0,efectivo
+11170,18/02/2023,11:30,Corte y barba,Estilista B,C-0084,WhatsApp,no_show,0,0,
+11154,18/02/2023,12:00,Corte caballero,Estilista A,C-0116,Redes sociales,atendida,130,0,efectivo
+11169,18/02/2023,12:15,Barba,Estilista A,,Sin cita,atendida,90,10,efectivo
+11159,18/02/2023,12:30,Corte dama,Estilista A,C-0141,WhatsApp,atendida,210,0,efectivo
+11157,18/02/2023,13:00,Tinte,Estilista A,C-0105,WhatsApp,atendida,550,0,efectivo
+11160,18/02/2023,13:45,Alaciado o planchado,Estilista B,,WhatsApp,atendida,260,0,efectivo
+11164,18/02/2023,15:45,Corte caballero,Estilista B,C-0097,WhatsApp,atendida,130,0,efectivo
+11174,18/02/2023,16:00,Corte caballero,Estilista B,,Sin cita,atendida,130,0,efectivo
+11158,18/02/2023,16:30,Corte caballero,Estilista B,C-0140,WhatsApp,cancelada,0,0,
+11166,18/02/2023,16:30,Barba,Estilista A,,Sin cita,atendida,90,15,efectivo
+11172,18/02/2023,17:15,Corte dama,Estilista A,,Sin cita,atendida,210,20,efectivo
+11173,18/02/2023,17:30,Corte caballero,Estilista A,,WhatsApp,atendida,130,0,tarjeta
+11168,18/02/2023,18:00,Corte y barba,Estilista B,,WhatsApp,atendida,190,0,efectivo
+11163,18/02/2023,18:15,Corte caballero,Estilista B,,Sin cita,atendida,130,0,efectivo
+11156,18/02/2023,18:45,Barba,Estilista A,C-0033,WhatsApp,atendida,90,0,efectivo
+11167,18/02/2023,18:45,Corte caballero,Estilista A,C-0045,Teléfono,atendida,130,0,efectivo
+11162,18/02/2023,19:15,Corte caballero,Estilista A,C-0143,WhatsApp,atendida,130,0,tarjeta
+11176,19/02/2023,10:00,Corte caballero,Estilista A,,WhatsApp,cancelada,0,0,
+11187,19/02/2023,10:00,Corte caballero,Estilista B,C-0059,Redes sociales,cancelada,0,0,
+11188,19/02/2023,10:00,Corte caballero,Estilista B,,WhatsApp,atendida,130,25,efectivo
+11178,19/02/2023,10:15,Corte dama,Estilista A,,Sin cita,atendida,210,0,transferencia
+11175,19/02/2023,10:30,Corte caballero,Estilista A,C-0143,Redes sociales,atendida,130,10,efectivo
+11186,19/02/2023,11:00,Barba,Estilista A,C-0007,WhatsApp,atendida,90,5,tarjeta
+11183,19/02/2023,11:15,Corte caballero,Estilista A,,WhatsApp,atendida,130,20,efectivo
+11190,19/02/2023,11:30,Corte caballero,Estilista A,C-0058,Teléfono,atendida,130,20,tarjeta
+11184,19/02/2023,11:45,Alaciado o planchado,Estilista A,,WhatsApp,cancelada,0,0,
+11189,19/02/2023,11:45,Corte infantil,Estilista A,C-0077,WhatsApp,atendida,100,0,efectivo
+11180,19/02/2023,12:15,Corte infantil,Estilista A,,Sin cita,atendida,100,20,efectivo
+11185,19/02/2023,12:15,Corte y barba,Estilista A,,Sin cita,atendida,190,0,efectivo
+11179,19/02/2023,12:45,Corte infantil,Estilista B,,Teléfono,atendida,100,0,efectivo
+11177,19/02/2023,13:00,Tinte,Estilista B,,Sin cita,atendida,550,0,efectivo
+11181,19/02/2023,13:30,Barba,Estilista B,C-0070,WhatsApp,atendida,90,0,efectivo
+11182,19/02/2023,14:00,Alaciado o planchado,Estilista A,,Sin cita,atendida,260,0,efectivo
+11195,21/02/2023,11:00,Tinte,Estilista B,,Sin cita,atendida,550,0,efectivo
+11192,21/02/2023,11:30,Corte dama,Estilista B,,WhatsApp,atendida,210,0,efectivo
+11197,21/02/2023,13:45,Mechas o rayitos,Estilista A,,Sin cita,atendida,770,0,transferencia
+11198,21/02/2023,15:00,Corte caballero,Estilista B,C-0074,WhatsApp,atendida,130,0,efectivo
+11199,21/02/2023,15:30,Corte caballero,Estilista B,C-0085,WhatsApp,atendida,130,0,efectivo
+11191,21/02/2023,17:00,Corte dama,Estilista B,,WhatsApp,atendida,210,25,efectivo
+11196,21/02/2023,17:30,Peinado,Estilista A,C-0113,Redes sociales,atendida,300,0,efectivo
+11194,21/02/2023,19:15,Corte caballero,Estilista A,C-0011,Teléfono,atendida,130,25,efectivo
+11193,21/02/2023,19:30,Corte caballero,Estilista A,C-0144,Teléfono,no_show,0,0,
+11212,22/02/2023,10:15,Alaciado o planchado,Estilista A,C-0113,Teléfono,atendida,260,35,transferencia
+11200,22/02/2023,11:45,Barba,Estilista A,C-0099,Teléfono,atendida,90,10,efectivo
+11207,22/02/2023,11:45,Tinte,Estilista B,C-0145,WhatsApp,atendida,550,85,transferencia
+11205,22/02/2023,12:15,Peinado,Estilista B,,WhatsApp,atendida,300,0,efectivo
+11204,22/02/2023,13:15,Corte infantil,Estilista A,,Sin cita,atendida,100,15,transferencia
+11201,22/02/2023,14:30,Barba,Estilista B,,Sin cita,atendida,90,0,transferencia
+11206,22/02/2023,15:00,Peinado,Estilista A,,WhatsApp,atendida,300,40,efectivo
+11202,22/02/2023,15:30,Corte caballero,Estilista B,C-0021,WhatsApp,atendida,130,10,efectivo
+11208,22/02/2023,17:15,Corte y barba,Estilista A,C-0062,Redes sociales,atendida,190,30,efectivo
+11211,22/02/2023,17:30,Corte dama,Estilista A,C-0056,WhatsApp,atendida,210,0,tarjeta
+11209,22/02/2023,18:15,Peinado,Estilista A,,Sin cita,atendida,300,0,tarjeta
+11210,22/02/2023,18:15,Corte caballero,Estilista A,,WhatsApp,atendida,130,0,tarjeta
+11203,22/02/2023,19:00,Corte caballero,Estilista B,C-0059,WhatsApp,atendida,130,20,efectivo
+11214,23/02/2023,11:15,Alaciado o planchado,Estilista A,,WhatsApp,cancelada,0,0,
+11217,23/02/2023,11:30,Tinte,Estilista A,C-0146,WhatsApp,no_show,0,0,
+11221,23/02/2023,11:45,Barba,Estilista B,C-0076,WhatsApp,atendida,90,0,efectivo
+11224,23/02/2023,11:45,Corte caballero,Estilista B,,WhatsApp,atendida,130,0,efectivo
+11216,23/02/2023,12:15,Alaciado o planchado,Estilista A,,WhatsApp,atendida,260,20,tarjeta
+11226,23/02/2023,12:30,Corte dama,Estilista A,,WhatsApp,atendida,210,0,efectivo
+11218,23/02/2023,13:15,Corte caballero,Estilista B,C-0147,Teléfono,atendida,130,0,transferencia
+11225,23/02/2023,13:30,Mechas o rayitos,Estilista A,C-0119,Teléfono,atendida,770,85,tarjeta
+11219,23/02/2023,14:30,Tinte,Estilista B,,Sin cita,atendida,550,95,efectivo
+11222,23/02/2023,16:15,Peinado,Estilista B,C-0068,Redes sociales,atendida,300,45,efectivo
+11215,23/02/2023,16:45,Barba,Estilista A,C-0060,WhatsApp,cancelada,0,0,
+11213,23/02/2023,17:30,Tinte,Estilista B,C-0006,WhatsApp,atendida,550,0,efectivo
+11220,23/02/2023,18:00,Tinte,Estilista A,C-0148,Teléfono,atendida,550,60,tarjeta
+11223,23/02/2023,19:30,Corte caballero,Estilista A,,Sin cita,atendida,130,0,tarjeta
+11247,24/02/2023,10:00,Corte caballero,Estilista B,,WhatsApp,atendida,130,0,efectivo
+11233,24/02/2023,10:15,Corte y barba,Estilista B,,WhatsApp,atendida,190,25,efectivo
+11243,24/02/2023,10:30,Corte y barba,Estilista B,,WhatsApp,atendida,190,20,tarjeta
+11228,24/02/2023,11:00,Corte caballero,Estilista B,,Teléfono,atendida,130,25,tarjeta
+11236,24/02/2023,11:15,Corte dama,Estilista A,,Sin cita,atendida,210,0,efectivo
+11237,24/02/2023,11:45,Tinte,Estilista B,,Sin cita,atendida,550,0,tarjeta
+11244,24/02/2023,12:15,Corte caballero,Estilista A,,WhatsApp,atendida,130,20,transferencia
+11234,24/02/2023,13:00,Corte caballero,Estilista B,,Sin cita,atendida,130,0,transferencia
+11232,24/02/2023,13:30,Corte caballero,Estilista B,,Sin cita,atendida,130,0,tarjeta
+11231,24/02/2023,13:45,Peinado,Estilista B,,Sin cita,atendida,300,0,transferencia
+11245,24/02/2023,14:15,Barba,Estilista B,C-0151,WhatsApp,atendida,90,0,efectivo
+11248,24/02/2023,14:45,Corte caballero,Estilista B,C-0040,WhatsApp,atendida,130,0,transferencia
+11235,24/02/2023,15:15,Corte infantil,Estilista A,,Redes sociales,atendida,100,0,efectivo
+11240,24/02/2023,15:30,Corte caballero,Estilista B,,Sin cita,atendida,130,0,efectivo
+11241,24/02/2023,15:45,Barba,Estilista A,,Sin cita,atendida,90,0,transferencia
+11239,24/02/2023,16:00,Tinte,Estilista B,C-0150,WhatsApp,atendida,550,0,efectivo
+11249,24/02/2023,16:15,Corte infantil,Estilista B,C-0119,WhatsApp,atendida,100,10,efectivo
+11229,24/02/2023,16:45,Alaciado o planchado,Estilista A,C-0132,Teléfono,atendida,260,0,efectivo
+11230,24/02/2023,17:45,Corte y barba,Estilista A,C-0051,WhatsApp,cancelada,0,0,
+11250,24/02/2023,17:45,Corte caballero,Estilista A,C-0147,Redes sociales,atendida,130,0,efectivo
+11238,24/02/2023,18:00,Tinte,Estilista B,,WhatsApp,atendida,550,0,efectivo
+11242,24/02/2023,18:15,Corte caballero,Estilista B,,Sin cita,atendida,130,0,tarjeta
+11246,24/02/2023,18:45,Corte caballero,Estilista B,,Redes sociales,atendida,130,0,efectivo
+11227,24/02/2023,19:15,Barba,Estilista B,C-0149,WhatsApp,atendida,90,0,tarjeta
+11277,25/02/2023,09:00,Corte caballero,Estilista B,,WhatsApp,atendida,130,0,tarjeta
+11272,25/02/2023,09:15,Corte caballero,Estilista B,,Teléfono,atendida,130,0,efectivo
+11269,25/02/2023,09:30,Tinte,Estilista B,,Sin cita,atendida,550,0,efectivo
+11267,25/02/2023,09:45,Corte y barba,Estilista A,,WhatsApp,no_show,0,0,
+11270,25/02/2023,10:00,Corte y barba,Estilista A,C-0031,WhatsApp,atendida,190,20,efectivo
+11256,25/02/2023,11:00,Corte caballero,Estilista B,C-0152,Teléfono,cancelada,0,0,
+11265,25/02/2023,11:00,Corte y barba,Estilista A,C-0060,WhatsApp,no_show,0,0,
+11266,25/02/2023,11:00,Corte y barba,Estilista A,,Sin cita,atendida,190,25,efectivo
+11263,25/02/2023,11:30,Corte dama,Estilista B,,Sin cita,atendida,210,0,efectivo
+11261,25/02/2023,12:00,Peinado,Estilista B,,Sin cita,atendida,300,45,efectivo
+11271,25/02/2023,12:15,Corte caballero,Estilista A,,Sin cita,atendida,130,0,efectivo
+11254,25/02/2023,12:45,Corte y barba,Estilista B,C-0091,Teléfono,atendida,190,35,efectivo
+11255,25/02/2023,13:15,Corte y barba,Estilista B,,Redes sociales,atendida,190,0,efectivo
+11258,25/02/2023,13:30,Corte caballero,Estilista B,C-0072,Teléfono,atendida,130,0,efectivo
+11259,25/02/2023,14:30,Alaciado o planchado,Estilista B,C-0129,WhatsApp,atendida,260,40,efectivo
+11276,25/02/2023,14:30,Corte caballero,Estilista B,,Sin cita,atendida,130,0,efectivo
+11262,25/02/2023,15:00,Corte dama,Estilista A,,WhatsApp,atendida,210,0,tarjeta
+11275,25/02/2023,15:30,Corte caballero,Estilista A,,Sin cita,atendida,130,0,efectivo
+11273,25/02/2023,16:00,Corte caballero,Estilista A,,Sin cita,atendida,130,10,efectivo
+11260,25/02/2023,16:15,Corte dama,Estilista B,,WhatsApp,atendida,210,0,efectivo
+11257,25/02/2023,16:30,Corte infantil,Estilista B,,WhatsApp,atendida,100,0,efectivo
+11268,25/02/2023,17:00,Corte dama,Estilista B,C-0149,WhatsApp,atendida,210,40,efectivo
+11274,25/02/2023,17:00,Corte caballero,Estilista B,,Sin cita,atendida,130,25,transferencia
+11252,25/02/2023,17:30,Corte y barba,Estilista A,,WhatsApp,atendida,190,0,efectivo
+11253,25/02/2023,18:00,Tinte,Estilista B,,Redes sociales,atendida,550,0,efectivo
+11251,25/02/2023,18:15,Corte caballero,Estilista A,C-0030,WhatsApp,atendida,130,25,efectivo
+11264,25/02/2023,18:45,Alaciado o planchado,Estilista B,C-0054,WhatsApp,atendida,260,0,tarjeta
+11279,26/02/2023,10:00,Tinte,Estilista A,,WhatsApp,cancelada,0,0,
+11285,26/02/2023,10:00,Corte infantil,Estilista A,,Teléfono,atendida,100,0,efectivo
+11281,26/02/2023,10:30,Tinte,Estilista B,,Sin cita,atendida,550,0,efectivo
+11280,26/02/2023,10:45,Tinte,Estilista B,,WhatsApp,atendida,550,0,tarjeta
+11282,26/02/2023,12:30,Mechas o rayitos,Estilista B,C-0134,Teléfono,atendida,770,0,efectivo
+11278,26/02/2023,12:45,Corte caballero,Estilista A,,Sin cita,atendida,130,0,transferencia
+11283,26/02/2023,13:30,Corte y barba,Estilista A,,WhatsApp,atendida,190,30,efectivo
+11284,26/02/2023,14:15,Corte caballero,Estilista B,,Teléfono,atendida,130,0,transferencia
+11287,28/02/2023,10:15,Corte infantil,Estilista A,,WhatsApp,atendida,100,10,efectivo
+11303,28/02/2023,10:30,Corte caballero,Estilista B,C-0153,WhatsApp,atendida,130,0,efectivo
+11302,28/02/2023,11:30,Corte y barba,Estilista A,,WhatsApp,atendida,190,25,efectivo
+11290,28/02/2023,12:15,Corte y barba,Estilista B,C-0025,Teléfono,atendida,190,20,efectivo
+11292,28/02/2023,12:15,Peinado,Estilista B,,Sin cita,atendida,300,0,transferencia
+11301,28/02/2023,13:00,Corte y barba,Estilista B,,Sin cita,atendida,190,30,efectivo
+11300,28/02/2023,13:45,Corte dama,Estilista B,,WhatsApp,atendida,210,0,efectivo
+11296,28/02/2023,14:00,Alaciado o planchado,Estilista B,C-0125,WhatsApp,atendida,260,0,efectivo
+11289,28/02/2023,14:30,Corte caballero,Estilista A,,WhatsApp,atendida,130,20,efectivo
+11299,28/02/2023,15:30,Corte caballero,Estilista B,,Sin cita,atendida,130,20,tarjeta
+11288,28/02/2023,15:45,Corte caballero,Estilista B,C-0088,WhatsApp,no_show,0,0,
+11295,28/02/2023,16:15,Corte caballero,Estilista B,,Sin cita,atendida,130,0,efectivo
+11297,28/02/2023,16:15,Mechas o rayitos,Estilista A,,Teléfono,atendida,770,150,tarjeta
+11294,28/02/2023,17:15,Corte caballero,Estilista B,C-0131,WhatsApp,atendida,130,10,efectivo
+11293,28/02/2023,18:00,Corte caballero,Estilista B,,WhatsApp,atendida,130,15,efectivo
+11286,28/02/2023,19:00,Corte caballero,Estilista B,,Sin cita,atendida,130,20,tarjeta
+11291,28/02/2023,19:00,Corte y barba,Estilista A,C-0033,WhatsApp,atendida,190,0,efectivo
+11298,28/02/2023,19:30,Corte caballero,Estilista B,,Sin cita,atendida,130,0,efectivo

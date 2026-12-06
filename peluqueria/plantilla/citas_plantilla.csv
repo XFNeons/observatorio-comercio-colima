@@ -1,0 +1,5 @@
+id_cita,fecha,hora_inicio,servicio,estilista,cliente_id,canal,estado,precio,propina,metodo_pago
+1001,2026-12-01,10:30,Corte caballero,Estilista A,C-0001,WhatsApp,atendida,150,20,efectivo
+1002,2026-12-01,11:00,Tinte,Estilista B,C-0002,Teléfono,atendida,650,0,tarjeta
+1003,2026-12-01,12:15,Corte infantil,Estilista A,,Sin cita,atendida,120,0,efectivo
+1004,2026-12-01,17:00,Corte dama,Estilista C,C-0003,WhatsApp,no_show,0,0,

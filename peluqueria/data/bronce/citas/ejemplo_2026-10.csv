@@ -1,0 +1,754 @@
+id_cita,fecha,hora_inicio,servicio,estilista,cliente_id,canal,estado,precio,propina,metodo_pago
+35552,2026-09-29,10:15,Corte y barba,Estilista B,C-1610,WhatsApp,atendida,220,0,tarjeta
+35561,2026-09-29,10:45,Barba,Estilista B,,Sin cita,atendida,100,0,tarjeta
+35563,2026-09-29,11:00,Tinte,Estilista A,,Sin cita,atendida,650,95,tarjeta
+35558,2026-09-29,11:15,Corte caballero,Estilista C,C-3218,WhatsApp,atendida,150,30,efectivo
+35553,2026-09-29,11:30,Tinte,Estilista A,,Redes sociales,atendida,650,0,efectivo
+35559,2026-09-29,12:30,Corte infantil,Estilista A,,WhatsApp,atendida,120,0,tarjeta
+35557,2026-09-29,13:15,Corte caballero,Estilista C,,WhatsApp,atendida,150,0,tarjeta
+35573,2026-09-29,13:15,Alaciado o planchado,Estilista C,,WhatsApp,atendida,300,0,transferencia
+35556,2026-09-29,14:30,Tratamiento o keratina,Estilista C,,Teléfono,atendida,1200,0,efectivo
+35568,2026-09-29,15:00,Tratamiento o keratina,Estilista A,,Sin cita,atendida,1200,0,tarjeta
+35571,2026-09-29,15:00,Corte dama,Estilista B,,Redes sociales,atendida,250,0,efectivo
+35566,2026-09-29,16:00,Corte caballero,Estilista B,C-3101,Teléfono,atendida,150,0,transferencia
+35565,2026-09-29,17:00,Corte dama,Estilista C,C-1659,WhatsApp,atendida,250,0,tarjeta
+35569,2026-09-29,17:15,Corte caballero,Estilista A,C-2465,WhatsApp,cancelada,0,0,
+35570,2026-09-29,17:15,Alaciado o planchado,Estilista A,C-1877,WhatsApp,atendida,300,0,tarjeta
+35555,2026-09-29,17:30,Corte y barba,Estilista A,C-1421,WhatsApp,atendida,220,30,tarjeta
+35554,2026-09-29,18:15,Corte dama,Estilista C,C-3217,Redes sociales,atendida,250,20,tarjeta
+35562,2026-09-29,18:15,Corte infantil,Estilista A,C-2124,WhatsApp,atendida,120,0,transferencia
+35564,2026-09-29,18:15,Corte y barba,Estilista A,,Redes sociales,atendida,220,25,efectivo
+35574,2026-09-29,18:45,Corte infantil,Estilista A,,Sin cita,atendida,120,20,transferencia
+35567,2026-09-29,19:15,Corte dama,Estilista A,C-3151,Redes sociales,atendida,250,0,tarjeta
+35572,2026-09-29,19:15,Corte y barba,Estilista B,,WhatsApp,atendida,220,45,efectivo
+35560,2026-09-29,19:30,Corte infantil,Estilista B,,Teléfono,atendida,120,20,tarjeta
+35599,2026-09-30,10:00,Corte caballero,Estilista C,C-0443,WhatsApp,atendida,150,0,efectivo
+35585,2026-09-30,10:30,Corte caballero,Estilista C,,Sin cita,atendida,150,0,tarjeta
+35600,2026-09-30,11:00,Corte y barba,Estilista C,,WhatsApp,cancelada,0,0,
+35601,2026-09-30,11:00,Corte y barba,Estilista C,,Sin cita,atendida,220,0,tarjeta
+35589,2026-09-30,11:45,Corte dama,Estilista A,C-2862,WhatsApp,atendida,250,0,efectivo
+35584,2026-09-30,12:00,Corte caballero,Estilista A,,Redes sociales,atendida,150,15,efectivo
+35596,2026-09-30,12:15,Corte caballero,Estilista C,,WhatsApp,atendida,150,0,efectivo
+35578,2026-09-30,12:30,Tinte,Estilista A,,WhatsApp,cancelada,0,0,
+35592,2026-09-30,12:30,Peinado,Estilista B,,Teléfono,atendida,350,0,efectivo
+35598,2026-09-30,12:30,Corte caballero,Estilista C,,Sin cita,atendida,150,25,transferencia
+35588,2026-09-30,13:00,Corte infantil,Estilista B,,Redes sociales,atendida,120,0,efectivo
+35582,2026-09-30,13:15,Corte caballero,Estilista C,,WhatsApp,atendida,150,15,efectivo
+35580,2026-09-30,13:45,Tinte,Estilista A,C-1460,WhatsApp,atendida,650,0,tarjeta
+35591,2026-09-30,13:45,Peinado,Estilista A,C-2428,WhatsApp,atendida,350,0,efectivo
+35576,2026-09-30,14:15,Corte y barba,Estilista B,C-3219,Redes sociales,atendida,220,0,tarjeta
+35594,2026-09-30,14:45,Corte y barba,Estilista A,C-2817,WhatsApp,atendida,220,0,tarjeta
+35586,2026-09-30,15:30,Corte caballero,Estilista A,C-2103,WhatsApp,atendida,150,0,transferencia
+35579,2026-09-30,16:15,Tinte,Estilista A,C-2119,Teléfono,atendida,650,0,efectivo
+35597,2026-09-30,16:30,Peinado,Estilista C,,WhatsApp,atendida,350,70,efectivo
+35577,2026-09-30,17:15,Corte dama,Estilista C,,Sin cita,atendida,250,35,efectivo
+35587,2026-09-30,17:30,Corte caballero,Estilista A,,Sin cita,atendida,150,15,efectivo
+35595,2026-09-30,18:00,Corte caballero,Estilista B,,Sin cita,atendida,150,0,efectivo
+35581,2026-09-30,18:15,Corte y barba,Estilista C,C-0291,WhatsApp,atendida,220,0,transferencia
+35583,2026-09-30,18:15,Corte y barba,Estilista C,,Sin cita,atendida,220,20,transferencia
+35590,2026-09-30,18:45,Corte y barba,Estilista C,C-0908,WhatsApp,atendida,220,40,transferencia
+35575,2026-09-30,19:15,Corte y barba,Estilista B,C-0111,WhatsApp,atendida,220,0,tarjeta
+35593,2026-09-30,19:15,Corte y barba,Estilista C,C-0974,WhatsApp,no_show,0,0,
+35602,2026-10-01,10:00,Barba,Estilista C,,Redes sociales,atendida,100,15,efectivo
+35611,2026-10-01,10:00,Corte caballero,Estilista A,,Sin cita,atendida,150,20,efectivo
+35617,2026-10-01,10:00,Corte dama,Estilista B,,WhatsApp,atendida,250,40,efectivo
+35622,2026-10-01,11:00,Corte dama,Estilista C,C-3208,WhatsApp,atendida,250,0,efectivo
+35613,2026-10-01,11:15,Alaciado o planchado,Estilista B,,Sin cita,atendida,300,0,transferencia
+35620,2026-10-01,11:30,Corte caballero,Estilista A,,Sin cita,atendida,150,10,efectivo
+35603,2026-10-01,12:00,Corte caballero,Estilista B,,Sin cita,atendida,150,0,efectivo
+35608,2026-10-01,12:00,Corte caballero,Estilista A,C-2801,WhatsApp,atendida,150,0,transferencia
+35621,2026-10-01,12:30,Tinte,Estilista A,C-3102,WhatsApp,atendida,650,0,tarjeta
+35606,2026-10-01,12:45,Corte infantil,Estilista A,C-3220,WhatsApp,atendida,120,0,transferencia
+35607,2026-10-01,13:00,Corte infantil,Estilista B,,Sin cita,atendida,120,0,efectivo
+35624,2026-10-01,13:15,Corte dama,Estilista A,,Sin cita,atendida,250,0,tarjeta
+35616,2026-10-01,15:00,Barba,Estilista A,,Sin cita,atendida,100,0,transferencia
+35612,2026-10-01,15:15,Corte dama,Estilista B,,Sin cita,atendida,250,40,transferencia
+35610,2026-10-01,16:15,Corte caballero,Estilista B,C-0346,Redes sociales,no_show,0,0,
+35615,2026-10-01,16:45,Corte caballero,Estilista A,,WhatsApp,atendida,150,0,transferencia
+35618,2026-10-01,17:00,Peinado,Estilista A,,WhatsApp,atendida,350,0,efectivo
+35605,2026-10-01,18:15,Corte y barba,Estilista B,,Sin cita,atendida,220,40,efectivo
+35609,2026-10-01,18:30,Alaciado o planchado,Estilista B,,WhatsApp,no_show,0,0,
+35604,2026-10-01,18:45,Corte infantil,Estilista C,C-3196,WhatsApp,no_show,0,0,
+35619,2026-10-01,18:45,Corte caballero,Estilista A,C-1253,WhatsApp,atendida,150,0,efectivo
+35623,2026-10-01,18:45,Corte caballero,Estilista C,C-0524,WhatsApp,atendida,150,0,efectivo
+35614,2026-10-01,19:30,Corte caballero,Estilista B,C-0699,WhatsApp,atendida,150,25,tarjeta
+35627,2026-10-02,10:00,Corte dama,Estilista C,C-1523,WhatsApp,atendida,250,30,efectivo
+35630,2026-10-02,10:15,Mechas o rayitos,Estilista B,,Sin cita,atendida,900,120,efectivo
+35645,2026-10-02,10:15,Corte dama,Estilista A,,Teléfono,atendida,250,0,efectivo
+35638,2026-10-02,10:45,Barba,Estilista B,,Sin cita,atendida,100,15,efectivo
+35643,2026-10-02,11:00,Corte dama,Estilista A,,Sin cita,atendida,250,0,efectivo
+35648,2026-10-02,11:15,Corte caballero,Estilista C,,Sin cita,atendida,150,0,efectivo
+35636,2026-10-02,12:00,Corte y barba,Estilista A,C-0815,WhatsApp,atendida,220,0,transferencia
+35641,2026-10-02,12:30,Tratamiento o keratina,Estilista B,C-1305,WhatsApp,atendida,1200,0,efectivo
+35644,2026-10-02,13:15,Mechas o rayitos,Estilista C,,Sin cita,atendida,900,120,efectivo
+35652,2026-10-02,13:15,Corte caballero,Estilista A,C-1371,WhatsApp,atendida,150,0,efectivo
+35640,2026-10-02,13:45,Corte caballero,Estilista B,,Sin cita,atendida,150,0,efectivo
+35634,2026-10-02,14:30,Tinte,Estilista C,,WhatsApp,atendida,650,0,tarjeta
+35650,2026-10-02,15:15,Corte y barba,Estilista C,,Sin cita,atendida,220,0,efectivo
+35625,2026-10-02,15:45,Corte caballero,Estilista B,C-3221,WhatsApp,atendida,150,0,efectivo
+35628,2026-10-02,16:00,Corte dama,Estilista C,,Teléfono,atendida,250,0,transferencia
+35642,2026-10-02,16:15,Corte dama,Estilista C,,WhatsApp,no_show,0,0,
+35655,2026-10-02,16:15,Corte caballero,Estilista B,C-0756,WhatsApp,atendida,150,15,efectivo
+35637,2026-10-02,16:30,Corte caballero,Estilista C,,Teléfono,atendida,150,0,efectivo
+35647,2026-10-02,16:45,Corte infantil,Estilista A,C-0400,WhatsApp,atendida,120,0,efectivo
+35654,2026-10-02,16:45,Corte infantil,Estilista A,C-3225,WhatsApp,atendida,120,0,efectivo
+35631,2026-10-02,17:15,Alaciado o planchado,Estilista C,C-0461,WhatsApp,atendida,300,0,tarjeta
+35632,2026-10-02,17:15,Corte caballero,Estilista C,C-0831,WhatsApp,atendida,150,0,transferencia
+35629,2026-10-02,17:30,Corte caballero,Estilista C,C-3222,WhatsApp,no_show,0,0,
+35639,2026-10-02,17:30,Corte y barba,Estilista C,,WhatsApp,atendida,220,0,transferencia
+35635,2026-10-02,18:00,Corte caballero,Estilista B,,WhatsApp,atendida,150,0,efectivo
+35626,2026-10-02,18:15,Peinado,Estilista A,,Redes sociales,atendida,350,55,transferencia
+35649,2026-10-02,18:15,Barba,Estilista C,C-3223,WhatsApp,atendida,100,0,efectivo
+35633,2026-10-02,18:30,Corte y barba,Estilista A,C-1308,WhatsApp,atendida,220,35,tarjeta
+35646,2026-10-02,19:00,Corte y barba,Estilista B,,WhatsApp,atendida,220,0,efectivo
+35651,2026-10-02,19:15,Corte y barba,Estilista B,,Sin cita,atendida,220,0,efectivo
+35653,2026-10-02,19:15,Corte infantil,Estilista A,C-3224,WhatsApp,atendida,120,0,tarjeta
+35687,2026-10-03,09:00,Alaciado o planchado,Estilista C,,Sin cita,atendida,300,0,tarjeta
+35690,2026-10-03,09:00,Corte dama,Estilista B,,Sin cita,atendida,250,0,transferencia
+35662,2026-10-03,09:15,Alaciado o planchado,Estilista B,,Sin cita,atendida,300,0,efectivo
+35665,2026-10-03,09:30,Peinado,Estilista C,C-0085,WhatsApp,cancelada,0,0,
+35692,2026-10-03,09:45,Corte y barba,Estilista C,,Teléfono,atendida,220,20,efectivo
+35658,2026-10-03,10:00,Mechas o rayitos,Estilista B,C-0747,WhatsApp,atendida,900,120,efectivo
+35670,2026-10-03,10:15,Corte dama,Estilista C,C-1149,WhatsApp,no_show,0,0,
+35673,2026-10-03,10:30,Corte caballero,Estilista C,C-0891,Redes sociales,atendida,150,0,efectivo
+35674,2026-10-03,10:30,Corte caballero,Estilista B,,WhatsApp,atendida,150,0,efectivo
+35669,2026-10-03,11:00,Corte infantil,Estilista A,,Sin cita,atendida,120,25,transferencia
+35657,2026-10-03,11:15,Corte y barba,Estilista C,,Redes sociales,atendida,220,0,efectivo
+35664,2026-10-03,11:30,Corte infantil,Estilista A,,WhatsApp,atendida,120,20,tarjeta
+35672,2026-10-03,12:00,Peinado,Estilista C,,WhatsApp,atendida,350,0,efectivo
+35686,2026-10-03,12:15,Corte caballero,Estilista C,C-3228,WhatsApp,atendida,150,25,transferencia
+35684,2026-10-03,12:30,Corte caballero,Estilista C,,WhatsApp,no_show,0,0,
+35685,2026-10-03,12:30,Corte y barba,Estilista B,,Sin cita,atendida,220,30,efectivo
+35679,2026-10-03,12:45,Peinado,Estilista B,C-3226,WhatsApp,atendida,350,30,efectivo
+35677,2026-10-03,13:00,Peinado,Estilista B,,Sin cita,atendida,350,0,efectivo
+35676,2026-10-03,13:15,Corte caballero,Estilista C,C-1131,Redes sociales,atendida,150,30,efectivo
+35660,2026-10-03,13:45,Corte caballero,Estilista B,,Sin cita,atendida,150,25,tarjeta
+35675,2026-10-03,14:00,Corte caballero,Estilista C,C-1902,WhatsApp,atendida,150,0,efectivo
+35681,2026-10-03,14:00,Tinte,Estilista A,,Sin cita,atendida,650,0,tarjeta
+35667,2026-10-03,14:15,Corte caballero,Estilista A,,Sin cita,atendida,150,0,efectivo
+35678,2026-10-03,15:00,Tinte,Estilista B,,Sin cita,atendida,650,0,efectivo
+35683,2026-10-03,15:00,Corte caballero,Estilista C,C-3227,WhatsApp,atendida,150,0,efectivo
+35666,2026-10-03,15:30,Tinte,Estilista B,C-2784,WhatsApp,atendida,650,0,efectivo
+35682,2026-10-03,16:30,Corte y barba,Estilista A,,Sin cita,atendida,220,0,efectivo
+35680,2026-10-03,17:00,Corte caballero,Estilista A,,WhatsApp,atendida,150,0,efectivo
+35663,2026-10-03,17:15,Peinado,Estilista C,,WhatsApp,atendida,350,35,tarjeta
+35659,2026-10-03,17:45,Corte caballero,Estilista A,,Sin cita,atendida,150,0,transferencia
+35661,2026-10-03,18:00,Tinte,Estilista B,C-0023,WhatsApp,atendida,650,0,transferencia
+35688,2026-10-03,18:15,Corte caballero,Estilista C,,WhatsApp,atendida,150,0,tarjeta
+35689,2026-10-03,18:15,Corte infantil,Estilista A,C-2743,Redes sociales,atendida,120,0,transferencia
+35668,2026-10-03,18:45,Corte dama,Estilista A,,WhatsApp,atendida,250,45,efectivo
+35671,2026-10-03,18:45,Corte infantil,Estilista A,C-1934,WhatsApp,atendida,120,20,efectivo
+35656,2026-10-03,19:15,Corte dama,Estilista A,,Sin cita,atendida,250,0,tarjeta
+35691,2026-10-03,19:30,Corte infantil,Estilista B,,Teléfono,atendida,120,20,efectivo
+35701,2026-10-04,10:00,Corte dama,Estilista B,C-1578,WhatsApp,atendida,250,35,transferencia
+35702,2026-10-04,10:15,Corte dama,Estilista A,,Teléfono,atendida,250,0,efectivo
+35703,2026-10-04,10:15,Corte dama,Estilista C,C-3231,WhatsApp,atendida,250,0,tarjeta
+35698,2026-10-04,10:45,Corte y barba,Estilista A,C-2158,WhatsApp,atendida,220,0,tarjeta
+35707,2026-10-04,11:00,Corte y barba,Estilista A,,WhatsApp,atendida,220,0,tarjeta
+35705,2026-10-04,11:15,Corte caballero,Estilista A,,Sin cita,atendida,150,20,tarjeta
+35706,2026-10-04,11:30,Corte infantil,Estilista A,,Sin cita,atendida,120,10,transferencia
+35693,2026-10-04,11:45,Corte infantil,Estilista A,,Redes sociales,atendida,120,0,tarjeta
+35696,2026-10-04,11:45,Tinte,Estilista C,,Sin cita,atendida,650,70,tarjeta
+35695,2026-10-04,12:00,Mechas o rayitos,Estilista A,C-3229,WhatsApp,atendida,900,165,efectivo
+35694,2026-10-04,12:30,Corte caballero,Estilista B,,Sin cita,atendida,150,15,efectivo
+35704,2026-10-04,13:00,Alaciado o planchado,Estilista C,,Sin cita,atendida,300,45,efectivo
+35700,2026-10-04,13:15,Corte y barba,Estilista A,C-3230,Redes sociales,no_show,0,0,
+35699,2026-10-04,13:45,Corte y barba,Estilista B,,Sin cita,atendida,220,0,efectivo
+35697,2026-10-04,14:00,Alaciado o planchado,Estilista B,,WhatsApp,atendida,300,25,efectivo
+35720,2026-10-06,10:00,Corte caballero,Estilista A,,Sin cita,atendida,150,0,tarjeta
+35727,2026-10-06,10:00,Corte caballero,Estilista A,,WhatsApp,atendida,150,0,efectivo
+35726,2026-10-06,10:15,Corte caballero,Estilista C,C-1415,WhatsApp,atendida,150,0,transferencia
+35708,2026-10-06,10:30,Mechas o rayitos,Estilista C,,Sin cita,atendida,900,0,transferencia
+35712,2026-10-06,10:30,Barba,Estilista B,C-3079,WhatsApp,atendida,100,10,tarjeta
+35709,2026-10-06,10:45,Corte caballero,Estilista B,C-1887,Redes sociales,atendida,150,0,transferencia
+35722,2026-10-06,11:15,Alaciado o planchado,Estilista A,C-3233,WhatsApp,atendida,300,0,efectivo
+35725,2026-10-06,11:45,Tinte,Estilista C,C-3235,WhatsApp,atendida,650,105,efectivo
+35713,2026-10-06,12:15,Corte y barba,Estilista B,C-1658,WhatsApp,no_show,0,0,
+35719,2026-10-06,12:15,Corte y barba,Estilista B,,WhatsApp,atendida,220,0,efectivo
+35716,2026-10-06,13:15,Corte caballero,Estilista B,,Sin cita,atendida,150,15,tarjeta
+35721,2026-10-06,15:00,Barba,Estilista C,,Sin cita,atendida,100,0,transferencia
+35714,2026-10-06,15:15,Corte y barba,Estilista A,,Sin cita,atendida,220,0,tarjeta
+35723,2026-10-06,15:15,Peinado,Estilista C,,Sin cita,atendida,350,0,tarjeta
+35718,2026-10-06,15:30,Corte caballero,Estilista B,,Sin cita,atendida,150,0,tarjeta
+35715,2026-10-06,17:00,Corte caballero,Estilista A,,WhatsApp,atendida,150,0,efectivo
+35728,2026-10-06,17:15,Corte caballero,Estilista C,,WhatsApp,no_show,0,0,
+35717,2026-10-06,17:30,Mechas o rayitos,Estilista C,,WhatsApp,atendida,900,0,efectivo
+35710,2026-10-06,17:45,Corte dama,Estilista A,C-3232,WhatsApp,atendida,250,40,transferencia
+35711,2026-10-06,18:15,Corte caballero,Estilista C,,WhatsApp,atendida,150,25,transferencia
+35724,2026-10-06,19:00,Corte y barba,Estilista A,C-3234,Redes sociales,atendida,220,0,efectivo
+35748,2026-10-07,10:15,Corte caballero,Estilista C,C-0764,Teléfono,atendida,150,0,tarjeta
+35747,2026-10-07,10:30,Corte caballero,Estilista B,,Sin cita,atendida,150,0,tarjeta
+35749,2026-10-07,10:30,Corte y barba,Estilista C,,Sin cita,atendida,220,0,transferencia
+35742,2026-10-07,11:00,Corte y barba,Estilista C,,WhatsApp,atendida,220,30,efectivo
+35743,2026-10-07,11:30,Corte caballero,Estilista B,C-1663,Redes sociales,atendida,150,25,efectivo
+35745,2026-10-07,11:30,Corte y barba,Estilista C,,Sin cita,atendida,220,0,tarjeta
+35737,2026-10-07,12:30,Barba,Estilista C,,Sin cita,atendida,100,0,transferencia
+35750,2026-10-07,12:45,Corte caballero,Estilista B,C-3240,Redes sociales,atendida,150,0,efectivo
+35730,2026-10-07,13:30,Corte infantil,Estilista C,,Teléfono,atendida,120,0,tarjeta
+35731,2026-10-07,13:45,Corte dama,Estilista A,,Redes sociales,atendida,250,0,efectivo
+35732,2026-10-07,13:45,Corte caballero,Estilista A,,Sin cita,atendida,150,15,efectivo
+35744,2026-10-07,14:15,Mechas o rayitos,Estilista A,C-3239,WhatsApp,atendida,900,165,efectivo
+35734,2026-10-07,14:30,Corte caballero,Estilista A,C-0478,WhatsApp,atendida,150,0,efectivo
+35736,2026-10-07,14:45,Tinte,Estilista C,C-3236,WhatsApp,atendida,650,0,efectivo
+35729,2026-10-07,16:00,Corte caballero,Estilista C,,Sin cita,atendida,150,0,tarjeta
+35738,2026-10-07,17:00,Corte dama,Estilista A,,WhatsApp,atendida,250,0,tarjeta
+35741,2026-10-07,17:00,Corte caballero,Estilista C,C-3238,WhatsApp,atendida,150,25,transferencia
+35740,2026-10-07,17:15,Mechas o rayitos,Estilista A,,WhatsApp,atendida,900,0,tarjeta
+35751,2026-10-07,17:30,Corte infantil,Estilista C,C-3241,WhatsApp,atendida,120,0,efectivo
+35733,2026-10-07,18:00,Peinado,Estilista A,C-2073,WhatsApp,atendida,350,0,transferencia
+35735,2026-10-07,18:30,Alaciado o planchado,Estilista B,,Teléfono,atendida,300,0,transferencia
+35746,2026-10-07,19:15,Corte dama,Estilista C,C-2648,WhatsApp,atendida,250,0,efectivo
+35739,2026-10-07,19:30,Corte infantil,Estilista C,C-3237,Redes sociales,atendida,120,0,tarjeta
+35763,2026-10-08,10:15,Corte caballero,Estilista A,C-0232,WhatsApp,atendida,150,20,efectivo
+35771,2026-10-08,10:30,Corte infantil,Estilista B,C-3246,WhatsApp,no_show,0,0,
+35752,2026-10-08,10:45,Corte dama,Estilista A,C-3242,Redes sociales,atendida,250,0,tarjeta
+35773,2026-10-08,10:45,Barba,Estilista C,,WhatsApp,atendida,100,0,transferencia
+35755,2026-10-08,11:15,Corte caballero,Estilista C,C-2241,WhatsApp,atendida,150,20,efectivo
+35769,2026-10-08,11:15,Corte caballero,Estilista C,,Sin cita,atendida,150,20,efectivo
+35766,2026-10-08,11:45,Corte dama,Estilista B,C-3244,WhatsApp,atendida,250,0,efectivo
+35770,2026-10-08,11:45,Corte y barba,Estilista B,C-1110,WhatsApp,atendida,220,25,efectivo
+35757,2026-10-08,12:30,Mechas o rayitos,Estilista A,C-1591,WhatsApp,atendida,900,0,efectivo
+35759,2026-10-08,12:45,Barba,Estilista A,,Sin cita,atendida,100,15,tarjeta
+35754,2026-10-08,13:00,Peinado,Estilista A,C-0533,WhatsApp,atendida,350,60,tarjeta
+35753,2026-10-08,13:15,Corte dama,Estilista B,,Sin cita,atendida,250,0,efectivo
+35756,2026-10-08,14:00,Corte y barba,Estilista B,,WhatsApp,atendida,220,0,tarjeta
+35767,2026-10-08,14:00,Mechas o rayitos,Estilista A,C-3245,Teléfono,atendida,900,155,efectivo
+35761,2026-10-08,15:45,Corte y barba,Estilista C,,Redes sociales,atendida,220,40,efectivo
+35764,2026-10-08,16:15,Peinado,Estilista A,C-3243,WhatsApp,atendida,350,0,transferencia
+35772,2026-10-08,16:30,Corte y barba,Estilista B,,Sin cita,atendida,220,0,efectivo
+35762,2026-10-08,16:45,Alaciado o planchado,Estilista C,,WhatsApp,atendida,300,30,transferencia
+35775,2026-10-08,17:30,Corte caballero,Estilista C,,Sin cita,atendida,150,20,efectivo
+35768,2026-10-08,17:45,Barba,Estilista C,C-1728,WhatsApp,atendida,100,15,transferencia
+35758,2026-10-08,18:00,Tinte,Estilista A,,Sin cita,atendida,650,0,tarjeta
+35760,2026-10-08,18:00,Tinte,Estilista C,,Sin cita,atendida,650,0,tarjeta
+35765,2026-10-08,18:15,Alaciado o planchado,Estilista A,,Sin cita,atendida,300,0,tarjeta
+35774,2026-10-08,19:30,Barba,Estilista B,,WhatsApp,atendida,100,0,transferencia
+35780,2026-10-09,10:00,Corte y barba,Estilista A,,Sin cita,atendida,220,0,tarjeta
+35783,2026-10-09,10:00,Corte dama,Estilista A,C-2754,Teléfono,atendida,250,50,efectivo
+35786,2026-10-09,10:00,Alaciado o planchado,Estilista A,C-3247,WhatsApp,atendida,300,0,tarjeta
+35798,2026-10-09,10:45,Corte caballero,Estilista A,C-3248,WhatsApp,atendida,150,20,efectivo
+35787,2026-10-09,11:00,Barba,Estilista C,,WhatsApp,atendida,100,0,efectivo
+35776,2026-10-09,11:30,Corte dama,Estilista B,,Sin cita,atendida,250,0,tarjeta
+35785,2026-10-09,11:30,Peinado,Estilista C,,Redes sociales,atendida,350,55,tarjeta
+35788,2026-10-09,11:30,Corte caballero,Estilista B,,Sin cita,atendida,150,15,transferencia
+35797,2026-10-09,12:30,Tinte,Estilista C,C-0114,WhatsApp,atendida,650,110,efectivo
+35801,2026-10-09,12:30,Alaciado o planchado,Estilista C,,WhatsApp,atendida,300,40,efectivo
+35802,2026-10-09,12:30,Corte caballero,Estilista C,C-0780,WhatsApp,atendida,150,20,efectivo
+35778,2026-10-09,13:00,Corte infantil,Estilista C,,Sin cita,atendida,120,0,transferencia
+35806,2026-10-09,13:30,Mechas o rayitos,Estilista B,,Sin cita,atendida,900,0,transferencia
+35796,2026-10-09,13:45,Peinado,Estilista B,,WhatsApp,atendida,350,0,transferencia
+35804,2026-10-09,14:30,Corte dama,Estilista B,,Sin cita,atendida,250,0,efectivo
+35793,2026-10-09,15:00,Corte infantil,Estilista C,C-0333,WhatsApp,atendida,120,0,transferencia
+35790,2026-10-09,15:15,Alaciado o planchado,Estilista C,,WhatsApp,atendida,300,0,efectivo
+35784,2026-10-09,15:45,Corte y barba,Estilista B,,Sin cita,atendida,220,0,transferencia
+35794,2026-10-09,16:15,Alaciado o planchado,Estilista A,C-2217,Teléfono,atendida,300,0,efectivo
+35777,2026-10-09,16:30,Tratamiento o keratina,Estilista B,,WhatsApp,cancelada,0,0,
+35800,2026-10-09,16:45,Corte dama,Estilista B,,WhatsApp,atendida,250,25,efectivo
+35781,2026-10-09,17:00,Corte caballero,Estilista B,,WhatsApp,atendida,150,0,transferencia
+35779,2026-10-09,17:15,Corte caballero,Estilista B,,WhatsApp,atendida,150,0,tarjeta
+35789,2026-10-09,17:30,Corte infantil,Estilista C,C-1818,WhatsApp,atendida,120,0,tarjeta
+35795,2026-10-09,17:30,Corte caballero,Estilista A,,Sin cita,atendida,150,0,efectivo
+35792,2026-10-09,17:45,Corte y barba,Estilista C,C-2921,WhatsApp,atendida,220,0,efectivo
+35791,2026-10-09,18:00,Tinte,Estilista A,,Sin cita,atendida,650,0,tarjeta
+35782,2026-10-09,18:15,Corte dama,Estilista A,C-1514,WhatsApp,atendida,250,50,efectivo
+35799,2026-10-09,18:45,Corte caballero,Estilista A,C-2207,WhatsApp,atendida,150,0,efectivo
+35805,2026-10-09,19:00,Corte caballero,Estilista B,C-2345,WhatsApp,cancelada,0,0,
+35803,2026-10-09,19:15,Corte dama,Estilista A,C-3249,WhatsApp,atendida,250,25,transferencia
+35840,2026-10-10,09:00,Corte y barba,Estilista C,,WhatsApp,atendida,220,0,transferencia
+35813,2026-10-10,09:30,Corte caballero,Estilista B,C-0799,WhatsApp,atendida,150,25,efectivo
+35825,2026-10-10,09:30,Barba,Estilista B,C-2107,WhatsApp,atendida,100,15,efectivo
+35826,2026-10-10,09:45,Alaciado o planchado,Estilista B,C-0898,WhatsApp,atendida,300,0,tarjeta
+35814,2026-10-10,10:00,Corte caballero,Estilista A,C-1470,WhatsApp,no_show,0,0,
+35820,2026-10-10,10:15,Corte caballero,Estilista B,,Sin cita,atendida,150,20,efectivo
+35822,2026-10-10,10:15,Corte caballero,Estilista A,C-0241,WhatsApp,atendida,150,0,transferencia
+35838,2026-10-10,10:45,Corte caballero,Estilista B,C-3253,Redes sociales,atendida,150,0,transferencia
+35819,2026-10-10,11:00,Corte dama,Estilista C,C-2893,Redes sociales,atendida,250,0,tarjeta
+35839,2026-10-10,11:00,Barba,Estilista B,C-3113,WhatsApp,atendida,100,0,tarjeta
+35815,2026-10-10,11:15,Tinte,Estilista C,,Sin cita,atendida,650,80,transferencia
+35816,2026-10-10,11:15,Corte y barba,Estilista B,C-0762,Teléfono,cancelada,0,0,
+35829,2026-10-10,11:30,Corte caballero,Estilista A,C-2185,Redes sociales,atendida,150,0,efectivo
+35808,2026-10-10,11:45,Corte caballero,Estilista A,,WhatsApp,atendida,150,20,efectivo
+35817,2026-10-10,12:00,Tinte,Estilista B,C-1753,Teléfono,atendida,650,0,tarjeta
+35837,2026-10-10,12:15,Barba,Estilista A,C-2640,Teléfono,atendida,100,10,efectivo
+35810,2026-10-10,13:00,Peinado,Estilista B,C-3250,WhatsApp,atendida,350,0,efectivo
+35821,2026-10-10,13:30,Tratamiento o keratina,Estilista A,,Sin cita,atendida,1200,0,efectivo
+35824,2026-10-10,14:00,Peinado,Estilista A,,Teléfono,atendida,350,35,transferencia
+35834,2026-10-10,14:00,Corte y barba,Estilista C,,WhatsApp,atendida,220,0,efectivo
+35828,2026-10-10,14:30,Corte y barba,Estilista A,,WhatsApp,no_show,0,0,
+35835,2026-10-10,14:45,Corte caballero,Estilista A,C-2771,Teléfono,atendida,150,20,efectivo
+35833,2026-10-10,15:00,Corte infantil,Estilista A,,WhatsApp,atendida,120,25,transferencia
+35827,2026-10-10,15:15,Corte y barba,Estilista B,,Sin cita,atendida,220,0,efectivo
+35812,2026-10-10,15:45,Corte dama,Estilista A,C-3251,WhatsApp,atendida,250,40,tarjeta
+35841,2026-10-10,16:00,Corte dama,Estilista C,C-0002,WhatsApp,atendida,250,0,efectivo
+35842,2026-10-10,16:15,Barba,Estilista A,,Sin cita,atendida,100,15,efectivo
+35843,2026-10-10,16:30,Corte caballero,Estilista A,C-2563,WhatsApp,atendida,150,0,efectivo
+35836,2026-10-10,16:45,Corte y barba,Estilista A,C-0977,WhatsApp,no_show,0,0,
+35830,2026-10-10,17:00,Corte caballero,Estilista A,,Sin cita,atendida,150,15,efectivo
+35832,2026-10-10,17:00,Corte caballero,Estilista A,C-1985,WhatsApp,atendida,150,15,transferencia
+35807,2026-10-10,17:30,Tratamiento o keratina,Estilista A,,Sin cita,atendida,1200,0,transferencia
+35809,2026-10-10,17:30,Corte y barba,Estilista C,,WhatsApp,atendida,220,0,efectivo
+35818,2026-10-10,17:30,Corte infantil,Estilista B,,Redes sociales,atendida,120,0,transferencia
+35811,2026-10-10,18:00,Corte caballero,Estilista A,,Sin cita,atendida,150,0,efectivo
+35823,2026-10-10,18:45,Alaciado o planchado,Estilista A,,Sin cita,atendida,300,0,transferencia
+35831,2026-10-10,18:45,Peinado,Estilista A,C-3252,WhatsApp,atendida,350,0,efectivo
+35844,2026-10-11,10:15,Corte infantil,Estilista B,,Teléfono,atendida,120,10,efectivo
+35849,2026-10-11,10:15,Peinado,Estilista C,C-1115,Teléfono,atendida,350,0,efectivo
+35857,2026-10-11,10:15,Corte dama,Estilista A,,Sin cita,atendida,250,0,efectivo
+35858,2026-10-11,10:45,Corte caballero,Estilista B,,WhatsApp,atendida,150,30,efectivo
+35853,2026-10-11,11:00,Corte caballero,Estilista B,C-1556,Teléfono,atendida,150,0,tarjeta
+35846,2026-10-11,11:15,Corte y barba,Estilista B,C-3254,WhatsApp,atendida,220,35,tarjeta
+35851,2026-10-11,11:15,Peinado,Estilista B,,Sin cita,atendida,350,30,tarjeta
+35855,2026-10-11,11:45,Peinado,Estilista A,,Sin cita,atendida,350,40,transferencia
+35854,2026-10-11,12:00,Corte infantil,Estilista C,C-0411,WhatsApp,atendida,120,0,transferencia
+35852,2026-10-11,12:15,Corte y barba,Estilista A,C-0046,WhatsApp,atendida,220,0,transferencia
+35850,2026-10-11,12:45,Tinte,Estilista C,,Sin cita,atendida,650,60,tarjeta
+35845,2026-10-11,13:00,Corte dama,Estilista A,C-1804,WhatsApp,atendida,250,0,tarjeta
+35848,2026-10-11,13:00,Tinte,Estilista A,C-3255,WhatsApp,atendida,650,110,efectivo
+35856,2026-10-11,13:45,Corte caballero,Estilista C,C-3256,WhatsApp,atendida,150,0,efectivo
+35847,2026-10-11,14:30,Corte caballero,Estilista A,,Sin cita,atendida,150,20,transferencia
+35864,2026-10-13,10:00,Tinte,Estilista C,,Sin cita,atendida,650,0,transferencia
+35879,2026-10-13,10:00,Barba,Estilista C,C-2256,WhatsApp,atendida,100,0,efectivo
+35868,2026-10-13,10:15,Mechas o rayitos,Estilista A,C-1400,WhatsApp,atendida,900,0,efectivo
+35877,2026-10-13,10:30,Corte caballero,Estilista B,,WhatsApp,atendida,150,0,tarjeta
+35861,2026-10-13,11:15,Tinte,Estilista B,,Sin cita,atendida,650,0,tarjeta
+35870,2026-10-13,12:00,Barba,Estilista B,C-1255,Teléfono,atendida,100,15,transferencia
+35860,2026-10-13,12:30,Tinte,Estilista B,,WhatsApp,atendida,650,90,transferencia
+35866,2026-10-13,13:00,Mechas o rayitos,Estilista B,,Sin cita,atendida,900,0,transferencia
+35865,2026-10-13,13:15,Tinte,Estilista B,C-2599,WhatsApp,cancelada,0,0,
+35873,2026-10-13,13:30,Tinte,Estilista A,C-0115,Redes sociales,atendida,650,0,efectivo
+35880,2026-10-13,14:30,Corte caballero,Estilista C,,Sin cita,atendida,150,0,tarjeta
+35871,2026-10-13,15:00,Tinte,Estilista B,C-3257,Teléfono,atendida,650,0,efectivo
+35874,2026-10-13,16:00,Corte caballero,Estilista A,,Sin cita,atendida,150,20,efectivo
+35878,2026-10-13,16:30,Corte y barba,Estilista B,,Sin cita,atendida,220,30,transferencia
+35867,2026-10-13,16:45,Alaciado o planchado,Estilista A,,Sin cita,atendida,300,0,efectivo
+35862,2026-10-13,17:30,Corte caballero,Estilista B,,WhatsApp,atendida,150,0,transferencia
+35872,2026-10-13,17:30,Alaciado o planchado,Estilista C,C-3258,WhatsApp,atendida,300,35,efectivo
+35876,2026-10-13,17:45,Alaciado o planchado,Estilista C,,WhatsApp,atendida,300,0,efectivo
+35875,2026-10-13,18:00,Corte caballero,Estilista B,C-3010,WhatsApp,atendida,150,0,tarjeta
+35859,2026-10-13,18:30,Corte dama,Estilista B,,Sin cita,atendida,250,0,tarjeta
+35863,2026-10-13,18:30,Corte dama,Estilista C,,Sin cita,atendida,250,40,efectivo
+35869,2026-10-13,18:45,Corte y barba,Estilista A,,Sin cita,atendida,220,0,efectivo
+35890,2026-10-14,10:00,Corte dama,Estilista A,C-2634,WhatsApp,atendida,250,0,transferencia
+35895,2026-10-14,10:30,Corte caballero,Estilista C,,Sin cita,atendida,150,0,efectivo
+35884,2026-10-14,11:15,Barba,Estilista B,,Sin cita,atendida,100,10,transferencia
+35882,2026-10-14,11:45,Corte caballero,Estilista B,C-3259,WhatsApp,atendida,150,0,transferencia
+35902,2026-10-14,12:15,Peinado,Estilista A,,Sin cita,atendida,350,45,tarjeta
+35886,2026-10-14,12:45,Alaciado o planchado,Estilista A,C-3261,WhatsApp,no_show,0,0,
+35904,2026-10-14,14:00,Corte caballero,Estilista C,,Sin cita,atendida,150,0,transferencia
+35897,2026-10-14,14:30,Corte caballero,Estilista B,C-1542,WhatsApp,atendida,150,0,efectivo
+35892,2026-10-14,14:45,Corte caballero,Estilista A,C-2287,WhatsApp,atendida,150,20,transferencia
+35891,2026-10-14,15:00,Corte y barba,Estilista C,C-0072,WhatsApp,atendida,220,0,transferencia
+35901,2026-10-14,15:00,Tinte,Estilista C,,Sin cita,atendida,650,0,transferencia
+35898,2026-10-14,15:30,Corte dama,Estilista A,C-1623,WhatsApp,no_show,0,0,
+35883,2026-10-14,15:45,Corte dama,Estilista A,,WhatsApp,atendida,250,40,transferencia
+35888,2026-10-14,15:45,Corte dama,Estilista C,C-3262,WhatsApp,atendida,250,0,tarjeta
+35881,2026-10-14,16:00,Corte caballero,Estilista C,C-2417,WhatsApp,no_show,0,0,
+35893,2026-10-14,16:30,Corte caballero,Estilista C,,Sin cita,atendida,150,25,efectivo
+35889,2026-10-14,17:30,Corte dama,Estilista C,C-3263,Teléfono,atendida,250,0,efectivo
+35885,2026-10-14,17:45,Tinte,Estilista C,C-3260,WhatsApp,atendida,650,0,transferencia
+35896,2026-10-14,17:45,Corte dama,Estilista C,C-3264,Teléfono,atendida,250,0,efectivo
+35905,2026-10-14,18:15,Corte infantil,Estilista C,C-3266,WhatsApp,atendida,120,0,efectivo
+35903,2026-10-14,18:30,Corte caballero,Estilista B,C-0506,Teléfono,atendida,150,0,transferencia
+35899,2026-10-14,19:00,Corte dama,Estilista A,C-0980,WhatsApp,atendida,250,35,efectivo
+35900,2026-10-14,19:00,Corte infantil,Estilista A,C-3265,WhatsApp,atendida,120,0,efectivo
+35894,2026-10-14,19:15,Corte dama,Estilista A,,Redes sociales,no_show,0,0,
+35887,2026-10-14,19:30,Corte caballero,Estilista A,C-0164,WhatsApp,atendida,150,15,transferencia
+35931,2026-10-15,10:00,Corte dama,Estilista B,C-2088,WhatsApp,atendida,250,30,efectivo
+35936,2026-10-15,10:15,Corte caballero,Estilista C,C-1641,WhatsApp,atendida,150,0,efectivo
+35916,2026-10-15,10:45,Corte caballero,Estilista A,C-1171,Teléfono,atendida,150,0,transferencia
+35924,2026-10-15,10:45,Corte caballero,Estilista A,,Sin cita,atendida,150,0,efectivo
+35908,2026-10-15,11:00,Corte dama,Estilista C,C-1030,WhatsApp,atendida,250,0,efectivo
+35929,2026-10-15,11:30,Corte dama,Estilista A,C-1857,WhatsApp,atendida,250,25,tarjeta
+35918,2026-10-15,11:45,Corte caballero,Estilista C,C-0412,Redes sociales,atendida,150,0,efectivo
+35933,2026-10-15,11:45,Corte y barba,Estilista B,,WhatsApp,atendida,220,0,efectivo
+35920,2026-10-15,12:15,Corte caballero,Estilista A,C-3268,WhatsApp,no_show,0,0,
+35930,2026-10-15,12:15,Corte caballero,Estilista B,,Sin cita,atendida,150,0,tarjeta
+35913,2026-10-15,12:45,Corte caballero,Estilista A,,Sin cita,atendida,150,25,efectivo
+35917,2026-10-15,13:00,Barba,Estilista C,,Sin cita,atendida,100,10,tarjeta
+35921,2026-10-15,13:15,Corte caballero,Estilista C,C-3269,WhatsApp,atendida,150,0,tarjeta
+35925,2026-10-15,13:15,Peinado,Estilista B,C-2719,WhatsApp,atendida,350,35,transferencia
+35910,2026-10-15,13:45,Tratamiento o keratina,Estilista A,,WhatsApp,cancelada,0,0,
+35915,2026-10-15,14:30,Tratamiento o keratina,Estilista A,,Sin cita,atendida,1200,215,efectivo
+35923,2026-10-15,14:45,Corte dama,Estilista B,C-2333,WhatsApp,atendida,250,0,efectivo
+35927,2026-10-15,14:45,Corte y barba,Estilista A,,Sin cita,atendida,220,0,efectivo
+35932,2026-10-15,15:45,Corte dama,Estilista B,C-2657,WhatsApp,no_show,0,0,
+35906,2026-10-15,16:30,Corte dama,Estilista B,,Sin cita,atendida,250,0,tarjeta
+35914,2026-10-15,16:30,Corte caballero,Estilista B,C-1311,WhatsApp,atendida,150,0,efectivo
+35922,2026-10-15,17:00,Corte caballero,Estilista C,,WhatsApp,cancelada,0,0,
+35934,2026-10-15,17:00,Corte infantil,Estilista A,C-3271,WhatsApp,atendida,120,10,tarjeta
+35928,2026-10-15,17:15,Corte caballero,Estilista A,C-1085,WhatsApp,no_show,0,0,
+35935,2026-10-15,17:15,Corte caballero,Estilista B,C-0776,Redes sociales,atendida,150,0,efectivo
+35909,2026-10-15,17:30,Tratamiento o keratina,Estilista A,C-3267,WhatsApp,atendida,1200,0,efectivo
+35912,2026-10-15,17:30,Barba,Estilista B,,Sin cita,atendida,100,20,tarjeta
+35919,2026-10-15,17:45,Corte caballero,Estilista A,,Sin cita,atendida,150,0,efectivo
+35911,2026-10-15,18:00,Tinte,Estilista A,C-0683,Redes sociales,atendida,650,0,efectivo
+35907,2026-10-15,18:30,Corte infantil,Estilista C,C-1977,WhatsApp,atendida,120,0,tarjeta
+35926,2026-10-15,19:15,Corte dama,Estilista A,C-3270,Teléfono,atendida,250,0,tarjeta
+35950,2026-10-16,10:00,Alaciado o planchado,Estilista A,C-3275,WhatsApp,atendida,300,0,transferencia
+35939,2026-10-16,10:15,Peinado,Estilista C,C-3272,WhatsApp,atendida,350,70,efectivo
+35967,2026-10-16,10:30,Corte infantil,Estilista B,C-3276,WhatsApp,atendida,120,0,efectivo
+35941,2026-10-16,11:00,Tinte,Estilista B,,Teléfono,atendida,650,0,tarjeta
+35955,2026-10-16,11:00,Corte caballero,Estilista C,,Teléfono,atendida,150,0,efectivo
+35943,2026-10-16,11:15,Barba,Estilista C,,Sin cita,atendida,100,0,tarjeta
+35944,2026-10-16,11:30,Corte y barba,Estilista C,,Sin cita,atendida,220,0,efectivo
+35953,2026-10-16,11:45,Corte y barba,Estilista A,C-1735,WhatsApp,atendida,220,0,efectivo
+35961,2026-10-16,12:15,Corte infantil,Estilista C,,Sin cita,atendida,120,0,efectivo
+35948,2026-10-16,12:30,Corte dama,Estilista C,C-3274,WhatsApp,atendida,250,0,efectivo
+35942,2026-10-16,12:45,Corte dama,Estilista A,C-3273,Teléfono,atendida,250,0,transferencia
+35963,2026-10-16,13:00,Peinado,Estilista B,C-1198,WhatsApp,atendida,350,0,efectivo
+35968,2026-10-16,13:15,Barba,Estilista B,,WhatsApp,atendida,100,15,tarjeta
+35946,2026-10-16,13:30,Corte y barba,Estilista B,,Redes sociales,atendida,220,0,transferencia
+35951,2026-10-16,13:45,Tinte,Estilista B,C-2920,WhatsApp,atendida,650,0,transferencia
+35957,2026-10-16,14:00,Corte dama,Estilista C,,WhatsApp,atendida,250,35,transferencia
+35960,2026-10-16,14:30,Corte infantil,Estilista B,,Sin cita,atendida,120,0,efectivo
+35956,2026-10-16,14:45,Tinte,Estilista B,C-0846,WhatsApp,atendida,650,0,transferencia
+35964,2026-10-16,15:00,Corte dama,Estilista A,,Redes sociales,atendida,250,0,efectivo
+35958,2026-10-16,16:00,Corte infantil,Estilista A,C-2204,Redes sociales,atendida,120,25,efectivo
+35959,2026-10-16,16:15,Corte caballero,Estilista C,,Sin cita,atendida,150,0,efectivo
+35947,2026-10-16,16:45,Peinado,Estilista A,,Sin cita,atendida,350,0,efectivo
+35949,2026-10-16,16:45,Barba,Estilista A,,Sin cita,atendida,100,0,efectivo
+35940,2026-10-16,17:00,Corte infantil,Estilista C,,Sin cita,atendida,120,0,transferencia
+35938,2026-10-16,17:30,Mechas o rayitos,Estilista A,C-0876,WhatsApp,atendida,900,0,tarjeta
+35954,2026-10-16,17:30,Corte caballero,Estilista C,,Sin cita,atendida,150,0,transferencia
+35962,2026-10-16,17:45,Peinado,Estilista B,C-0684,WhatsApp,atendida,350,40,efectivo
+35952,2026-10-16,18:00,Alaciado o planchado,Estilista C,C-0909,WhatsApp,atendida,300,0,transferencia
+35945,2026-10-16,18:45,Barba,Estilista C,,WhatsApp,atendida,100,10,transferencia
+35937,2026-10-16,19:00,Corte caballero,Estilista A,,WhatsApp,atendida,150,0,efectivo
+35965,2026-10-16,19:15,Corte y barba,Estilista C,C-1762,WhatsApp,atendida,220,0,transferencia
+35966,2026-10-16,19:30,Corte infantil,Estilista B,,WhatsApp,atendida,120,20,efectivo
+35974,2026-10-17,09:00,Alaciado o planchado,Estilista A,,Sin cita,atendida,300,60,transferencia
+35979,2026-10-17,09:00,Corte caballero,Estilista A,C-3278,Redes sociales,atendida,150,20,efectivo
+35994,2026-10-17,09:00,Corte caballero,Estilista A,C-0636,WhatsApp,atendida,150,0,efectivo
+36007,2026-10-17,09:45,Corte caballero,Estilista C,,Redes sociales,atendida,150,0,efectivo
+35995,2026-10-17,10:00,Corte dama,Estilista A,,Sin cita,atendida,250,50,efectivo
+35999,2026-10-17,10:15,Corte y barba,Estilista B,C-0580,WhatsApp,atendida,220,0,transferencia
+36009,2026-10-17,10:15,Corte caballero,Estilista B,,Sin cita,atendida,150,25,transferencia
+36003,2026-10-17,10:45,Corte dama,Estilista C,C-2375,WhatsApp,atendida,250,0,efectivo
+36008,2026-10-17,10:45,Corte caballero,Estilista B,,WhatsApp,atendida,150,0,efectivo
+35992,2026-10-17,11:00,Corte caballero,Estilista B,C-0598,WhatsApp,atendida,150,20,tarjeta
+35972,2026-10-17,11:30,Corte dama,Estilista B,,Redes sociales,atendida,250,40,efectivo
+35987,2026-10-17,11:30,Corte caballero,Estilista C,,Sin cita,atendida,150,0,transferencia
+35978,2026-10-17,11:45,Alaciado o planchado,Estilista A,C-1082,Teléfono,atendida,300,0,efectivo
+35981,2026-10-17,12:00,Corte caballero,Estilista B,C-1054,WhatsApp,atendida,150,0,efectivo
+35990,2026-10-17,12:30,Peinado,Estilista B,,WhatsApp,atendida,350,0,efectivo
+36012,2026-10-17,12:30,Corte dama,Estilista A,,Sin cita,atendida,250,0,efectivo
+35998,2026-10-17,12:45,Corte y barba,Estilista B,C-3048,WhatsApp,cancelada,0,0,
+36005,2026-10-17,13:00,Corte infantil,Estilista A,,Sin cita,atendida,120,15,efectivo
+36004,2026-10-17,13:15,Corte dama,Estilista C,C-1269,Teléfono,atendida,250,30,transferencia
+35984,2026-10-17,13:45,Corte dama,Estilista B,,WhatsApp,atendida,250,0,tarjeta
+35997,2026-10-17,13:45,Corte dama,Estilista B,C-0080,WhatsApp,atendida,250,0,tarjeta
+35971,2026-10-17,14:15,Corte caballero,Estilista C,,WhatsApp,atendida,150,0,efectivo
+36006,2026-10-17,14:30,Corte infantil,Estilista B,,WhatsApp,atendida,120,20,efectivo
+36010,2026-10-17,14:30,Barba,Estilista B,C-2542,WhatsApp,atendida,100,0,tarjeta
+35986,2026-10-17,14:45,Alaciado o planchado,Estilista C,,WhatsApp,atendida,300,45,transferencia
+36011,2026-10-17,15:00,Corte infantil,Estilista C,,WhatsApp,atendida,120,0,efectivo
+35993,2026-10-17,15:15,Peinado,Estilista C,,Sin cita,atendida,350,0,transferencia
+36001,2026-10-17,15:30,Corte caballero,Estilista B,,Sin cita,atendida,150,0,tarjeta
+35976,2026-10-17,16:00,Corte caballero,Estilista B,,Sin cita,atendida,150,0,tarjeta
+35982,2026-10-17,16:15,Corte caballero,Estilista A,C-3280,Teléfono,atendida,150,0,efectivo
+35988,2026-10-17,16:15,Corte caballero,Estilista A,,WhatsApp,atendida,150,15,tarjeta
+35969,2026-10-17,16:30,Corte y barba,Estilista A,,Teléfono,atendida,220,0,efectivo
+35975,2026-10-17,17:00,Corte caballero,Estilista A,C-3277,WhatsApp,atendida,150,0,tarjeta
+35977,2026-10-17,17:00,Corte caballero,Estilista C,C-2387,Teléfono,atendida,150,15,transferencia
+35983,2026-10-17,17:15,Corte y barba,Estilista B,,WhatsApp,atendida,220,0,efectivo
+35970,2026-10-17,17:30,Tratamiento o keratina,Estilista C,C-2400,WhatsApp,atendida,1200,155,transferencia
+35980,2026-10-17,18:00,Alaciado o planchado,Estilista A,C-3279,WhatsApp,no_show,0,0,
+35991,2026-10-17,18:00,Corte caballero,Estilista C,,Teléfono,cancelada,0,0,
+36002,2026-10-17,18:00,Corte dama,Estilista B,,WhatsApp,atendida,250,30,tarjeta
+36000,2026-10-17,18:15,Corte dama,Estilista A,,WhatsApp,atendida,250,0,efectivo
+35985,2026-10-17,18:45,Corte caballero,Estilista A,,WhatsApp,no_show,0,0,
+35989,2026-10-17,19:00,Corte infantil,Estilista A,,Sin cita,atendida,120,0,tarjeta
+35996,2026-10-17,19:00,Corte dama,Estilista A,,Sin cita,atendida,250,0,transferencia
+35973,2026-10-17,19:30,Corte caballero,Estilista A,C-1723,Teléfono,atendida,150,15,efectivo
+36019,2026-10-18,10:15,Corte dama,Estilista B,,Sin cita,atendida,250,0,tarjeta
+36021,2026-10-18,11:00,Mechas o rayitos,Estilista A,,Sin cita,atendida,900,0,tarjeta
+36015,2026-10-18,11:15,Corte y barba,Estilista C,,Sin cita,atendida,220,0,tarjeta
+36022,2026-10-18,11:15,Corte infantil,Estilista B,C-3282,WhatsApp,no_show,0,0,
+36024,2026-10-18,11:15,Corte caballero,Estilista C,,Teléfono,atendida,150,0,efectivo
+36023,2026-10-18,11:45,Corte caballero,Estilista A,C-0890,Teléfono,cancelada,0,0,
+36025,2026-10-18,12:00,Corte infantil,Estilista A,,Sin cita,atendida,120,25,tarjeta
+36016,2026-10-18,12:30,Corte caballero,Estilista B,,WhatsApp,atendida,150,0,efectivo
+36020,2026-10-18,12:30,Mechas o rayitos,Estilista B,C-1475,WhatsApp,atendida,900,0,transferencia
+36014,2026-10-18,13:00,Tinte,Estilista C,C-3281,WhatsApp,atendida,650,110,efectivo
+36013,2026-10-18,13:30,Corte infantil,Estilista A,,WhatsApp,atendida,120,0,transferencia
+36018,2026-10-18,14:00,Corte caballero,Estilista A,,WhatsApp,no_show,0,0,
+36017,2026-10-18,14:15,Corte dama,Estilista A,C-0626,WhatsApp,atendida,250,0,efectivo
+36032,2026-10-20,10:00,Corte infantil,Estilista B,,Sin cita,atendida,120,0,transferencia
+36039,2026-10-20,10:15,Corte y barba,Estilista B,C-3283,WhatsApp,atendida,220,35,tarjeta
+36031,2026-10-20,10:30,Corte caballero,Estilista C,,Sin cita,atendida,150,0,efectivo
+36040,2026-10-20,10:30,Peinado,Estilista A,C-3284,WhatsApp,atendida,350,0,efectivo
+36038,2026-10-20,11:30,Peinado,Estilista B,,WhatsApp,atendida,350,0,tarjeta
+36033,2026-10-20,11:45,Corte dama,Estilista C,,Sin cita,atendida,250,0,efectivo
+36041,2026-10-20,11:45,Corte caballero,Estilista B,C-1342,WhatsApp,atendida,150,20,transferencia
+36028,2026-10-20,13:00,Tratamiento o keratina,Estilista C,,Sin cita,atendida,1200,0,efectivo
+36030,2026-10-20,13:00,Corte caballero,Estilista A,C-0247,WhatsApp,no_show,0,0,
+36035,2026-10-20,13:30,Tinte,Estilista B,,Sin cita,atendida,650,0,efectivo
+36049,2026-10-20,14:00,Corte caballero,Estilista B,,Teléfono,no_show,0,0,
+36052,2026-10-20,14:00,Corte dama,Estilista C,,Sin cita,atendida,250,0,tarjeta
+36027,2026-10-20,14:30,Tratamiento o keratina,Estilista B,C-2314,WhatsApp,no_show,0,0,
+36037,2026-10-20,14:45,Corte caballero,Estilista B,C-2193,WhatsApp,atendida,150,25,tarjeta
+36051,2026-10-20,15:15,Corte caballero,Estilista C,C-3285,WhatsApp,atendida,150,0,tarjeta
+36044,2026-10-20,15:45,Barba,Estilista B,,Sin cita,atendida,100,0,efectivo
+36048,2026-10-20,15:45,Corte caballero,Estilista B,,Sin cita,atendida,150,0,efectivo
+36050,2026-10-20,16:00,Corte y barba,Estilista B,,WhatsApp,atendida,220,0,transferencia
+36043,2026-10-20,16:15,Barba,Estilista B,,Sin cita,atendida,100,0,efectivo
+36047,2026-10-20,16:15,Corte y barba,Estilista C,,WhatsApp,atendida,220,25,efectivo
+36034,2026-10-20,17:00,Corte dama,Estilista C,C-2663,WhatsApp,atendida,250,0,tarjeta
+36026,2026-10-20,17:15,Corte caballero,Estilista A,,Sin cita,atendida,150,0,efectivo
+36029,2026-10-20,17:30,Corte caballero,Estilista C,,Teléfono,atendida,150,0,tarjeta
+36042,2026-10-20,17:45,Corte dama,Estilista A,,Sin cita,atendida,250,0,efectivo
+36036,2026-10-20,18:00,Corte dama,Estilista B,,Sin cita,atendida,250,0,efectivo
+36045,2026-10-20,18:30,Corte infantil,Estilista B,C-0082,WhatsApp,atendida,120,15,efectivo
+36046,2026-10-20,19:15,Corte y barba,Estilista B,,Redes sociales,atendida,220,0,tarjeta
+36072,2026-10-21,10:30,Corte caballero,Estilista A,,Sin cita,atendida,150,0,transferencia
+36056,2026-10-21,10:45,Corte infantil,Estilista B,,Teléfono,atendida,120,20,tarjeta
+36059,2026-10-21,10:45,Corte y barba,Estilista B,C-0085,WhatsApp,atendida,220,0,tarjeta
+36060,2026-10-21,11:00,Corte caballero,Estilista C,C-3023,WhatsApp,atendida,150,0,transferencia
+36067,2026-10-21,11:30,Corte caballero,Estilista B,,WhatsApp,atendida,150,0,efectivo
+36075,2026-10-21,11:30,Corte caballero,Estilista A,,WhatsApp,atendida,150,30,efectivo
+36057,2026-10-21,12:00,Corte infantil,Estilista C,,Sin cita,atendida,120,0,efectivo
+36058,2026-10-21,12:00,Corte y barba,Estilista C,,Sin cita,atendida,220,20,tarjeta
+36069,2026-10-21,12:45,Barba,Estilista A,,Sin cita,atendida,100,15,efectivo
+36073,2026-10-21,12:45,Corte infantil,Estilista C,,WhatsApp,atendida,120,0,efectivo
+36070,2026-10-21,13:00,Tratamiento o keratina,Estilista C,C-3288,WhatsApp,atendida,1200,170,transferencia
+36053,2026-10-21,13:30,Corte y barba,Estilista C,,WhatsApp,atendida,220,0,efectivo
+36074,2026-10-21,13:45,Corte dama,Estilista B,,Sin cita,atendida,250,0,tarjeta
+36063,2026-10-21,14:45,Corte infantil,Estilista B,C-1058,WhatsApp,cancelada,0,0,
+36076,2026-10-21,15:00,Barba,Estilista B,,WhatsApp,atendida,100,0,transferencia
+36055,2026-10-21,16:00,Peinado,Estilista B,,Redes sociales,atendida,350,0,efectivo
+36066,2026-10-21,16:00,Corte y barba,Estilista A,C-2286,WhatsApp,atendida,220,0,transferencia
+36071,2026-10-21,16:00,Barba,Estilista C,C-0216,WhatsApp,atendida,100,0,tarjeta
+36054,2026-10-21,16:45,Corte y barba,Estilista C,C-3286,Redes sociales,atendida,220,20,efectivo
+36064,2026-10-21,16:45,Corte y barba,Estilista C,C-2548,WhatsApp,atendida,220,30,transferencia
+36061,2026-10-21,17:00,Corte caballero,Estilista C,C-0975,WhatsApp,atendida,150,0,tarjeta
+36068,2026-10-21,17:30,Tratamiento o keratina,Estilista A,,Redes sociales,atendida,1200,0,transferencia
+36062,2026-10-21,17:45,Corte caballero,Estilista C,C-3287,Redes sociales,atendida,150,0,transferencia
+36065,2026-10-21,17:45,Tinte,Estilista A,C-0054,WhatsApp,atendida,650,0,efectivo
+36077,2026-10-21,18:15,Corte y barba,Estilista B,,Sin cita,atendida,220,0,tarjeta
+36078,2026-10-21,19:30,Corte caballero,Estilista C,C-2257,WhatsApp,atendida,150,0,tarjeta
+36088,2026-10-22,10:00,Corte dama,Estilista A,,Sin cita,atendida,250,35,efectivo
+36095,2026-10-22,10:45,Corte caballero,Estilista A,,Sin cita,atendida,150,0,tarjeta
+36096,2026-10-22,10:45,Corte y barba,Estilista B,,Sin cita,atendida,220,45,tarjeta
+36094,2026-10-22,11:45,Corte dama,Estilista C,,Sin cita,atendida,250,35,efectivo
+36093,2026-10-22,12:00,Mechas o rayitos,Estilista A,C-1521,WhatsApp,atendida,900,0,tarjeta
+36082,2026-10-22,12:15,Corte y barba,Estilista A,,Teléfono,atendida,220,0,transferencia
+36085,2026-10-22,13:15,Corte y barba,Estilista A,,WhatsApp,atendida,220,0,transferencia
+36087,2026-10-22,13:45,Corte caballero,Estilista A,,Sin cita,atendida,150,0,efectivo
+36083,2026-10-22,14:15,Barba,Estilista B,C-0080,WhatsApp,no_show,0,0,
+36079,2026-10-22,15:15,Corte y barba,Estilista C,C-2667,WhatsApp,atendida,220,0,efectivo
+36084,2026-10-22,16:00,Tinte,Estilista A,C-2391,WhatsApp,atendida,650,0,tarjeta
+36092,2026-10-22,16:30,Corte caballero,Estilista A,C-0536,WhatsApp,no_show,0,0,
+36089,2026-10-22,17:00,Corte caballero,Estilista C,,WhatsApp,atendida,150,0,tarjeta
+36081,2026-10-22,17:45,Corte caballero,Estilista B,C-2940,WhatsApp,atendida,150,20,tarjeta
+36086,2026-10-22,18:00,Corte caballero,Estilista C,,WhatsApp,atendida,150,0,efectivo
+36091,2026-10-22,18:00,Tinte,Estilista C,,Sin cita,atendida,650,115,efectivo
+36080,2026-10-22,18:15,Corte y barba,Estilista C,,WhatsApp,no_show,0,0,
+36090,2026-10-22,19:00,Peinado,Estilista A,,Sin cita,atendida,350,45,tarjeta
+36119,2026-10-23,10:15,Corte caballero,Estilista C,,WhatsApp,atendida,150,0,tarjeta
+36110,2026-10-23,11:00,Tinte,Estilista C,C-3289,Redes sociales,atendida,650,110,transferencia
+36116,2026-10-23,11:00,Corte y barba,Estilista C,C-0285,Redes sociales,atendida,220,0,transferencia
+36098,2026-10-23,11:30,Corte caballero,Estilista B,,Sin cita,atendida,150,0,tarjeta
+36108,2026-10-23,11:45,Corte dama,Estilista C,,Sin cita,atendida,250,0,efectivo
+36107,2026-10-23,12:15,Corte caballero,Estilista B,C-1321,WhatsApp,atendida,150,0,efectivo
+36097,2026-10-23,12:30,Corte dama,Estilista A,,Sin cita,atendida,250,0,efectivo
+36102,2026-10-23,12:45,Peinado,Estilista C,,Sin cita,atendida,350,0,tarjeta
+36111,2026-10-23,13:00,Tinte,Estilista A,C-0002,WhatsApp,atendida,650,0,efectivo
+36118,2026-10-23,13:30,Corte caballero,Estilista A,,Sin cita,atendida,150,0,transferencia
+36112,2026-10-23,14:00,Corte infantil,Estilista C,C-1963,WhatsApp,atendida,120,0,tarjeta
+36105,2026-10-23,14:15,Tratamiento o keratina,Estilista C,,WhatsApp,atendida,1200,180,efectivo
+36101,2026-10-23,15:15,Alaciado o planchado,Estilista A,C-2377,WhatsApp,atendida,300,0,tarjeta
+36100,2026-10-23,16:00,Corte caballero,Estilista B,,WhatsApp,atendida,150,20,efectivo
+36109,2026-10-23,16:45,Corte caballero,Estilista B,C-1566,WhatsApp,cancelada,0,0,
+36114,2026-10-23,16:45,Tinte,Estilista C,C-1547,WhatsApp,atendida,650,0,transferencia
+36117,2026-10-23,17:15,Corte caballero,Estilista B,,WhatsApp,atendida,150,15,efectivo
+36099,2026-10-23,18:15,Corte dama,Estilista C,,Sin cita,atendida,250,45,efectivo
+36103,2026-10-23,18:15,Corte caballero,Estilista B,C-2334,WhatsApp,atendida,150,0,tarjeta
+36104,2026-10-23,18:45,Corte y barba,Estilista A,,Sin cita,atendida,220,40,efectivo
+36106,2026-10-23,18:45,Alaciado o planchado,Estilista B,C-1332,WhatsApp,atendida,300,0,transferencia
+36115,2026-10-23,19:00,Peinado,Estilista A,,Teléfono,cancelada,0,0,
+36113,2026-10-23,19:30,Corte caballero,Estilista A,,WhatsApp,atendida,150,0,efectivo
+36148,2026-10-24,09:00,Alaciado o planchado,Estilista A,,WhatsApp,atendida,300,60,efectivo
+36128,2026-10-24,09:45,Alaciado o planchado,Estilista C,C-1107,WhatsApp,cancelada,0,0,
+36155,2026-10-24,09:45,Corte caballero,Estilista C,C-2407,WhatsApp,atendida,150,10,efectivo
+36156,2026-10-24,09:45,Barba,Estilista C,C-1732,WhatsApp,atendida,100,0,efectivo
+36145,2026-10-24,10:15,Alaciado o planchado,Estilista A,C-0639,WhatsApp,atendida,300,0,efectivo
+36152,2026-10-24,10:15,Corte dama,Estilista B,C-1042,WhatsApp,cancelada,0,0,
+36124,2026-10-24,10:45,Corte caballero,Estilista A,C-0018,WhatsApp,atendida,150,30,efectivo
+36126,2026-10-24,11:15,Corte dama,Estilista B,,Teléfono,no_show,0,0,
+36133,2026-10-24,11:15,Peinado,Estilista A,,Sin cita,atendida,350,0,tarjeta
+36147,2026-10-24,11:15,Corte caballero,Estilista B,,Sin cita,atendida,150,0,efectivo
+36150,2026-10-24,11:15,Corte caballero,Estilista B,,WhatsApp,atendida,150,0,efectivo
+36120,2026-10-24,11:45,Corte caballero,Estilista C,,Sin cita,atendida,150,20,tarjeta
+36138,2026-10-24,11:45,Tratamiento o keratina,Estilista A,C-3234,WhatsApp,atendida,1200,0,tarjeta
+36139,2026-10-24,12:15,Corte caballero,Estilista A,C-3293,WhatsApp,atendida,150,0,tarjeta
+36153,2026-10-24,12:30,Corte caballero,Estilista A,,Sin cita,atendida,150,0,efectivo
+36135,2026-10-24,12:45,Corte caballero,Estilista B,C-2705,WhatsApp,atendida,150,0,efectivo
+36142,2026-10-24,13:00,Corte caballero,Estilista C,,Sin cita,atendida,150,0,tarjeta
+36143,2026-10-24,13:15,Corte caballero,Estilista B,,WhatsApp,atendida,150,15,efectivo
+36123,2026-10-24,13:30,Corte caballero,Estilista B,,WhatsApp,atendida,150,25,tarjeta
+36137,2026-10-24,13:45,Mechas o rayitos,Estilista C,C-3292,Teléfono,no_show,0,0,
+36144,2026-10-24,13:45,Alaciado o planchado,Estilista A,,Teléfono,atendida,300,35,efectivo
+36146,2026-10-24,14:15,Alaciado o planchado,Estilista B,,Sin cita,atendida,300,0,efectivo
+36141,2026-10-24,14:30,Peinado,Estilista C,C-2362,WhatsApp,atendida,350,0,efectivo
+36136,2026-10-24,15:00,Corte caballero,Estilista C,C-0047,WhatsApp,atendida,150,0,efectivo
+36140,2026-10-24,15:30,Tinte,Estilista C,,Redes sociales,atendida,650,0,efectivo
+36149,2026-10-24,15:30,Corte dama,Estilista C,C-2625,WhatsApp,atendida,250,0,tarjeta
+36154,2026-10-24,15:30,Alaciado o planchado,Estilista C,C-1069,WhatsApp,atendida,300,0,efectivo
+36125,2026-10-24,16:15,Corte dama,Estilista C,,Sin cita,atendida,250,0,efectivo
+36131,2026-10-24,16:15,Alaciado o planchado,Estilista C,C-1651,WhatsApp,no_show,0,0,
+36122,2026-10-24,16:30,Corte caballero,Estilista A,C-1139,WhatsApp,atendida,150,25,efectivo
+36151,2026-10-24,17:30,Corte y barba,Estilista C,C-1855,Redes sociales,atendida,220,40,transferencia
+36134,2026-10-24,17:45,Corte dama,Estilista B,C-3291,WhatsApp,atendida,250,0,transferencia
+36130,2026-10-24,18:15,Corte dama,Estilista A,,Teléfono,atendida,250,0,tarjeta
+36132,2026-10-24,18:15,Corte caballero,Estilista B,,WhatsApp,cancelada,0,0,
+36127,2026-10-24,18:45,Corte y barba,Estilista B,C-2655,Teléfono,atendida,220,0,transferencia
+36129,2026-10-24,18:45,Corte dama,Estilista A,,WhatsApp,atendida,250,45,transferencia
+36121,2026-10-24,19:15,Corte caballero,Estilista A,C-3290,WhatsApp,atendida,150,25,tarjeta
+36160,2026-10-25,10:00,Barba,Estilista A,,WhatsApp,cancelada,0,0,
+36170,2026-10-25,10:15,Alaciado o planchado,Estilista B,C-0870,WhatsApp,atendida,300,0,tarjeta
+36174,2026-10-25,10:15,Corte caballero,Estilista C,,Sin cita,atendida,150,0,efectivo
+36168,2026-10-25,10:30,Alaciado o planchado,Estilista C,,Sin cita,atendida,300,35,efectivo
+36165,2026-10-25,10:45,Corte caballero,Estilista C,,Sin cita,atendida,150,25,transferencia
+36157,2026-10-25,11:15,Corte caballero,Estilista B,,Redes sociales,atendida,150,0,transferencia
+36161,2026-10-25,11:30,Corte infantil,Estilista C,C-0588,WhatsApp,atendida,120,0,efectivo
+36158,2026-10-25,11:45,Corte caballero,Estilista C,C-3294,WhatsApp,atendida,150,0,transferencia
+36164,2026-10-25,11:45,Tinte,Estilista C,,Teléfono,atendida,650,0,transferencia
+36163,2026-10-25,12:00,Peinado,Estilista A,,Sin cita,atendida,350,0,transferencia
+36167,2026-10-25,12:30,Corte infantil,Estilista C,,WhatsApp,atendida,120,0,tarjeta
+36159,2026-10-25,13:00,Corte caballero,Estilista B,,Sin cita,atendida,150,0,efectivo
+36173,2026-10-25,13:00,Corte infantil,Estilista C,C-0389,WhatsApp,atendida,120,10,efectivo
+36162,2026-10-25,13:45,Corte caballero,Estilista B,C-2922,WhatsApp,atendida,150,0,efectivo
+36171,2026-10-25,13:45,Corte caballero,Estilista A,C-0807,Teléfono,atendida,150,20,efectivo
+36172,2026-10-25,14:00,Peinado,Estilista B,,Sin cita,atendida,350,0,efectivo
+36166,2026-10-25,14:30,Barba,Estilista A,,Sin cita,atendida,100,0,tarjeta
+36169,2026-10-25,14:30,Corte caballero,Estilista C,C-1104,WhatsApp,atendida,150,0,transferencia
+36191,2026-10-27,10:30,Corte dama,Estilista A,C-0060,Redes sociales,atendida,250,0,efectivo
+36188,2026-10-27,11:00,Corte y barba,Estilista A,,WhatsApp,atendida,220,0,efectivo
+36176,2026-10-27,11:30,Tinte,Estilista A,,Redes sociales,no_show,0,0,
+36179,2026-10-27,11:30,Corte caballero,Estilista C,C-2957,Redes sociales,no_show,0,0,
+36194,2026-10-27,11:30,Corte dama,Estilista B,,Sin cita,atendida,250,0,efectivo
+36184,2026-10-27,12:00,Corte caballero,Estilista B,C-3296,Redes sociales,atendida,150,0,tarjeta
+36186,2026-10-27,12:15,Corte dama,Estilista B,C-3297,Redes sociales,atendida,250,0,efectivo
+36180,2026-10-27,12:45,Alaciado o planchado,Estilista C,,Sin cita,atendida,300,0,efectivo
+36181,2026-10-27,13:00,Corte caballero,Estilista B,,Sin cita,atendida,150,30,efectivo
+36187,2026-10-27,13:00,Mechas o rayitos,Estilista B,,Sin cita,atendida,900,0,tarjeta
+36193,2026-10-27,15:30,Tinte,Estilista A,C-3298,WhatsApp,atendida,650,75,tarjeta
+36185,2026-10-27,16:15,Corte caballero,Estilista A,C-1075,WhatsApp,atendida,150,0,tarjeta
+36195,2026-10-27,16:15,Corte y barba,Estilista A,,Sin cita,atendida,220,40,efectivo
+36182,2026-10-27,16:45,Corte dama,Estilista C,,Sin cita,atendida,250,0,efectivo
+36178,2026-10-27,17:15,Corte caballero,Estilista A,,WhatsApp,atendida,150,0,efectivo
+36183,2026-10-27,17:30,Corte caballero,Estilista C,,Sin cita,atendida,150,0,tarjeta
+36177,2026-10-27,17:45,Corte infantil,Estilista A,C-3295,Teléfono,atendida,120,0,tarjeta
+36189,2026-10-27,18:00,Tinte,Estilista B,,Sin cita,atendida,650,0,transferencia
+36192,2026-10-27,18:00,Tinte,Estilista A,C-0280,WhatsApp,atendida,650,0,efectivo
+36175,2026-10-27,18:15,Corte caballero,Estilista C,,Sin cita,atendida,150,15,efectivo
+36190,2026-10-27,18:30,Corte caballero,Estilista B,C-2962,WhatsApp,cancelada,0,0,
+36213,2026-10-28,10:00,Corte caballero,Estilista C,,WhatsApp,atendida,150,0,efectivo
+36207,2026-10-28,10:45,Corte caballero,Estilista B,,Teléfono,atendida,150,20,efectivo
+36210,2026-10-28,10:45,Corte dama,Estilista B,C-3052,WhatsApp,atendida,250,35,efectivo
+36215,2026-10-28,11:15,Corte infantil,Estilista A,C-0311,WhatsApp,atendida,120,15,efectivo
+36214,2026-10-28,11:30,Corte caballero,Estilista C,,Sin cita,atendida,150,20,efectivo
+36208,2026-10-28,11:45,Corte caballero,Estilista C,C-3301,WhatsApp,atendida,150,0,tarjeta
+36217,2026-10-28,11:45,Corte caballero,Estilista C,,Sin cita,atendida,150,0,efectivo
+36211,2026-10-28,12:15,Tinte,Estilista B,,Sin cita,atendida,650,80,tarjeta
+36209,2026-10-28,12:45,Corte infantil,Estilista A,,Redes sociales,atendida,120,0,efectivo
+36196,2026-10-28,13:15,Alaciado o planchado,Estilista B,C-0026,WhatsApp,atendida,300,45,efectivo
+36200,2026-10-28,13:15,Tinte,Estilista A,,Sin cita,atendida,650,80,transferencia
+36206,2026-10-28,14:30,Tinte,Estilista B,,WhatsApp,atendida,650,60,efectivo
+36212,2026-10-28,14:30,Corte caballero,Estilista C,C-0150,Redes sociales,atendida,150,20,transferencia
+36205,2026-10-28,15:00,Tinte,Estilista B,C-0410,WhatsApp,atendida,650,0,tarjeta
+36218,2026-10-28,15:30,Corte dama,Estilista C,,Sin cita,atendida,250,0,efectivo
+36219,2026-10-28,16:15,Corte caballero,Estilista C,,WhatsApp,atendida,150,25,efectivo
+36199,2026-10-28,16:45,Corte caballero,Estilista C,,WhatsApp,no_show,0,0,
+36202,2026-10-28,17:15,Corte caballero,Estilista A,C-3300,WhatsApp,atendida,150,0,efectivo
+36201,2026-10-28,17:30,Tratamiento o keratina,Estilista C,C-3299,WhatsApp,atendida,1200,0,tarjeta
+36203,2026-10-28,17:30,Corte caballero,Estilista C,,WhatsApp,atendida,150,0,transferencia
+36198,2026-10-28,18:15,Corte dama,Estilista B,,WhatsApp,atendida,250,40,transferencia
+36204,2026-10-28,18:15,Corte dama,Estilista A,C-0570,WhatsApp,atendida,250,45,efectivo
+36216,2026-10-28,19:00,Peinado,Estilista B,C-0516,WhatsApp,atendida,350,40,efectivo
+36197,2026-10-28,19:30,Corte caballero,Estilista A,,Sin cita,atendida,150,0,transferencia
+36222,2026-10-29,10:00,Tinte,Estilista B,C-0785,WhatsApp,atendida,650,0,efectivo
+36226,2026-10-29,10:00,Corte caballero,Estilista B,C-2687,WhatsApp,atendida,150,0,efectivo
+36231,2026-10-29,10:00,Corte y barba,Estilista C,C-2663,WhatsApp,atendida,220,0,transferencia
+36227,2026-10-29,11:00,Peinado,Estilista C,C-1218,Redes sociales,atendida,350,0,efectivo
+36224,2026-10-29,11:30,Alaciado o planchado,Estilista C,C-1558,WhatsApp,atendida,300,0,efectivo
+36228,2026-10-29,12:00,Alaciado o planchado,Estilista A,,Sin cita,atendida,300,45,efectivo
+36223,2026-10-29,12:45,Corte dama,Estilista B,C-1038,WhatsApp,atendida,250,0,efectivo
+36220,2026-10-29,13:00,Corte caballero,Estilista B,C-3302,WhatsApp,atendida,150,0,transferencia
+36234,2026-10-29,13:30,Corte caballero,Estilista C,,Teléfono,atendida,150,0,tarjeta
+36230,2026-10-29,13:45,Alaciado o planchado,Estilista B,C-3079,WhatsApp,atendida,300,30,efectivo
+36225,2026-10-29,14:30,Corte infantil,Estilista C,,Sin cita,atendida,120,0,transferencia
+36221,2026-10-29,15:15,Tinte,Estilista A,C-1110,WhatsApp,atendida,650,65,efectivo
+36232,2026-10-29,17:30,Tratamiento o keratina,Estilista B,,Sin cita,atendida,1200,0,efectivo
+36229,2026-10-29,18:00,Tinte,Estilista B,,WhatsApp,atendida,650,115,tarjeta
+36233,2026-10-29,18:00,Barba,Estilista A,,Redes sociales,no_show,0,0,
+36257,2026-10-30,10:00,Corte caballero,Estilista C,,WhatsApp,atendida,150,0,tarjeta
+36243,2026-10-30,10:15,Corte caballero,Estilista B,,Sin cita,atendida,150,0,efectivo
+36259,2026-10-30,10:15,Corte y barba,Estilista C,C-3308,WhatsApp,atendida,220,45,tarjeta
+36244,2026-10-30,11:00,Alaciado o planchado,Estilista B,C-3305,WhatsApp,atendida,300,0,efectivo
+36245,2026-10-30,11:00,Peinado,Estilista A,,WhatsApp,atendida,350,0,transferencia
+36240,2026-10-30,11:15,Alaciado o planchado,Estilista A,,WhatsApp,atendida,300,0,efectivo
+36256,2026-10-30,12:15,Corte caballero,Estilista C,,WhatsApp,atendida,150,0,efectivo
+36247,2026-10-30,12:30,Corte dama,Estilista C,C-2721,WhatsApp,atendida,250,0,transferencia
+36258,2026-10-30,12:30,Corte caballero,Estilista A,C-3307,WhatsApp,atendida,150,0,efectivo
+36235,2026-10-30,13:00,Peinado,Estilista B,,Sin cita,atendida,350,0,tarjeta
+36246,2026-10-30,13:00,Corte caballero,Estilista A,,Sin cita,atendida,150,0,tarjeta
+36241,2026-10-30,13:15,Barba,Estilista A,C-3304,WhatsApp,atendida,100,0,efectivo
+36263,2026-10-30,13:30,Corte y barba,Estilista A,,Sin cita,atendida,220,25,efectivo
+36262,2026-10-30,13:45,Corte caballero,Estilista A,,WhatsApp,atendida,150,0,transferencia
+36261,2026-10-30,14:00,Corte caballero,Estilista C,C-0005,WhatsApp,atendida,150,0,tarjeta
+36249,2026-10-30,14:15,Corte caballero,Estilista C,,WhatsApp,atendida,150,0,transferencia
+36264,2026-10-30,14:30,Corte caballero,Estilista A,C-3309,WhatsApp,atendida,150,25,tarjeta
+36265,2026-10-30,14:30,Corte y barba,Estilista B,,Teléfono,atendida,220,0,transferencia
+36248,2026-10-30,15:00,Peinado,Estilista B,C-0387,WhatsApp,atendida,350,0,transferencia
+36252,2026-10-30,15:00,Corte y barba,Estilista A,,WhatsApp,atendida,220,0,efectivo
+36251,2026-10-30,15:15,Corte caballero,Estilista A,,Sin cita,atendida,150,0,tarjeta
+36255,2026-10-30,16:00,Corte infantil,Estilista B,C-1576,WhatsApp,atendida,120,0,transferencia
+36250,2026-10-30,16:15,Corte infantil,Estilista C,C-2408,WhatsApp,atendida,120,15,efectivo
+36254,2026-10-30,16:15,Peinado,Estilista B,C-0576,Redes sociales,atendida,350,0,transferencia
+36253,2026-10-30,16:30,Corte caballero,Estilista B,C-3306,WhatsApp,atendida,150,25,efectivo
+36238,2026-10-30,16:45,Peinado,Estilista A,,WhatsApp,atendida,350,0,tarjeta
+36237,2026-10-30,17:00,Mechas o rayitos,Estilista A,,WhatsApp,atendida,900,0,efectivo
+36242,2026-10-30,17:30,Mechas o rayitos,Estilista C,C-2062,Teléfono,atendida,900,0,efectivo
+36236,2026-10-30,17:45,Barba,Estilista C,,Sin cita,atendida,100,0,efectivo
+36239,2026-10-30,18:30,Corte y barba,Estilista B,C-3303,WhatsApp,atendida,220,25,efectivo
+36260,2026-10-30,19:15,Corte caballero,Estilista A,,WhatsApp,atendida,150,0,efectivo
+36266,2026-10-30,19:30,Barba,Estilista C,,WhatsApp,cancelada,0,0,
+36299,2026-10-31,09:00,Corte y barba,Estilista B,,Sin cita,atendida,220,0,efectivo
+36302,2026-10-31,09:00,Alaciado o planchado,Estilista B,,Sin cita,atendida,300,0,transferencia
+36298,2026-10-31,09:30,Corte dama,Estilista A,C-0047,Redes sociales,atendida,250,0,transferencia
+36280,2026-10-31,10:00,Corte dama,Estilista A,C-3312,WhatsApp,atendida,250,0,tarjeta
+36303,2026-10-31,10:00,Corte dama,Estilista A,C-3251,WhatsApp,no_show,0,0,
+36304,2026-10-31,10:15,Corte caballero,Estilista C,,WhatsApp,atendida,150,25,efectivo
+36273,2026-10-31,10:30,Barba,Estilista C,C-3310,WhatsApp,atendida,100,15,efectivo
+36268,2026-10-31,10:45,Corte caballero,Estilista A,,WhatsApp,atendida,150,0,efectivo
+36269,2026-10-31,10:45,Barba,Estilista B,,Sin cita,atendida,100,0,efectivo
+36292,2026-10-31,11:00,Corte caballero,Estilista A,,Sin cita,atendida,150,0,efectivo
+36283,2026-10-31,11:15,Corte caballero,Estilista C,C-3313,WhatsApp,atendida,150,0,transferencia
+36282,2026-10-31,11:30,Corte caballero,Estilista A,C-1857,WhatsApp,atendida,150,0,transferencia
+36297,2026-10-31,11:30,Corte caballero,Estilista A,C-1735,Teléfono,atendida,150,0,tarjeta
+36275,2026-10-31,11:45,Alaciado o planchado,Estilista A,C-2682,WhatsApp,cancelada,0,0,
+36284,2026-10-31,11:45,Tinte,Estilista C,,WhatsApp,atendida,650,0,efectivo
+36278,2026-10-31,12:00,Peinado,Estilista C,,WhatsApp,atendida,350,0,tarjeta
+36281,2026-10-31,12:15,Corte caballero,Estilista C,,Sin cita,atendida,150,0,efectivo
+36286,2026-10-31,12:45,Peinado,Estilista B,C-3314,WhatsApp,atendida,350,0,tarjeta
+36287,2026-10-31,13:00,Tinte,Estilista C,C-3315,WhatsApp,atendida,650,120,efectivo
+36274,2026-10-31,13:45,Corte caballero,Estilista A,,Sin cita,atendida,150,20,efectivo
+36301,2026-10-31,13:45,Corte infantil,Estilista B,,Sin cita,atendida,120,0,tarjeta
+36300,2026-10-31,14:00,Corte y barba,Estilista A,,WhatsApp,no_show,0,0,
+36285,2026-10-31,14:45,Mechas o rayitos,Estilista C,,WhatsApp,atendida,900,0,tarjeta
+36288,2026-10-31,14:45,Corte caballero,Estilista B,,Sin cita,atendida,150,0,efectivo
+36289,2026-10-31,15:45,Corte dama,Estilista B,,WhatsApp,atendida,250,0,efectivo
+36295,2026-10-31,15:45,Corte caballero,Estilista B,,Sin cita,atendida,150,0,transferencia
+36270,2026-10-31,16:15,Tinte,Estilista A,C-3245,WhatsApp,atendida,650,0,tarjeta
+36279,2026-10-31,16:15,Corte dama,Estilista B,C-3311,WhatsApp,no_show,0,0,
+36293,2026-10-31,16:30,Corte caballero,Estilista A,C-3317,Redes sociales,atendida,150,0,tarjeta
+36291,2026-10-31,17:00,Corte infantil,Estilista A,,WhatsApp,atendida,120,0,efectivo
+36294,2026-10-31,17:15,Corte caballero,Estilista B,C-0470,WhatsApp,atendida,150,20,tarjeta
+36290,2026-10-31,17:30,Corte caballero,Estilista A,C-3316,WhatsApp,atendida,150,0,efectivo
+36271,2026-10-31,18:00,Corte caballero,Estilista A,,Sin cita,atendida,150,0,tarjeta
+36276,2026-10-31,18:00,Tinte,Estilista B,C-1198,WhatsApp,atendida,650,0,efectivo
+36272,2026-10-31,18:15,Peinado,Estilista B,,Sin cita,atendida,350,0,efectivo
+36296,2026-10-31,18:30,Corte infantil,Estilista B,C-3318,WhatsApp,atendida,120,0,tarjeta
+36267,2026-10-31,19:15,Corte caballero,Estilista A,,WhatsApp,atendida,150,0,efectivo
+36277,2026-10-31,19:15,Corte caballero,Estilista C,,Sin cita,atendida,150,0,efectivo

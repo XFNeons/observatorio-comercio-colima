@@ -19,12 +19,59 @@ import datos  # noqa: E402
 
 MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
 DIAS = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"]
-AZUL, AZUL_CLARO = "#1f6fc9", "#9ec5f0"
+# Paleta pastel: rosa, lavanda y menta sobre fondo crema rosado; texto ciruela para que se lea bien
+ROSA, ROSA_FUERTE, LAVANDA, MENTA, CIRUELA, TEXTO, BORDE = (
+    "#E8A0BF", "#C9679A", "#C3B1E1", "#A8DCC8", "#9C4F86", "#5B4A5E", "#F3D6E3")
+FUENTE, FUENTE_TITULOS = "Quicksand", "Cormorant Garamond"
 
-st.set_page_config(page_title=f"Tablero · {datos.NEGOCIO['nombre']}", page_icon="✂️", layout="wide")
+ESTILO = f"""
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap');
+.stApp {{ background: linear-gradient(180deg, #FFF9FB 0%, #FBF4FD 100%); }}
+.stApp, .stMarkdown p, .stMarkdown li, label, [data-testid="stCaptionContainer"], [data-testid="stMetricLabel"] p,
+.stTabs button p, .stRadio p, .stAlert p, .stDownloadButton button p {{
+  font-family: '{FUENTE}', sans-serif !important; font-weight: 300 !important; color: {TEXTO};
+}}
+.stMarkdown strong {{ font-weight: 500 !important; }}
+h1, h2, h3, [data-testid="stHeading"] * {{
+  font-family: '{FUENTE_TITULOS}', serif !important; font-weight: 500 !important; color: {CIRUELA} !important;
+  letter-spacing: 0.3px;
+}}
+h1 {{ font-size: 3rem !important; }}
+[data-testid="stMetric"] {{
+  background: #FFFFFF; border: 1px solid {BORDE}; border-radius: 22px; padding: 16px 20px;
+  box-shadow: 0 4px 14px rgba(201, 103, 154, 0.08);
+}}
+[data-testid="stMetricValue"] {{ font-family: '{FUENTE}', sans-serif !important; font-weight: 400 !important;
+  color: {TEXTO}; }}
+[data-testid="stSidebar"] {{ background: linear-gradient(180deg, #FBEAF2 0%, #EEE7FA 100%); }}
+.stTabs [data-baseweb="tab-list"] {{ gap: 6px; }}
+.stTabs [data-baseweb="tab"] {{ background: #FFFFFF; border-radius: 999px; padding: 6px 18px;
+  border: 1px solid {BORDE}; }}
+.stTabs [aria-selected="true"] {{ background: #FBEAF2; border-color: {ROSA}; }}
+.stTabs [aria-selected="true"] p {{ color: {CIRUELA} !important; font-weight: 500 !important; }}
+.stTabs [data-baseweb="tab-highlight"], .stTabs [data-baseweb="tab-border"] {{ display: none; }}
+.stDownloadButton button {{ border-radius: 999px; border: 1px solid {ROSA}; background: #FFFFFF; }}
+[data-testid="stAlert"] {{ border-radius: 18px; }}
+</style>
+"""
+
+
+def estilo_grafica(chart):
+    """Mismas letras finas y colores suaves en todas las gráficas."""
+    return (chart.configure(font=FUENTE, background="transparent")
+            .configure_view(strokeWidth=0)
+            .configure_axis(labelFont=FUENTE, titleFont=FUENTE, labelColor=TEXTO, titleColor=TEXTO,
+                            labelFontWeight=300, titleFontWeight=400, gridColor="#F6E4EC", domainColor=BORDE,
+                            tickColor=BORDE)
+            .configure_legend(labelFont=FUENTE, titleFont=FUENTE, labelColor=TEXTO, titleColor=TEXTO,
+                              labelFontWeight=300))
+
+st.set_page_config(page_title=f"Tablero · {datos.NEGOCIO['nombre']}", page_icon="🌸", layout="wide")
 d = datos.cargar()
 
-st.title(f"✂️ {datos.NEGOCIO['nombre']}")
+st.markdown(ESTILO, unsafe_allow_html=True)
+st.title(f"🌸 {datos.NEGOCIO['nombre']}")
 st.caption("Observatorio del negocio: tus citas + datos públicos de INEGI (DENUE) y Banco de México (INPC).")
 
 with st.sidebar:
@@ -70,17 +117,17 @@ with t_pron:
     hist = d.mensual[d.mensual["mes_completo"]][["mes", col]].rename(columns={col: "valor"}).assign(tipo="Registrado")
     pr = d.pronostico[d.pronostico["variable"] == var]
     fut = pd.concat([hist.tail(1), pr[["mes", "pronostico"]].rename(columns={"pronostico": "valor"})]).assign(tipo="Pronóstico")
-    banda = alt.Chart(pr).mark_area(opacity=0.18, color=AZUL).encode(
+    banda = alt.Chart(pr).mark_area(opacity=0.45, color=LAVANDA).encode(
         x="mes:T", y=alt.Y("minimo_80:Q", title=None), y2="maximo_80:Q",
         tooltip=[alt.Tooltip("mes:T", format="%b %Y", title="Mes"),
                  alt.Tooltip("minimo_80:Q", format=",.0f", title="Mínimo probable"),
                  alt.Tooltip("maximo_80:Q", format=",.0f", title="Máximo probable")])
-    linea = alt.Chart(pd.concat([hist, fut])).mark_line(strokeWidth=2.5, color=AZUL).encode(
+    linea = alt.Chart(pd.concat([hist, fut])).mark_line(strokeWidth=2.5, color=ROSA_FUERTE, point=alt.OverlayMarkDef(size=28, filled=True, color=ROSA_FUERTE)).encode(
         x=alt.X("mes:T", title=None), y=alt.Y("valor:Q", title="Ingresos ($)" if var == "ingresos" else "Citas"),
         strokeDash=alt.StrokeDash("tipo:N", legend=alt.Legend(title=None, orient="top")),
         tooltip=[alt.Tooltip("mes:T", format="%b %Y", title="Mes"), alt.Tooltip("valor:Q", format=",.0f", title="Valor"),
                  "tipo:N"])
-    st.altair_chart((banda + linea).properties(height=340), use_container_width=True)
+    st.altair_chart(estilo_grafica((banda + linea).properties(height=340)), use_container_width=True, theme=None)
     v = a["validacion"][var]
     st.caption(f"Modelo: {v['modelo_elegido']}. Error medio en la validación: "
                f"{v['mape_por_modelo'][v['modelo_elegido']]:.1f} % ({v['origenes']} meses de prueba, 1 a 6 meses adelante).")
@@ -92,13 +139,13 @@ with t_pron:
 with t_agenda:
     st.subheader("¿Cuándo se llena?")
     dh = d.dia_hora.assign(Día=lambda x: x["dia"], Hora=lambda x: x["hora"].map(lambda h: f"{h:02d}:00"))
-    calor = alt.Chart(dh).mark_rect(stroke="white", strokeWidth=2).encode(
+    calor = alt.Chart(dh).mark_rect(stroke="#FFF9FB", strokeWidth=3, cornerRadius=6).encode(
         x=alt.X("Hora:O", title=None), y=alt.Y("Día:O", sort=DIAS, title=None),
-        color=alt.Color("ocupacion_pct:Q", scale=alt.Scale(scheme="blues", domain=[0, 100]), title="% sillas ocupadas"),
+        color=alt.Color("ocupacion_pct:Q", scale=alt.Scale(domain=[0, 50, 100], range=["#FFF4F8", ROSA, CIRUELA]), title="% sillas ocupadas"),
         tooltip=["Día", "Hora", alt.Tooltip("ocupacion_pct:Q", format=".0f", title="% ocupado"),
                  alt.Tooltip("citas_que_inician:Q", format=".1f", title="Citas que empiezan")])
-    st.altair_chart(calor.properties(height=260), use_container_width=True)
-    st.caption("Promedio de los últimos 12 meses. Más oscuro = más sillas ocupadas.")
+    st.altair_chart(estilo_grafica(calor.properties(height=260)), use_container_width=True, theme=None)
+    st.caption("Promedio de los últimos 12 meses. Rosa más intenso = más sillas ocupadas.")
     pm = a["proximo_mes"]
     f = pd.Timestamp(pm["mes"])
     st.subheader(f"Personal recomendado para {MESES[f.month - 1]} {f.year}")
@@ -114,10 +161,10 @@ with t_serv:
     g = s12.groupby("servicio", as_index=False)[["ingresos", "citas"]].sum().sort_values("ingresos", ascending=False)
     c1, c2 = st.columns([3, 2])
     c1.subheader("Ingresos por servicio (12 meses)")
-    c1.altair_chart(alt.Chart(g).mark_bar(color=AZUL, cornerRadiusEnd=4).encode(
+    c1.altair_chart(estilo_grafica(alt.Chart(g).mark_bar(color=ROSA, cornerRadiusEnd=10, height=18).encode(
         x=alt.X("ingresos:Q", title="Ingresos ($)"), y=alt.Y("servicio:N", sort="-x", title=None),
         tooltip=["servicio", alt.Tooltip("ingresos:Q", format="$,.0f"), alt.Tooltip("citas:Q", format=",")])
-        .properties(height=320), use_container_width=True)
+        .properties(height=320)), use_container_width=True, theme=None)
     ns = a["no_show"]
     c2.subheader("Citas que no llegaron")
     c2.metric("Tasa (12 meses)", f"{ns['tasa_12m_pct']:.1f} %", help="De las citas agendadas, cuántas no llegaron")
@@ -147,14 +194,14 @@ with t_comp:
         c4.metric("En todo Colima", f"{comp['establecimientos_estado']:,}")
         u = datos.NEGOCIO["ubicacion"]
         capas = [pdk.Layer("ColumnLayer", d.celdas, get_position="[clon, clat]", get_elevation="establecimientos",
-                           elevation_scale=40, radius=230, get_fill_color=[31, 111, 201, 170], pickable=True),
+                           elevation_scale=40, radius=230, get_fill_color=[232, 160, 191, 200], pickable=True),
                  pdk.Layer("ScatterplotLayer", pd.DataFrame([{"lat": u["lat"], "lon": u["lon"]}]),
-                           get_position="[lon, lat]", get_radius=120, get_fill_color=[244, 114, 48, 230])]
+                           get_position="[lon, lat]", get_radius=120, get_fill_color=[156, 79, 134, 240])]
         st.pydeck_chart(pdk.Deck(layers=capas, initial_view_state=pdk.ViewState(latitude=u["lat"], longitude=u["lon"],
                                                                                 zoom=12.5, pitch=40),
                                  tooltip={"text": "{establecimientos} establecimientos en esta celda (~550 m)"},
                                  map_style=None))
-        st.caption("Naranja: tu negocio. Columnas: salones por celda de ~550 m (se ocultan celdas con menos de 3). "
+        st.caption("Morado: tu negocio. Columnas: salones por celda de ~550 m (se ocultan celdas con menos de 3). "
                    "Fuente: INEGI, DENUE, SCIAN 812110.")
         mm = d.municipios.rename(columns={"nombre": "Municipio", "establecimientos": "Establecimientos",
                                           "micro_pct": "% micronegocios", "altas_ultimos_24m": "Abrieron en 24 meses",

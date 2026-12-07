@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2026-12-07T04:52:52+00:00",
+  "generado_utc": "2026-12-07T06:29:51+00:00",
   "negocio": "Peluquería de ejemplo",
   "datos_de_ejemplo": true,
   "bronce": {
@@ -68,7 +68,7 @@
     }
   },
   "puerta_de_calidad": {
-    "corrida_utc": "2026-12-07T04:52:51+00:00",
+    "corrida_utc": "2026-12-07T06:29:50+00:00",
     "citas_evaluadas": 26917,
     "citas_validas": 26893,
     "citas_en_cuarentena": 24,

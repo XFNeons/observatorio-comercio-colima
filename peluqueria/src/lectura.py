@@ -25,6 +25,7 @@ from . import config
 log = logging.getLogger("peluqueria")
 EXTENSIONES = (".csv", ".xlsx")
 OBLIGATORIAS = ["fecha", "hora_inicio", "servicio", "precio"]
+HOJAS_AUXILIARES = {"instrucciones", "catalogos"}      # hojas de la plantilla de Excel que no son citas
 
 SINONIMOS = {
     "id_cita": ["id_cita", "id cita", "id", "folio", "no", "num", "numero", "no cita", "numero de cita", "ticket"],
@@ -109,6 +110,8 @@ def leer_bronce(manifiesto: pd.DataFrame, sha256) -> tuple[pd.DataFrame, dict]:
                                  "primera_ingesta_utc"].iloc[0]
         for crudo in _leer_crudo(f):
             hoja = crudo.pop("_hoja").iloc[0] if "_hoja" in crudo else None
+            if hoja is not None and _clave(hoja) in HOJAS_AUXILIARES:
+                continue
             crudo.columns = [str(c).strip() for c in crudo.columns]
             crudo = crudo[~crudo.apply(lambda r: all(str(v).strip() == "" for v in r), axis=1)]
             if crudo.empty:

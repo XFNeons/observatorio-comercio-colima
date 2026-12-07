@@ -25,6 +25,8 @@ Usa la misma arquitectura (Bronce → Puerta de Calidad → Plata → Oro, linaj
 
 ## Usar tus datos
 
+0. Para pasar una libreta a Excel usa `plantilla/plantilla_citas_peluqueria.xlsx`: trae listas desplegables,
+   validación de fechas, horas y montos, y una hoja de instrucciones.
 1. Edita `config/negocio.json`: nombre, ubicación (latitud y longitud del local), sillas, personal, horario, servicios con precio y duración.
 2. Exporta tus citas como **Excel (.xlsx) o CSV**. No hace falta renombrar columnas: se reconocen nombres comunes
    (Folio, Total, Importe, Concepto, Barbero, Forma de pago…) y, si alguno no se reconoce, se agrega en

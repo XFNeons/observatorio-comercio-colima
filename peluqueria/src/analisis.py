@@ -215,48 +215,88 @@ def figuras(m, pron, dh, est, ns) -> None:
 
 
 # ------------------------------------------------------------------ recomendaciones
-def recomendaciones(r: dict, dh: pd.DataFrame, pers: pd.DataFrame) -> list[str]:
+MESES_LARGOS = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre",
+                "noviembre", "diciembre"]
+
+
+def _lista(xs: list[str]) -> str:
+    return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " y " + xs[-1]
+
+
+def _franja(x) -> str:
+    plural = {"Sábado": "sábados", "Domingo": "domingos"}.get(x.dia, x.dia.lower())
+    return f"{plural} a las {x.hora}:00"
+
+
+def recomendaciones(r: dict, dh: pd.DataFrame, pers: pd.DataFrame) -> list[dict]:
+    """Cada recomendación: un título corto, el porqué en palabras sencillas y qué hacer."""
     out = []
     pi = r["pronostico"]["ingresos"]
     pico = max(pi, key=lambda x: x["pronostico"])
-    mes_pico = pd.Timestamp(pico["mes"])
-    out.append(f"Prepárate para {config.MESES_ES[mes_pico.month - 1]} {mes_pico.year}: se esperan "
-               f"${pico['pronostico']:,.0f} de ingresos ({pico['cambio_anual_pct']:+.1f} % contra el año anterior). "
-               "Asegura inventario de tinte y tratamiento y abre más espacios en la agenda.")
+    f = pd.Timestamp(pico["mes"])
+    out.append({
+        "titulo": f"Prepárate para {MESES_LARGOS[f.month - 1]}",
+        "por_que": (f"Es el mes más fuerte de los próximos seis: se esperan unos ${pico['pronostico']:,.0f}, "
+                    f"{abs(pico['cambio_anual_pct']):.0f} % {'más' if pico['cambio_anual_pct'] >= 0 else 'menos'} "
+                    "que el mismo mes del año pasado."),
+        "que_hacer": "Compra tinte y producto con tiempo, confirma que todo el personal trabaje y abre más espacios en la agenda.",
+    })
     altos = r.get("meses_casi_llenos", [])
     if altos:
-        out.append(f"En {' y '.join([', '.join(altos[:-1]), altos[-1]] if len(altos) > 1 else altos)} se ocupó 80 % o más de la capacidad del mes: ahí ya no cabe más demanda. "
-                   "Para esas temporadas considera abrir el lunes, alargar el horario o sumar una persona por turnos.")
+        out.append({
+            "titulo": "En temporada alta ya no cabe más gente",
+            "por_que": f"En {_lista(altos)} se usaron 80 o más de cada 100 horas de silla disponibles.",
+            "que_hacer": "Para esas fechas considera abrir el lunes, alargar el horario o sumar a alguien por turnos.",
+        })
     llenas = dh[dh["ocupacion_pct"] >= 85].sort_values("ocupacion_pct", ascending=False).head(3)
     if len(llenas):
-        franjas = ", ".join(f"{x.dia} {x.hora}:00" for x in llenas.itertuples())
-        out.append(f"Turnos casi llenos (≥85 % de sillas): {franjas}. Ten a todo el personal en esas horas y "
-                   "evita programar servicios largos (mechas, keratina) ahí.")
+        out.append({
+            "titulo": "Horas en que se llena el local",
+            "por_que": (f"Los {_lista([_franja(x) for x in llenas.itertuples()])} casi todas las sillas están "
+                        "ocupadas."),
+            "que_hacer": "Ten a todo el personal en esas horas y no agendes ahí servicios largos como mechas o keratina.",
+        })
     valle = dh[(dh["ocupacion_pct"] < 35)].sort_values("ocupacion_pct").head(3)
     if len(valle):
-        franjas = ", ".join(f"{x.dia} {x.hora}:00" for x in valle.itertuples())
-        out.append(f"Horas valle (<35 % ocupado): {franjas}. Úsalas para promociones (2×1 en barba, descuento a "
-                   "estudiantes) o para citas de color, que tardan más.")
+        out.append({
+            "titulo": "Horas con sillas vacías",
+            "por_que": (f"Los {_lista([_franja(x) for x in valle.itertuples()])} se usa menos de un tercio de las "
+                        "sillas."),
+            "que_hacer": "Ofrece ahí promociones (2×1 en barba, descuento a estudiantes) o agenda los servicios de color, que tardan más.",
+        })
     ns = r["no_show"]
     peor = max(ns["por_canal_pct"], key=ns["por_canal_pct"].get)
-    out.append(f"En los últimos 12 meses no llegaron {ns['no_show_12m']} citas (≈${ns['ingreso_perdido_estimado_12m']:,.0f} "
-               f"perdidos). El canal con más faltas es {peor} ({ns['por_canal_pct'][peor]:.1f} %): confirma por WhatsApp "
-               "un día antes y pide anticipo en servicios de más de una hora.")
+    out.append({
+        "titulo": "Citas que no llegan",
+        "por_que": (f"En el último año no llegaron {ns['no_show_12m']} citas, unos ${ns['ingreso_perdido_estimado_12m']:,.0f} "
+                    f"que no entraron. Las que más fallan son las agendadas por {peor} "
+                    f"({round(ns['por_canal_pct'][peor])} de cada 100)."),
+        "que_hacer": "Confirma cada cita por mensaje un día antes y pide anticipo en servicios de más de una hora.",
+    })
     q = r["quincena"]
     if q["p_mann_whitney"] < 0.05 and q["diferencia_pct"] > 0:
-        out.append(f"En días de quincena llegan {q['diferencia_pct']:.0f} % más clientes que en un día comparable. "
-                   "Lanza las promociones fuera de quincena, cuando hay sillas libres.")
+        out.append({
+            "titulo": "La quincena sí se nota",
+            "por_que": f"En días de quincena llegan {q['diferencia_pct']:.0f} % más clientes que en días parecidos.",
+            "que_hacer": "Lanza tus promociones fuera de quincena, cuando hay sillas libres; en quincena no hace falta descontar.",
+        })
     t = r["precios"]
     if t.get("ticket_real_cambio_anual_pct") is not None and t["ticket_real_cambio_anual_pct"] < 0:
-        out.append(f"El ticket promedio perdió {abs(t['ticket_real_cambio_anual_pct']):.1f} % de valor real en un año "
-                   "(la inflación subió más que tus precios): revisa la lista de precios en enero.")
+        out.append({
+            "titulo": "Tus precios se quedaron atrás",
+            "por_que": (f"Quitando la inflación, cada cita te deja {abs(t['ticket_real_cambio_anual_pct']):.1f} % menos "
+                        "que hace un año."),
+            "que_hacer": "Revisa tu lista de precios en enero: sube al menos lo que subió la inflación.",
+        })
     c = r.get("competencia", {})
     if c.get("disponible"):
         a5 = c["anillos"].get("500m", {})
-        out.append(f"Hay {a5.get('establecimientos', 0)} salones y peluquerías a menos de 500 m "
-                   f"({c['anillos'].get('1000m', {}).get('establecimientos', 0)} a menos de 1 km); "
-                   f"{a5.get('altas_ultimos_24m', 0)} abrieron en los últimos dos años. Diferénciate por especialidad "
-                   "y por puntualidad en la cita, no por precio.")
+        out.append({
+            "titulo": "Mucha competencia cerca",
+            "por_que": (f"Hay {a5.get('establecimientos', 0)} salones y peluquerías a menos de 5 cuadras y "
+                        f"{a5.get('altas_ultimos_24m', 0)} abrieron en los últimos dos años."),
+            "que_hacer": "Destaca por especialidad, puntualidad y trato, no solo por precio.",
+        })
     return out
 
 

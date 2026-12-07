@@ -133,6 +133,49 @@ class Lectura(unittest.TestCase):
         self.assertEqual(v.loc[0, "fecha"], pd.Timestamp("2026-11-03"))
 
 
+class TextosParaLaDuena(unittest.TestCase):
+    """El tablero explica cada resultado sin términos técnicos."""
+
+    @classmethod
+    def setUpClass(cls):
+        import sys
+        sys.path.insert(0, str(config.PAQUETE / "tablero"))
+        import textos
+        cls.tx = textos
+
+    def test_frases_sencillas(self):
+        tx = self.tx
+        self.assertEqual(tx.de_cada(6.4), "6 de cada 100")
+        self.assertEqual(tx.de_cada(70, 10), "7 de cada 10")
+        self.assertIn("no es casualidad", tx.confiable(0.001))
+        self.assertIn("podría ser casualidad", tx.confiable(0.3))
+        self.assertEqual(tx.mes_largo("2026-12-01"), "diciembre de 2026")
+
+    def test_pronostico_sin_jerga(self):
+        pr = [{"mes": "2026-12-01", "pronostico": 184930.0, "minimo_80": 165750.0, "maximo_80": 204489.0,
+               "cambio_anual_pct": 7.2},
+              {"mes": "2027-01-01", "pronostico": 139845.0, "minimo_80": 125201.0, "maximo_80": 149725.0,
+               "cambio_anual_pct": 10.3}]
+        v = {"modelo_elegido": "Holt-Winters", "mape_por_modelo": {"Holt-Winters": 6.66}}
+        t = self.tx.pronostico(pr, v, "ingresos")
+        todo = " ".join(t.values())
+        for jerga in ("MAPE", "Holt", "80 %", "intervalo", "valor p"):
+            self.assertNotIn(jerga, todo)
+        self.assertIn("diciembre de 2026", t["lectura"])
+        self.assertIn("enero de 2027", t["accion"])
+
+    def test_recomendaciones_dicen_por_que_y_que_hacer(self):
+        import json
+        ruta = config.REPORTES / "analisis.json"
+        if not ruta.exists():
+            self.skipTest("sin análisis generado")
+        recs = json.loads(ruta.read_text(encoding="utf-8"))["recomendaciones"]
+        if recs and isinstance(recs[0], str):
+            self.skipTest("análisis generado con la versión anterior")
+        for r in recs:
+            self.assertTrue(r["titulo"] and r["por_que"] and r["que_hacer"])
+
+
 class Analisis(unittest.TestCase):
     def test_ingenuo_estacional(self):
         y = np.arange(1, 25, dtype=float)

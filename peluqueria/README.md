@@ -86,8 +86,8 @@ peluqueria/
   src/pipeline.py             Bronce → Plata → Oro, INPC y linaje
   src/competencia.py          competencia agregada y supresión de celdas < 3
   src/analisis.py             pronóstico, patrones, personal y recomendaciones
-  tablero/app.py              tablero Streamlit
-  tests/                      16 pruebas
+  tablero/app.py              tablero Streamlit en lenguaje sencillo (textos.py traduce cada resultado)
+  tests/                      19 pruebas
   data/{bronce,plata,oro,cuarentena,reportes}
 ```
 

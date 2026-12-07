@@ -18,7 +18,7 @@ import unicodedata
 import numpy as np
 import pandas as pd
 
-from . import calidad, competencia, config
+from . import calidad, competencia, config, lectura
 
 log = logging.getLogger("peluqueria")
 N = config.NEGOCIO
@@ -36,33 +36,19 @@ def manifiesto() -> pd.DataFrame:
         columns=["archivo", "sha256", "filas", "primera_ingesta_utc"])
     ahora = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     nuevos = []
-    for f in sorted(config.BRONCE_CITAS.glob("*.csv")):
+    for f in lectura.archivos():
         h = _sha256(f)
         if not ((previo["archivo"] == f.name) & (previo["sha256"] == h)).any():
-            filas = sum(1 for _ in f.open(encoding="utf-8-sig")) - 1
+            filas = sum(1 for _ in f.open(encoding="utf-8-sig")) - 1 if f.suffix.lower() == ".csv" else ""
             nuevos.append({"archivo": f.name, "sha256": h, "filas": str(filas), "primera_ingesta_utc": ahora})
     m = pd.concat([previo, pd.DataFrame(nuevos)], ignore_index=True) if nuevos else previo
     m.to_csv(ruta, index=False)
     return m
 
 
-def leer_bronce() -> pd.DataFrame:
-    m = manifiesto()
-    partes = []
-    for f in sorted(config.BRONCE_CITAS.glob("*.csv")):
-        h = _sha256(f)
-        ingesta = m.loc[(m["archivo"] == f.name) & (m["sha256"] == h), "primera_ingesta_utc"].iloc[0]
-        d = pd.read_csv(f, dtype=str, keep_default_na=False, encoding="utf-8-sig")
-        d.columns = [c.strip().lower() for c in d.columns]
-        faltan = [c for c in config.COLUMNAS_PLANTILLA if c not in d.columns]
-        if faltan:
-            raise calidad.PuertaCerrada(f"{f.name}: faltan columnas {faltan} (ver plantilla/citas_plantilla.csv)")
-        d = d[config.COLUMNAS_PLANTILLA].assign(archivo_bronce=f.name, fila_bronce=np.arange(2, len(d) + 2),
-                                                sha256_bronce=h, fecha_ingesta=ingesta)
-        partes.append(d)
-    if not partes:
-        raise FileNotFoundError(f"No hay exportaciones en {config.BRONCE_CITAS}")
-    return pd.concat(partes, ignore_index=True)
+def leer_bronce() -> tuple[pd.DataFrame, dict]:
+    """Lee todas las exportaciones (.csv o .xlsx) con su linaje: archivo, fila, SHA-256 y fecha de ingesta."""
+    return lectura.leer_bronce(manifiesto(), _sha256)
 
 
 # ------------------------------------------------------------------ normalización (antes de la Puerta)
@@ -81,14 +67,19 @@ def _numero(s: pd.Series) -> pd.Series:
 
 
 def _fecha(s: pd.Series) -> pd.Series:
-    iso = pd.to_datetime(s.where(s.str.match(r"^\d{4}-\d{2}-\d{2}$")), format="%Y-%m-%d", errors="coerce")
+    s = s.str.strip()
+    iso = pd.to_datetime(s.str.extract(r"^(\d{4}-\d{2}-\d{2})(?:[ T]00:00(?::00)?)?$")[0], format="%Y-%m-%d",
+                         errors="coerce")
     dmy = pd.to_datetime(s.where(s.str.match(r"^\d{1,2}/\d{1,2}/\d{4}$")), format="%d/%m/%Y", errors="coerce")
-    return iso.fillna(dmy)
+    dmy2 = pd.to_datetime(s.where(s.str.match(r"^\d{1,2}/\d{1,2}/\d{2}$")), format="%d/%m/%y", errors="coerce")
+    return iso.fillna(dmy).fillna(dmy2)
 
 
 def _hora(s: pd.Series) -> pd.Series:
     partes = s.str.extract(r"^\s*(\d{1,2}):(\d{2})")
-    return pd.to_numeric(partes[0], errors="coerce") * 60 + pd.to_numeric(partes[1], errors="coerce")
+    hhmm = pd.to_numeric(partes[0], errors="coerce") * 60 + pd.to_numeric(partes[1], errors="coerce")
+    fraccion = pd.to_numeric(s.where(s.str.match(r"^0?\.\d+$")), errors="coerce")   # hora de Excel (fracción del día)
+    return hhmm.fillna((fraccion * 1440).round())
 
 
 def normalizar(b: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
@@ -271,8 +262,9 @@ def oro_clientes(p: pd.DataFrame) -> pd.DataFrame:
 
 def correr(hoy: pd.Timestamp | None = None) -> dict:
     config.asegurar_carpetas()
-    b = leer_bronce()
+    b, lect = leer_bronce()
     norm, info = normalizar(b)
+    info["lectura"] = lect
     validos, cuarentena, resumen = calidad.aplicar_puerta(norm, escribir=True, hoy=hoy)
     p = a_plata(validos)
     p.to_csv(config.PLATA / "citas.csv", index=False)

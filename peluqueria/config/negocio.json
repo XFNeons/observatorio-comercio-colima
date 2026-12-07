@@ -30,5 +30,8 @@
   "estados": ["atendida", "cancelada", "no_show"],
   "metodos_pago": ["efectivo", "tarjeta", "transferencia"],
   "radios_competencia_m": [500, 1000],
+  "mapeo_columnas": {"_nota": "Solo si tu archivo usa un nombre que no se reconoce solo. Ejemplo: \"Corte realizado\": \"servicio\""},
+  "valores_por_defecto": {"estado": "atendida", "canal": "No registrado", "estilista": "No registrado",
+                          "metodo_pago": "No registrado", "propina": "0", "cliente_id": "", "id_cita": ""},
   "precio_tolerancia": [0.4, 2.5]
 }

@@ -4,7 +4,10 @@ import unittest
 import numpy as np
 import pandas as pd
 
-from peluqueria.src import analisis, calidad, competencia, config, generar_ejemplo, pipeline
+import tempfile
+from pathlib import Path
+
+from peluqueria.src import analisis, calidad, competencia, config, generar_ejemplo, lectura, pipeline
 
 SHA = "a" * 64
 
@@ -89,6 +92,45 @@ class Oro(unittest.TestCase):
         m = pipeline.oro_mensual(self.p, self.d, pd.Series(dtype=float))
         self.assertTrue(m["mes_completo"].all())
         self.assertEqual(int(m["citas_atendidas"].sum()), int((self.p["estado"] == "atendida").sum()))
+
+
+class Lectura(unittest.TestCase):
+    def test_reconoce_columnas_del_negocio_y_llena_las_opcionales(self):
+        d = pd.DataFrame({"Folio": ["7"], "Fecha": ["2026-11-03 00:00:00"], "Hora": ["11:00:00"],
+                          "Concepto": ["corte caballero"], "Total": ["150"], "Barbero": ["Estilista A"],
+                          "Teléfono": ["3121234567"]})
+        out, mapeo = lectura.mapear_columnas(d)
+        self.assertEqual(list(out.columns), config.COLUMNAS_PLANTILLA)
+        self.assertEqual(mapeo["Total"], "precio")
+        self.assertEqual(out.loc[0, "estado"], "atendida")
+        self.assertEqual(out.loc[0, "canal"], config.NO_REGISTRADO)
+        self.assertNotIn("3121234567", out.to_string())        # columnas no reconocidas (teléfono) se descartan
+
+    def test_falta_columna_obligatoria_explica_cual(self):
+        with self.assertRaisesRegex(ValueError, "precio"):
+            lectura.mapear_columnas(pd.DataFrame({"Fecha": ["2026-11-03"], "Hora": ["11:00"], "Servicio": ["Barba"]}))
+
+    def test_nombres_de_clientes_se_vuelven_codigo(self):
+        s, n = lectura.seudonimizar(pd.Series(["C-0001", "María López", "", "María López"]))
+        self.assertEqual(n, 2)
+        self.assertEqual(s[0], "C-0001")
+        self.assertTrue(s[1].startswith("C-") and "María" not in s[1])
+        self.assertEqual(s[1], s[3])
+
+    def test_excel_con_formato_propio_pasa_la_puerta(self):
+        d = pd.DataFrame({"Fecha": [pd.Timestamp("2026-11-03")], "Hora": ["11:00"], "Servicio": ["Tinte"],
+                          "Importe": [650], "Forma de pago": ["Tarjeta"]})
+        with tempfile.TemporaryDirectory() as t:
+            ruta = Path(t) / "ventas.xlsx"
+            d.to_excel(ruta, index=False)
+            crudo = lectura._leer_crudo(ruta)[0].drop(columns="_hoja")
+        out, _ = lectura.mapear_columnas(crudo)
+        b = out.assign(id_cita="x#2", archivo_bronce="ventas.xlsx", fila_bronce=2, sha256_bronce=SHA,
+                       fecha_ingesta="2026-12-01")
+        norm, _ = pipeline.normalizar(b)
+        v, c, _ = calidad.aplicar_puerta(norm, escribir=False, hoy=pd.Timestamp("2026-12-06"))
+        self.assertEqual((len(v), len(c)), (1, 0), c.get("motivo"))
+        self.assertEqual(v.loc[0, "fecha"], pd.Timestamp("2026-11-03"))
 
 
 class Analisis(unittest.TestCase):

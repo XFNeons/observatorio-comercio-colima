@@ -25,6 +25,7 @@ class PuertaCerrada(RuntimeError):
 
 N = config.NEGOCIO
 SERVICIOS = N["servicios"]
+_NR = [config.NO_REGISTRADO]
 
 
 def _dentro_de_horario(df: pd.DataFrame) -> pd.Series:
@@ -84,13 +85,13 @@ def construir_esquema(hoy: pd.Timestamp | None = None) -> pa.DataFrameSchema:
         "fecha": pa.Column("datetime64[ns]", pa.Check.in_range(pd.Timestamp(config.FECHA_MIN), hoy), nullable=False),
         "hora_min": pa.Column(float, pa.Check.in_range(0, 24 * 60 - 1), nullable=False),
         "servicio": pa.Column(str, pa.Check.isin(list(SERVICIOS)), nullable=False),
-        "estilista": pa.Column(str, pa.Check.isin(N["personal"]), nullable=False),
+        "estilista": pa.Column(str, pa.Check.isin(N["personal"] + _NR), nullable=False),
         "cliente_id": pa.Column(str, nullable=True),
-        "canal": pa.Column(str, pa.Check.isin(N["canales"]), nullable=False),
+        "canal": pa.Column(str, pa.Check.isin(N["canales"] + _NR), nullable=False),
         "estado": pa.Column(str, pa.Check.isin(N["estados"]), nullable=False),
         "precio": pa.Column(float, pa.Check(_no_negativo, name="no_negativo"), nullable=False),
         "propina": pa.Column(float, pa.Check(_no_negativo, name="no_negativo"), nullable=True),
-        "metodo_pago": pa.Column(str, pa.Check.isin(N["metodos_pago"]), nullable=True),
+        "metodo_pago": pa.Column(str, pa.Check.isin(N["metodos_pago"] + _NR), nullable=True),
         "fecha_cruda": pa.Column(str, nullable=True),
         "hora_cruda": pa.Column(str, nullable=True),
         "precio_crudo": pa.Column(str, nullable=True),

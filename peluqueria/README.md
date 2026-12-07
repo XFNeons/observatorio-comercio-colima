@@ -26,7 +26,11 @@ Usa la misma arquitectura (Bronce → Puerta de Calidad → Plata → Oro, linaj
 ## Usar tus datos
 
 1. Edita `config/negocio.json`: nombre, ubicación (latitud y longitud del local), sillas, personal, horario, servicios con precio y duración.
-2. Exporta tus citas o llena `plantilla/citas_plantilla.csv` en Excel (guárdalo como CSV UTF-8). Columnas:
+2. Exporta tus citas como **Excel (.xlsx) o CSV**. No hace falta renombrar columnas: se reconocen nombres comunes
+   (Folio, Total, Importe, Concepto, Barbero, Forma de pago…) y, si alguno no se reconoce, se agrega en
+   `negocio.json → mapeo_columnas`. Obligatorias: fecha, hora, servicio y precio; las demás se llenan con
+   `valores_por_defecto` (por ejemplo, todo cuenta como «atendida» si solo anotas lo cobrado). Si la columna de
+   cliente trae nombres, se cambian por un código, pero quítalos del archivo antes de subirlo. Columnas de la plantilla:
 
    | Columna | Ejemplo | Nota |
    |---|---|---|
@@ -76,11 +80,12 @@ peluqueria/
   src/generar_ejemplo.py      datos sintéticos
   src/denue.py                captura DENUE 812110 (reutiliza el extractor ético de E2)
   src/calidad.py              Puerta de Calidad (Pandera) y cuarentena
+  src/lectura.py              lee CSV y Excel, reconoce columnas y seudonimiza clientes
   src/pipeline.py             Bronce → Plata → Oro, INPC y linaje
   src/competencia.py          competencia agregada y supresión de celdas < 3
   src/analisis.py             pronóstico, patrones, personal y recomendaciones
   tablero/app.py              tablero Streamlit
-  tests/                      12 pruebas
+  tests/                      16 pruebas
   data/{bronce,plata,oro,cuarentena,reportes}
 ```
 

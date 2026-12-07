@@ -43,6 +43,7 @@ DIAS = ["lunes", "martes", "miercoles", "jueves", "viernes", "sabado", "domingo"
 DIAS_ES = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"]
 MESES_ES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
 
+NO_REGISTRADO = "No registrado"   # valor por defecto cuando el archivo no trae canal, estilista o pago
 COLUMNAS_PLANTILLA = ["id_cita", "fecha", "hora_inicio", "servicio", "estilista", "cliente_id", "canal",
                       "estado", "precio", "propina", "metodo_pago"]
 FECHA_MIN = "2015-01-01"

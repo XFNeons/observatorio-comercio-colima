@@ -1,9 +1,9 @@
-# Tema pastel. Streamlit lo lee si corres el tablero desde peluqueria/tablero
+# Tema oscuro con acento rosa neón. Streamlit lo lee si corres el tablero desde peluqueria/tablero
 # (cd peluqueria/tablero; streamlit run app.py). Desde otra carpeta, app.py aplica el mismo estilo con CSS.
 [theme]
-base = "light"
-primaryColor = "#C9679A"
-backgroundColor = "#FFF9FB"
-secondaryBackgroundColor = "#FBEAF2"
-textColor = "#5B4A5E"
+base = "dark"
+primaryColor = "#FF2DAA"
+backgroundColor = "#17171A"
+secondaryBackgroundColor = "#232328"
+textColor = "#E9E9EE"
 font = "sans serif"

@@ -54,7 +54,7 @@ Usa la misma arquitectura (Bronce → Puerta de Calidad → Plata → Oro, linaj
 pip install -r peluqueria/tablero/requirements.txt
 python -m peluqueria.src.pipeline        # Bronce → Puerta → Plata → Oro
 python -m peluqueria.src.analisis        # pronóstico, patrones y recomendaciones
-cd peluqueria/tablero; streamlit run app.py   # tablero (desde su carpeta toma el tema pastel)
+cd peluqueria/tablero; streamlit run app.py   # tablero (desde su carpeta toma el tema oscuro)
 ```
 
 Las citas con errores no se pierden: van a `data/cuarentena/cuarentena_citas.csv` con el motivo y el archivo y la fila de origen, para corregirlas.

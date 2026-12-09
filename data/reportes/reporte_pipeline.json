@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2026-12-09T05:39:23+00:00",
+  "generado_utc": "2026-12-09T05:43:49+00:00",
   "negocio": "Peluquería de ejemplo",
   "datos_de_ejemplo": true,
   "bronce": {
@@ -68,15 +68,15 @@
     }
   },
   "puerta_de_calidad": {
-    "corrida_utc": "2026-12-09T05:39:22+00:00",
+    "corrida_utc": "2026-12-09T05:43:48+00:00",
     "citas_evaluadas": 26917,
     "citas_validas": 26893,
     "citas_en_cuarentena": 24,
     "tasa_aprobacion": 0.9991,
     "cuarentena_por_regla": {
       "precio_plausible": 8,
-      "multiple_fields_uniqueness": 6,
       "isin": 6,
+      "multiple_fields_uniqueness": 6,
       "dentro_de_horario": 4,
       "no_negativo": 3,
       "not_nullable": 2,
@@ -119,7 +119,14 @@
     "celdas_suprimidas": 167
   },
   "clima": {
-    "disponible": false,
-    "nota": "Sin capturas de clima (python -m extractores.clima --historico)"
+    "disponible": true,
+    "registros": 40,
+    "validos": 40,
+    "cuarentena": 0,
+    "desde": "2026-12-08",
+    "hasta": "2026-12-11",
+    "dias_observados": 1,
+    "archivos_bronce": 1,
+    "completitud_pct": 100.0
   }
 }

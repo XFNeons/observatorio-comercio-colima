@@ -26,7 +26,7 @@ import requests
 REPO = Path(__file__).resolve().parents[1]
 CONFIG = json.loads((REPO / "config" / "fuentes.json").read_text(encoding="utf-8"))
 # El correo de contacto se toma de la variable TDL_CONTACTO (secret o variable de GitHub), no del código
-UA = CONFIG["user_agent"].format(contacto=os.getenv("TDL_CONTACTO", "ver README del repositorio"))
+UA = CONFIG["user_agent"].format(contacto=os.getenv("TDL_CONTACTO") or "ver README del repositorio")
 BRONCE = REPO / "data" / "bronce"
 MANIFIESTO = BRONCE / "_manifiesto.csv"
 BITACORA = REPO / "calidad" / "bitacora_captura.csv"

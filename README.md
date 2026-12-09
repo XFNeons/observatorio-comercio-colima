@@ -6,6 +6,8 @@ Proyecto integrador de **Ingeniería de Datos, Análisis Estadístico y Calidad 
 **Pregunta central:** ¿cuántas clientas y cuántos ingresos tendrá la peluquería en las próximas semanas, qué
 los mueve (temporada, quincena, clima, precios) y cómo se compara con su competencia en Colima?
 
+> Open-Meteo y NASA POWER se descartaron: su robots.txt prohíbe el acceso automatizado (evidencia en `docs/robots/`).
+
 **Cliente:** una peluquería de Villa de Álvarez, Colima (con carta de consentimiento).
 **Tablero público:** _pendiente de publicar en Streamlit Community Cloud_.
 
@@ -14,7 +16,7 @@ los mueve (temporada, quincena, clima, precios) y cómo se compara con su compet
 | Fuente | Qué aporta | Captura |
 |---|---|---|
 | Libreta de citas de la peluquería (Excel) | Citas, servicios, ingresos, horas, faltas | Manual, al capturarla (`data/bronce/citas/`) |
-| Open-Meteo | Clima diario desde 2016 en la ubicación del local | **Automática diaria** (GitHub Actions) |
+| SMN-CONAGUA (servicio web) | Pronóstico diario por municipio: temperatura, lluvia, nubosidad | **Automática diaria** (GitHub Actions) |
 | Banxico SIE | INPC general (pesos reales) | Automática diaria; se guarda solo si cambia |
 | INEGI DENUE | Salones y peluquerías (SCIAN 812110) de los 10 municipios | Automática mensual |
 
@@ -22,7 +24,7 @@ los mueve (temporada, quincena, clima, precios) y cómo se compara con su compet
 
 ```
 config/        negocio.json (servicios, horario, ubicación) y fuentes.json
-extractores/   base.py (extractor ético + bitácora), clima.py, banxico.py, denue.py
+extractores/   base.py (extractor ético + bitácora), smn.py, banxico.py, denue.py, robots.py
 pipeline/      bronce → puerta de calidad (pandera) → plata → oro; análisis de demanda
 data/          bronce/ plata/ oro/ cuarentena/ reportes/
 laboratorio/   notebooks de series de tiempo, experimento y análisis multivariado
@@ -38,7 +40,7 @@ tests/         pruebas (pytest)
 ```bash
 python -m venv .venv && source .venv/bin/activate      # Windows: .\.venv\Scripts\Activate.ps1
 pip install -r requirements-dev.txt -r tablero/requirements.txt
-python -m extractores.clima --historico                # primera vez
+python -m extractores.smn                              # clima del día (SMN)
 python -m pipeline                                     # bronce → plata → oro
 python -m pipeline.analisis                            # pronóstico y recomendaciones
 pytest --cov                                           # pruebas

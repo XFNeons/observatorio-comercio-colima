@@ -5,8 +5,7 @@ import shutil
 import pandas as pd
 import pytest
 
-from extractores import banxico, base, denue
-from extractores import clima as ext_clima
+from extractores import banxico, base, denue, smn
 from pipeline import analisis, config, flujo, generar_ejemplo
 
 
@@ -37,18 +36,23 @@ def repo_tmp(tmp_path, monkeypatch):
     return tmp_path
 
 
-def _clima_falso(dias):
-    variables = config.FUENTES["fuentes"]["clima"]["variables"]
-    fechas = pd.date_range(dias[0], dias[1]).strftime("%Y-%m-%d").tolist()
-    base_ = {"temperature_2m_max": 30.0, "temperature_2m_min": 18.0, "apparent_temperature_max": 32.0,
-             "precipitation_sum": 0.0, "precipitation_hours": 0.0, "relative_humidity_2m_mean": 65.0}
-    return {"daily": {"time": fechas, **{v: [base_[v] + (i % 7) for i in range(len(fechas))] for v in variables}}}
+class RespuestaBytes:
+    def __init__(self, datos):
+        import gzip
+        self.content = gzip.compress(json.dumps(datos).encode())
+
+
+def _smn_falso(dias):
+    fechas = pd.date_range(dias[0], dias[1]).strftime("%Y%m%d").tolist()
+    return [{"dloc": f + "T00", "ndia": "0", "nmun": "Villa de Álvarez", "ides": "6", "tmax": str(30 + i % 4),
+             "tmin": "18", "prec": str(float(i % 5 == 0) * 4), "probprec": "20", "cc": "30", "velvien": "7",
+             "desciel": "Nublado"} for i, f in enumerate(fechas)]
 
 
 def test_extractores_con_respuestas_simuladas(repo_tmp, monkeypatch):
     monkeypatch.setattr(base.ExtractorEtico, "get",
-                        lambda self, url, **kw: Respuesta(_clima_falso(("2025-01-01", "2025-06-30"))))
-    fila = ext_clima.capturar(historico=True, corrida="t")
+                        lambda self, url, **kw: RespuestaBytes(_smn_falso(("2025-01-01", "2025-01-04"))))
+    fila = smn.capturar(corrida="t")
     assert fila["resultado"] == "nuevo"
 
     monkeypatch.setenv("BANXICO_TOKEN", "TOK")
@@ -87,8 +91,8 @@ def test_pipeline_y_analisis_de_punta_a_punta(repo_tmp, monkeypatch):
     generar_ejemplo.escribir_exportaciones(df)
     # INPC y clima simulados en bronce
     monkeypatch.setattr(base.ExtractorEtico, "get",
-                        lambda self, url, **kw: Respuesta(_clima_falso(("2023-01-01", "2026-05-31"))))
-    ext_clima.capturar(historico=True)
+                        lambda self, url, **kw: RespuestaBytes(_smn_falso(("2026-03-01", "2026-05-31"))))
+    smn.capturar()
     inpc = {"bmx": {"series": [{"datos": [{"fecha": f.strftime("%d/%m/%Y"), "dato": str(120 + i * 0.4)}
                                            for i, f in enumerate(pd.date_range("2022-01-01", "2026-05-01", freq="MS"))]}]}}
     destino = config.BRONCE_INPC / "a.json"
@@ -98,7 +102,7 @@ def test_pipeline_y_analisis_de_punta_a_punta(repo_tmp, monkeypatch):
 
     r = flujo.correr(hoy=pd.Timestamp("2026-06-05"))
     assert r["puerta_de_calidad"]["citas_en_cuarentena"] > 0          # los errores sembrados se detectan
-    assert r["clima"]["disponible"] and r["clima"]["cuarentena"] == 0
+    assert r["clima"]["disponible"] and r["clima"]["cuarentena"] == 0 and r["clima"]["validos"] == 92
     assert not r["competencia"]["disponible"]
     d = pd.read_csv(config.ORO / "diario.csv")
     assert {"temp_max_c", "lluvia_mm", "llovio"} <= set(d.columns)

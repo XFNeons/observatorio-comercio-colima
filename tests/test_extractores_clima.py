@@ -2,11 +2,9 @@
 import csv
 import json
 
-import pandas as pd
 import pytest
 
-from extractores import base, denue
-from extractores import clima as ext_clima
+from extractores import base, denue, smn
 from pipeline import clima, config
 
 
@@ -64,48 +62,43 @@ def test_denue_minimiza_datos_personales():
     assert m["CLEE"] == "1" and m["Latitud"] == "19.2"
 
 
-def test_validar_respuesta_clima():
-    variables = config.FUENTES["fuentes"]["clima"]["variables"]
-    ok = {"daily": {"time": ["2026-12-01"], **{v: [1.0] for v in variables}}}
-    assert ext_clima.validar(ok) == 1
-    with pytest.raises(ValueError):
-        ext_clima.validar({"daily": {"time": ["2026-12-01"]}})
+def registro_smn(fecha, ndia, mun="Villa de Álvarez", **kw):
+    r = {"dloc": fecha.replace("-", "") + "T00", "ndia": str(ndia), "nmun": mun, "ides": "6", "tmax": "31.0",
+         "tmin": "18.0", "prec": "0.0", "probprec": "10", "cc": "20", "velvien": "8", "desciel": "Despejado"}
+    r.update({k: str(v) for k, v in kw.items()})
+    return r
 
 
-def _bronce_clima(ruta, modo, capturado, filas):
-    variables = config.FUENTES["fuentes"]["clima"]["variables"]
-    daily = {"time": [f for f, _ in filas]}
-    for v in variables:
-        daily[v] = [x.get(v, 20.0) for _, x in filas]
+def test_smn_decodifica_gzip_y_filtra_colima():
+    import gzip
+    datos = [registro_smn("2026-12-09", 0), {**registro_smn("2026-12-09", 0), "ides": "14", "nmun": "Guadalajara"}]
+    crudo = gzip.compress(json.dumps(datos).encode())
+    assert len(smn.filtrar_colima(smn.decodificar(crudo))) == 1
+
+
+def _bronce_smn(ruta, capturado, registros):
     ruta.parent.mkdir(parents=True, exist_ok=True)
-    ruta.write_text(json.dumps({"_captura": {"modo": modo, "capturado_utc": capturado}, "respuesta": {"daily": daily}}))
+    ruta.write_text(json.dumps({"_captura": {"modo": "smn", "capturado_utc": capturado}, "respuesta": registros}))
 
 
-def test_clima_integra_historico_y_diario_sin_pronosticos(tmp_path, monkeypatch):
+def test_clima_usa_el_pronostico_de_menor_horizonte(tmp_path, monkeypatch):
     monkeypatch.setattr(config, "BRONCE_CLIMA", tmp_path / "clima")
     monkeypatch.setattr(config, "REPO", tmp_path)
-    _bronce_clima(tmp_path / "clima/historico/a.json", "historico", "2026-12-01T12:00:00+00:00",
-                  [("2026-11-28", {"precipitation_sum": 0.0}), ("2026-11-29", {"precipitation_sum": 2.0})])
-    _bronce_clima(tmp_path / "clima/diario/b.json", "diario", "2026-12-01T14:00:00+00:00",
-                  [("2026-11-29", {"precipitation_sum": 3.0}), ("2026-11-30", {}),
-                   ("2026-12-01", {}), ("2026-12-05", {})])                 # 01 y 05: aún no observados
+    _bronce_smn(tmp_path / "clima/smn_diario/a.json", "2026-12-08T13:00:00+00:00",
+                [registro_smn("2026-12-08", 0), registro_smn("2026-12-09", 1, prec=5)])
+    _bronce_smn(tmp_path / "clima/smn_diario/b.json", "2026-12-09T13:00:00+00:00",
+                [registro_smn("2026-12-09", 0, prec=2), registro_smn("2026-12-10", 1)])
     p, cuar, res = clima.a_plata(clima.leer_bronce())
-    assert list(p["fecha"].dt.strftime("%m-%d")) == ["11-28", "11-29", "11-30"]
-    assert p.loc[p["fecha"] == "2026-11-29", "lluvia_mm"].item() == 3.0       # gana la captura más reciente
-    assert res["cuarentena"] == 0
+    assert len(p) == 3 and res["cuarentena"] == 0
+    dia9 = p[p["fecha"] == "2026-12-09"].iloc[0]
+    assert dia9["lluvia_mm"] == 2.0 and dia9["horizonte_dias"] == 0
 
 
 def test_clima_fuera_de_rango_va_a_cuarentena(tmp_path, monkeypatch):
     monkeypatch.setattr(config, "BRONCE_CLIMA", tmp_path / "clima")
     monkeypatch.setattr(config, "REPO", tmp_path)
-    _bronce_clima(tmp_path / "clima/historico/a.json", "historico", "2026-12-01T12:00:00+00:00",
-                  [("2026-11-28", {}), ("2026-11-29", {"relative_humidity_2m_mean": 140.0})])
+    _bronce_smn(tmp_path / "clima/smn_diario/a.json", "2026-12-08T13:00:00+00:00",
+                [registro_smn("2026-12-08", 0), registro_smn("2026-12-09", 0, tmax=75),
+                 registro_smn("2026-12-10", 0, mun="Atlantis")])
     p, cuar, res = clima.a_plata(clima.leer_bronce())
-    assert len(p) == 1 and len(cuar) == 1 and cuar["motivo"].str.len().gt(0).all()
-
-
-def test_mensual_marca_meses_completos():
-    p = pd.DataFrame({"fecha": pd.date_range("2026-01-01", "2026-02-10"), "temp_max_c": 30.0, "temp_min_c": 18.0,
-                      "lluvia_mm": 0.0, "humedad_pct": 60.0})
-    m = clima.oro_mensual(p)
-    assert list(m["mes_completo"]) == [True, False]
+    assert len(p) == 1 and len(cuar) == 2 and cuar["motivo"].str.len().gt(0).all()

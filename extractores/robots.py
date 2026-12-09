@@ -18,6 +18,7 @@ RUTAS = {
     "https://api.open-meteo.com": "/v1/forecast",
     "https://archive-api.open-meteo.com": "/v1/archive",
     "https://power.larc.nasa.gov": "/api/temporal/daily/point",
+    "https://smn.conagua.gob.mx": "/tools/GUI/webservices/index.php",
     "https://www.banxico.org.mx": "/SieAPIRest/service/v1/series/SP1/datos",
     "https://www.inegi.org.mx": "/app/api/denue/v1/consulta/BuscarAreaActEstr",
 }

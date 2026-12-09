@@ -5,10 +5,6 @@ on:
     - cron: "17 13 * * *"          # todos los días 07:17 hora de Colima
   workflow_dispatch:
     inputs:
-      historico:
-        description: "Volver a bajar el histórico de clima (desde 2016)"
-        type: boolean
-        default: false
       denue:
         description: "Capturar el DENUE de salones y peluquerías"
         type: boolean
@@ -41,14 +37,9 @@ jobs:
         continue-on-error: true
         run: python -m extractores.robots
 
-      - name: Clima diario (Open-Meteo)
+      - name: Pronóstico diario por municipio (SMN-CONAGUA)
         continue-on-error: true
-        run: python -m extractores.clima --corrida "$CORRIDA"
-
-      - name: Clima histórico (primera vez o manual)
-        if: inputs.historico || hashFiles('data/bronce/clima/historico/*.json') == ''
-        continue-on-error: true
-        run: python -m extractores.clima --historico --corrida "$CORRIDA"
+        run: python -m extractores.smn --corrida "$CORRIDA"
 
       - name: INPC (Banxico)
         continue-on-error: true

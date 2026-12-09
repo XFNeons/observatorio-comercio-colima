@@ -1,0 +1,70 @@
+{
+ "_captura": {
+  "fuente": "denue",
+  "clave": "peluquerias_cuantificar",
+  "capturado_utc": "2026-12-09T05:32:33+00:00",
+  "url_sin_token": "https://www.inegi.org.mx/app/api/denue/v1/consulta/Cuantificar/812110/06,06001,06002,06003,06004,06005,06006,06007,06008,06009,06010/0/***",
+  "user_agent": "TDL-Observatorio-Peluqueria/1.0 (proyecto academico ITColima; contacto: )",
+  "sha256": "01a03fc0309fab5fec7ba0ccd4a11f483664be5224c97b48954858b0beac7c73",
+  "metodo": "Cuantificar",
+  "actividad": "812110",
+  "areas": "06,06001,06002,06003,06004,06005,06006,06007,06008,06009,06010"
+ },
+ "respuesta": [
+  {
+   "AE": "812110",
+   "AG": "06",
+   "Total": "2402"
+  },
+  {
+   "AE": "812110",
+   "AG": "06001",
+   "Total": "72"
+  },
+  {
+   "AE": "812110",
+   "AG": "06002",
+   "Total": "634"
+  },
+  {
+   "AE": "812110",
+   "AG": "06003",
+   "Total": "55"
+  },
+  {
+   "AE": "812110",
+   "AG": "06004",
+   "Total": "59"
+  },
+  {
+   "AE": "812110",
+   "AG": "06005",
+   "Total": "91"
+  },
+  {
+   "AE": "812110",
+   "AG": "06006",
+   "Total": "12"
+  },
+  {
+   "AE": "812110",
+   "AG": "06007",
+   "Total": "525"
+  },
+  {
+   "AE": "812110",
+   "AG": "06008",
+   "Total": "27"
+  },
+  {
+   "AE": "812110",
+   "AG": "06009",
+   "Total": "358"
+  },
+  {
+   "AE": "812110",
+   "AG": "06010",
+   "Total": "569"
+  }
+ ]
+}

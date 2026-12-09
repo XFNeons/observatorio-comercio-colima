@@ -13,3 +13,6 @@ inicio_utc,fin_utc,duracion_s,fuente,estado,registros,nuevos,error,corrida
 2026-12-09T05:32:52+00:00,2026-12-09T05:32:55+00:00,2.6,denue_06008,exito,27,1,,48236732405
 2026-12-09T05:32:55+00:00,2026-12-09T05:32:57+00:00,2.9,denue_06009,exito,358,1,,48236732405
 2026-12-09T05:32:57+00:00,2026-12-09T05:33:00+00:00,2.8,denue_06010,exito,569,1,,48236732405
+2026-12-09T05:39:19+00:00,2026-12-09T05:39:19+00:00,0.1,clima_diario,falla,0,0,PermissionError: robots.txt no permite /v1/forecast,48237589978
+2026-12-09T05:39:19+00:00,2026-12-09T05:39:19+00:00,0.4,clima_historico,falla,0,0,PermissionError: robots.txt no permite /v1/archive,48237589978
+2026-12-09T05:39:19+00:00,2026-12-09T05:39:20+00:00,0.6,banxico_inpc_general_nacional,exito,142,0,,48237589978

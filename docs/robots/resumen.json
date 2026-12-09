@@ -1,0 +1,35 @@
+{
+  "revisado_utc": "2026-12-09T05:39:17+00:00",
+  "sitios": {
+    "api.open-meteo.com": {
+      "http": 200,
+      "ruta": "/v1/forecast",
+      "permitido": false,
+      "crawl_delay": null
+    },
+    "archive-api.open-meteo.com": {
+      "http": 200,
+      "ruta": "/v1/archive",
+      "permitido": false,
+      "crawl_delay": null
+    },
+    "power.larc.nasa.gov": {
+      "http": 200,
+      "ruta": "/api/temporal/daily/point",
+      "permitido": false,
+      "crawl_delay": null
+    },
+    "www.banxico.org.mx": {
+      "http": 200,
+      "ruta": "/SieAPIRest/service/v1/series/SP1/datos",
+      "permitido": true,
+      "crawl_delay": null
+    },
+    "www.inegi.org.mx": {
+      "http": 200,
+      "ruta": "/app/api/denue/v1/consulta/BuscarAreaActEstr",
+      "permitido": true,
+      "crawl_delay": null
+    }
+  }
+}

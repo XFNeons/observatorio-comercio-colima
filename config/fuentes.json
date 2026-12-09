@@ -1,0 +1,55 @@
+{
+  "user_agent": "TDL-Observatorio-Peluqueria/1.0 (proyecto academico ITColima; contacto: {contacto})",
+  "pausa_seg": 1.5,
+  "fuentes": {
+    "citas": {
+      "nombre": "Registros de citas de la peluquería (libreta capturada en Excel)",
+      "acceso": "Archivo .xlsx o .csv que el equipo deja en data/bronce/citas/",
+      "frecuencia": "Al capturar la libreta (semanal)",
+      "formato": "Excel/CSV, una fila por servicio",
+      "licencia": "Uso autorizado por la dueña mediante carta de consentimiento; no se publica crudo"
+    },
+    "clima": {
+      "nombre": "Open-Meteo: clima diario de Villa de Álvarez",
+      "pronostico_url": "https://api.open-meteo.com/v1/forecast",
+      "historico_url": "https://archive-api.open-meteo.com/v1/archive",
+      "historico_desde": "2016-01-01",
+      "variables": [
+        "temperature_2m_max",
+        "temperature_2m_min",
+        "apparent_temperature_max",
+        "precipitation_sum",
+        "precipitation_hours",
+        "relative_humidity_2m_mean"
+      ],
+      "zona_horaria": "America/Mexico_City",
+      "frecuencia": "Diaria (GitHub Actions)",
+      "formato": "JSON",
+      "licencia": "CC BY 4.0, Open-Meteo.com"
+    },
+    "banxico": {
+      "nombre": "Banco de México, SIE: INPC general",
+      "base_url": "https://www.banxico.org.mx/SieAPIRest/service/v1/series/{id}/datos/{inicio}/{fin}",
+      "token_env": "BANXICO_TOKEN",
+      "fecha_inicio": "2015-01-01",
+      "series": [
+        {
+          "clave": "inpc_general_nacional",
+          "id": "SP1",
+          "descripcion": "INPC general, base 2Q jul 2018 = 100"
+        }
+      ],
+      "frecuencia": "Mensual (se consulta a diario; solo se guarda si cambia)",
+      "formato": "JSON",
+      "licencia": "Términos de uso del SIE de Banxico: uso libre citando la fuente"
+    },
+    "denue": {
+      "nombre": "INEGI, DENUE: salones y clínicas de belleza y peluquerías (SCIAN 812110)",
+      "base_url": "https://www.inegi.org.mx/app/api/denue/v1/consulta",
+      "token_env": "DENUE_TOKEN",
+      "frecuencia": "Mensual (primer día del mes o manual)",
+      "formato": "JSON",
+      "licencia": "Términos de Libre Uso de la Información del INEGI"
+    }
+  }
+}

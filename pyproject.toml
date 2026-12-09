@@ -1,0 +1,26 @@
+[project]
+name = "tdl-observatorio-peluqueria"
+version = "1.0.0"
+description = "Observatorio de la Peluquería · Trusted Data Lab (ITColima)"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 140
+target-version = "py311"
+extend-exclude = ["laboratorio/*.ipynb"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E731", "E741", "B905"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.coverage.run]
+source = ["extractores", "pipeline"]
+omit = ["pipeline/__main__.py"]
+
+[tool.coverage.report]
+show_missing = false
+skip_empty = true

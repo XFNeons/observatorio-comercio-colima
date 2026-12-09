@@ -1,5 +1,9 @@
-﻿__pycache__/
+__pycache__/
 *.pyc
 .venv/
-data_demo/
-.ipynb_checkpoints/
+.coverage
+coverage.xml
+reporte.json
+.pytest_cache/
+.ruff_cache/
+~$*.xlsx

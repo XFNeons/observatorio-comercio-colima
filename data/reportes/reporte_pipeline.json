@@ -1,0 +1,125 @@
+{
+  "generado_utc": "2026-12-09T05:30:17+00:00",
+  "negocio": "Peluquería de ejemplo",
+  "datos_de_ejemplo": true,
+  "bronce": {
+    "archivos": 48,
+    "filas": 29702
+  },
+  "integracion": {
+    "duplicados_exactos_eliminados": 2785,
+    "correcciones_de_formato": {
+      "precio_con_formato": 16,
+      "servicio_normalizado": 7,
+      "fecha_dd_mm_aaaa": 6186
+    },
+    "lectura": {
+      "archivos": {
+        "ejemplo_2022-12.csv": {},
+        "ejemplo_2023-01.csv": {},
+        "ejemplo_2023-02.csv": {},
+        "ejemplo_2023-03.csv": {},
+        "ejemplo_2023-04.csv": {},
+        "ejemplo_2023-05.csv": {},
+        "ejemplo_2023-06.csv": {},
+        "ejemplo_2023-07.csv": {},
+        "ejemplo_2023-08.csv": {},
+        "ejemplo_2023-09.csv": {},
+        "ejemplo_2023-10.csv": {},
+        "ejemplo_2023-11.csv": {},
+        "ejemplo_2023-12.csv": {},
+        "ejemplo_2024-01.csv": {},
+        "ejemplo_2024-02.csv": {},
+        "ejemplo_2024-03.csv": {},
+        "ejemplo_2024-04.csv": {},
+        "ejemplo_2024-05.csv": {},
+        "ejemplo_2024-06.csv": {},
+        "ejemplo_2024-07.csv": {},
+        "ejemplo_2024-08.csv": {},
+        "ejemplo_2024-09.csv": {},
+        "ejemplo_2024-10.csv": {},
+        "ejemplo_2024-11.csv": {},
+        "ejemplo_2024-12.csv": {},
+        "ejemplo_2025-01.csv": {},
+        "ejemplo_2025-02.csv": {},
+        "ejemplo_2025-03.csv": {},
+        "ejemplo_2025-04.csv": {},
+        "ejemplo_2025-05.csv": {},
+        "ejemplo_2025-06.csv": {},
+        "ejemplo_2025-07.csv": {},
+        "ejemplo_2025-08.csv": {},
+        "ejemplo_2025-09.csv": {},
+        "ejemplo_2025-10.csv": {},
+        "ejemplo_2025-11.csv": {},
+        "ejemplo_2025-12.csv": {},
+        "ejemplo_2026-01.csv": {},
+        "ejemplo_2026-02.csv": {},
+        "ejemplo_2026-03.csv": {},
+        "ejemplo_2026-04.csv": {},
+        "ejemplo_2026-05.csv": {},
+        "ejemplo_2026-06.csv": {},
+        "ejemplo_2026-07.csv": {},
+        "ejemplo_2026-08.csv": {},
+        "ejemplo_2026-09.csv": {},
+        "ejemplo_2026-10.csv": {},
+        "ejemplo_2026-11.csv": {}
+      },
+      "clientes_seudonimizados": 0
+    }
+  },
+  "puerta_de_calidad": {
+    "corrida_utc": "2026-12-09T05:30:16+00:00",
+    "citas_evaluadas": 26917,
+    "citas_validas": 26893,
+    "citas_en_cuarentena": 24,
+    "tasa_aprobacion": 0.9991,
+    "cuarentena_por_regla": {
+      "precio_plausible": 8,
+      "isin": 6,
+      "multiple_fields_uniqueness": 6,
+      "dentro_de_horario": 4,
+      "no_negativo": 3,
+      "not_nullable": 2,
+      "propina_razonable": 1
+    }
+  },
+  "plata": {
+    "citas": 26893,
+    "desde": "2022-12-01",
+    "hasta": "2026-11-29"
+  },
+  "oro": {
+    "dias": 1460,
+    "meses": 48,
+    "pesos_reales_de": "2026-10-01"
+  },
+  "competencia": {
+    "disponible": true,
+    "establecimientos_estado": 2402,
+    "conteo_oficial_estado": 2402,
+    "diferencia_vs_oficial_pct": 0.0,
+    "en_cuarentena": 0,
+    "municipio_del_negocio": "Villa de Álvarez",
+    "establecimientos_municipio": 569,
+    "anillos": {
+      "500m": {
+        "establecimientos": 20,
+        "altas_ultimos_24m": 12
+      },
+      "1000m": {
+        "establecimientos": 100,
+        "altas_ultimos_24m": 49
+      }
+    },
+    "competidor_mas_cercano_m": 89.0,
+    "micro_pct_estado": 98.8,
+    "altas_ultimos_24m_estado": 1340,
+    "fecha_alta_mas_reciente": "2026-11-01",
+    "celdas_publicadas": 282,
+    "celdas_suprimidas": 167
+  },
+  "clima": {
+    "disponible": false,
+    "nota": "Sin capturas de clima (python -m extractores.clima --historico)"
+  }
+}

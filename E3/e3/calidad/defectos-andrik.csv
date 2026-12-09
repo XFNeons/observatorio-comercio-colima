@@ -1,6 +1,0 @@
-id,fecha,tipo,fase_inyeccion,fase_remocion,tiempo_correccion_min,archivo,descripcion
-1,2026-11-30,80-Funcion,Codificacion,Pruebas,,E1/e1/src/integracion.py,Lectura de Bronce con un DataFrame por archivo era mas lenta que la original; se cambio a listas por columna
-2,2026-11-30,70-Datos,Codificacion,Pruebas,,E1/e1/src/linaje.py,Fechas datetime64[us] contra [ns] rompian el merge del linaje; conversion explicita
-3,2026-11-30,60-Verificacion,Codificacion,Pruebas,,src/benchmark.py,tracemalloc inflaba los tiempos; memoria y tiempo se miden en corridas separadas
-4,2026-11-30,80-Funcion,Diseno,Revision,,src/publicar.py,El linaje geografico publicado revelaba conteos de hexagonos suprimidos; se filtran
-5,2026-12-02,60-Verificacion,Codificacion,Pruebas,,E1/e1/src/integracion.py,Con pandas 2.3 la conversion a category duplicaba cadenas y subia el pico de memoria 31-37 %; detectado por el benchmark oficial

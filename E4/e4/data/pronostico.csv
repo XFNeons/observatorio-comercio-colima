@@ -1,7 +1,0 @@
-fecha,horizonte,pronostico,limite_inferior_80,limite_superior_80,mismo_mes_anio_anterior,crec_anual_esperado_pct,modelo
-2026-10-01,1,122.085,118.594,125.653,117.786,3.65,Ingenuo estacional con deriva
-2026-11-01,2,133.064,129.577,136.885,128.378,3.65,Ingenuo estacional con deriva
-2026-12-01,3,144.494,140.417,148.836,139.405,3.65,Ingenuo estacional con deriva
-2027-01-01,4,122.538,118.561,126.089,118.223,3.65,Ingenuo estacional con deriva
-2027-02-01,5,110.2,106.596,113.575,106.32,3.65,Ingenuo estacional con deriva
-2027-03-01,6,122.393,118.159,126.051,118.083,3.65,Ingenuo estacional con deriva

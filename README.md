@@ -1,58 +1,51 @@
-# Observatorio del Comercio al por Menor en Colima
+# Observatorio de la Peluquería · Trusted Data Lab
 
-Proyecto integrador de **Ingeniería de Datos** · Instituto Tecnológico de Colima (TecNM)
+Proyecto integrador de **Ingeniería de Datos, Análisis Estadístico y Calidad en los Sistemas de Información**
+(Instituto Tecnológico de Colima, 2026).
 
-**Pregunta detonadora:** ¿cómo se comportarán los ingresos del comercio al por menor en Colima en los próximos seis meses, qué factores los explican (temporada, tasas de interés, inflación, tipo de cambio) y en qué se diferencia Colima de sus estados vecinos?
+**Pregunta central:** ¿cuántas clientas y cuántos ingresos tendrá la peluquería en las próximas semanas, qué
+los mueve (temporada, quincena, clima, precios) y cómo se compara con su competencia en Colima?
 
-## Arquitectura
+**Cliente:** una peluquería de Villa de Álvarez, Colima (con carta de consentimiento).
+**Tablero público:** _pendiente de publicar en Streamlit Community Cloud_.
+
+## Fuentes
+
+| Fuente | Qué aporta | Captura |
+|---|---|---|
+| Libreta de citas de la peluquería (Excel) | Citas, servicios, ingresos, horas, faltas | Manual, al capturarla (`data/bronce/citas/`) |
+| Open-Meteo | Clima diario desde 2016 en la ubicación del local | **Automática diaria** (GitHub Actions) |
+| Banxico SIE | INPC general (pesos reales) | Automática diaria; se guarda solo si cambia |
+| INEGI DENUE | Salones y peluquerías (SCIAN 812110) de los 10 municipios | Automática mensual |
+
+## Estructura
 
 ```
-GitHub Actions (cada lunes o manual)
-  E0  extractor ético ──► BRONCE  E0/data/bronze/   JSON crudo: INEGI (EMEC), Banxico (TIIE, FIX, INPC), DENUE
-  E1  integración ─► Puerta de Calidad (Pandera) ─► PLATA ─► limpieza ─► ORO   (+ cuarentena con motivo)
-  E2  DENUE + GeoPandas ─► ORO geoespacial y mapas · linaje Oro → Bronce
-  E3  benchmark antes/después · dataset publicado con licencia CC BY 4.0
-  E4  pronóstico a 6 meses · ANOVA y regresión de factores · comparación regional
+config/        negocio.json (servicios, horario, ubicación) y fuentes.json
+extractores/   base.py (extractor ético + bitácora), clima.py, banxico.py, denue.py
+pipeline/      bronce → puerta de calidad (pandera) → plata → oro; análisis de demanda
+data/          bronce/ plata/ oro/ cuarentena/ reportes/
+laboratorio/   notebooks de series de tiempo, experimento y análisis multivariado
+tablero/       Streamlit
+calidad/       registros PSP individuales y bitácora de captura
+docs/          fichas de entrega E0–E4, relatorías, plan SQA, ética, auditoría
+tests/         pruebas (pytest)
+.github/       captura diaria e integración continua
 ```
 
-## Entregas
-
-| Etapa | Carpeta | Ficha técnica | Tag |
-|---|---|---|---|
-| E0 · Propuesta y capa Bronce | [`E0/`](E0) | [`E0/docs/E0/ENTREGA.md`](E0/docs/E0/ENTREGA.md) | `e0` |
-| E1 · Plata, Oro y Puerta de Calidad | [`E1/e1/`](E1/e1) | [`E1/e1/docs/E1/ENTREGA.md`](E1/e1/docs/E1/ENTREGA.md) | `e1` |
-| E2 · Fuente geoespacial, linaje y ética | [`E2/e2/`](E2/e2) | [`E2/e2/docs/E2/ENTREGA.md`](E2/e2/docs/E2/ENTREGA.md) | `e2` |
-| E3 · Optimización y dataset publicado | [`E3/e3/`](E3/e3) | [`E3/e3/docs/E3/ENTREGA.md`](E3/e3/docs/E3/ENTREGA.md) | `e3` |
-| E4 · Cierre, pitch y reporte final | [`E4/e4/`](E4/e4) | [`E4/e4/docs/E4/ENTREGA.md`](E4/e4/docs/E4/ENTREGA.md) | `e4` |
-
-- **Reporte técnico final (con manual de operación):** [`docs/reporte-final.pdf`](docs/reporte-final.pdf)
-- Declaración de ética y legalidad: [`E2/e2/docs/etica-datos.md`](E2/e2/docs/etica-datos.md)
-- Datasheet del dataset: [`E3/e3/docs/E3/datasheet.md`](E3/e3/docs/E3/datasheet.md) · descarga en [Releases](../../releases)
-- Benchmark: [`E3/e3/docs/E3/benchmark.md`](E3/e3/docs/E3/benchmark.md)
-- Tablero (Streamlit): [`tablero/`](tablero)
-
-## Datos actuales (corrida del 2 de diciembre de 2026)
-
-- **EMEC**: 6 series mensuales, de 2008-01 a 2026-09. Ingresos, personal y remuneración media de Colima, más los ingresos de Jalisco, Michoacán y Nayarit.
-- **Banxico**: TIIE a 28 días, tipo de cambio FIX e INPC, desde 2015.
-- **DENUE**: 14,401 establecimientos de comercio al por menor en los 10 municipios de Colima.
-- **Pronóstico**: diciembre de 2026 en 144.5 (+3.6 % real anual), con error medio de 1.89 % a seis meses.
-- **Puerta de Calidad**: 100 % de aprobación. Cada fila de Oro es rastreable hasta su archivo Bronce.
-
-![Densidad del comercio al por menor](E2/e2/docs/E2/img/mapa_densidad_hexagonos.png)
-
-## Cómo ejecutarlo
+## Cómo se ejecuta
 
 ```bash
 python -m venv .venv && source .venv/bin/activate      # Windows: .\.venv\Scripts\Activate.ps1
-pip install -r E0/requirements.txt -r E1/e1/requirements.txt -r E2/e2/requirements.txt -r tablero/requirements.txt
-streamlit run tablero/app.py
+pip install -r requirements-dev.txt -r tablero/requirements.txt
+python -m extractores.clima --historico                # primera vez
+python -m pipeline                                     # bronce → plata → oro
+python -m pipeline.analisis                            # pronóstico y recomendaciones
+pytest --cov                                           # pruebas
+cd tablero && streamlit run app.py                     # tablero
 ```
 
-Para la captura se necesitan los secrets `INEGI_TOKEN`, `BANXICO_TOKEN` y `DENUE_TOKEN` (ver `E0/docs/E0/ENTREGA.md`).
+Secrets de GitHub: `BANXICO_TOKEN`, `DENUE_TOKEN`. Variable: `TDL_CONTACTO` (correo para el User-Agent).
 
-## Equipo
-
-Andrik Huemanc García Morales · *(agregar integrantes)*
-
-*Fuente de datos: INEGI (EMEC, DENUE) y Banco de México (SIE). Este proyecto no representa una postura oficial de esas instituciones.*
+Las citas actuales son **de ejemplo** hasta cargar la libreta real con `plantilla/plantilla_citas_peluqueria.xlsx`.
+El observatorio anterior (comercio al por menor) está en la rama `comercio`.

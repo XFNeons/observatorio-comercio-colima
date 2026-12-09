@@ -1,0 +1,285 @@
+{
+  "datos_de_ejemplo": true,
+  "periodo": {
+    "desde": "2022-12-01",
+    "hasta": "2026-11-01",
+    "meses": 48
+  },
+  "ultimos_12_meses": {
+    "citas": 6978,
+    "ingresos": 1885460.0,
+    "ocupacion_pct": 66.7,
+    "citas_por_dia": 22.6,
+    "ingresos_por_servicio_pct": {
+      "Tinte": 17.3,
+      "Corte caballero": 17.1,
+      "Corte dama": 12.8,
+      "Corte y barba": 10.8,
+      "Mechas o rayitos": 9.7,
+      "Tratamiento o keratina": 9.4,
+      "Peinado": 8.6,
+      "Alaciado o planchado": 7.9,
+      "Corte infantil": 4.1,
+      "Barba": 2.3
+    }
+  },
+  "pronostico": {
+    "citas": [
+      {
+        "mes": "2026-12-01",
+        "variable": "citas",
+        "pronostico": 648.4,
+        "minimo_80": 570.2,
+        "maximo_80": 716.4,
+        "mismo_mes_anio_anterior": 624.0,
+        "cambio_anual_pct": 3.9
+      },
+      {
+        "mes": "2027-01-01",
+        "variable": "citas",
+        "pronostico": 486.5,
+        "minimo_80": 422.0,
+        "maximo_80": 520.4,
+        "mismo_mes_anio_anterior": 480.0,
+        "cambio_anual_pct": 1.4
+      },
+      {
+        "mes": "2027-02-01",
+        "variable": "citas",
+        "pronostico": 486.9,
+        "minimo_80": 417.3,
+        "maximo_80": 511.9,
+        "mismo_mes_anio_anterior": 462.0,
+        "cambio_anual_pct": 5.4
+      },
+      {
+        "mes": "2027-03-01",
+        "variable": "citas",
+        "pronostico": 601.6,
+        "minimo_80": 505.2,
+        "maximo_80": 640.5,
+        "mismo_mes_anio_anterior": 524.0,
+        "cambio_anual_pct": 14.8
+      },
+      {
+        "mes": "2027-04-01",
+        "variable": "citas",
+        "pronostico": 610.6,
+        "minimo_80": 534.0,
+        "maximo_80": 635.9,
+        "mismo_mes_anio_anterior": 622.0,
+        "cambio_anual_pct": -1.8
+      },
+      {
+        "mes": "2027-05-01",
+        "variable": "citas",
+        "pronostico": 656.2,
+        "minimo_80": 588.5,
+        "maximo_80": 698.1,
+        "mismo_mes_anio_anterior": 636.0,
+        "cambio_anual_pct": 3.2
+      }
+    ],
+    "ingresos": [
+      {
+        "mes": "2026-12-01",
+        "variable": "ingresos",
+        "pronostico": 184930.0,
+        "minimo_80": 165750.9,
+        "maximo_80": 204489.1,
+        "mismo_mes_anio_anterior": 172570.0,
+        "cambio_anual_pct": 7.2
+      },
+      {
+        "mes": "2027-01-01",
+        "variable": "ingresos",
+        "pronostico": 139845.9,
+        "minimo_80": 125201.8,
+        "maximo_80": 149725.4,
+        "mismo_mes_anio_anterior": 126840.0,
+        "cambio_anual_pct": 10.3
+      },
+      {
+        "mes": "2027-02-01",
+        "variable": "ingresos",
+        "pronostico": 140773.5,
+        "minimo_80": 123427.5,
+        "maximo_80": 150787.5,
+        "mismo_mes_anio_anterior": 127850.0,
+        "cambio_anual_pct": 10.1
+      },
+      {
+        "mes": "2027-03-01",
+        "variable": "ingresos",
+        "pronostico": 173392.3,
+        "minimo_80": 150302.7,
+        "maximo_80": 186746.6,
+        "mismo_mes_anio_anterior": 146600.0,
+        "cambio_anual_pct": 18.3
+      },
+      {
+        "mes": "2027-04-01",
+        "variable": "ingresos",
+        "pronostico": 174371.1,
+        "minimo_80": 152587.4,
+        "maximo_80": 185322.4,
+        "mismo_mes_anio_anterior": 168200.0,
+        "cambio_anual_pct": 3.7
+      },
+      {
+        "mes": "2027-05-01",
+        "variable": "ingresos",
+        "pronostico": 202157.7,
+        "minimo_80": 186119.0,
+        "maximo_80": 216253.9,
+        "mismo_mes_anio_anterior": 180780.0,
+        "cambio_anual_pct": 11.8
+      }
+    ]
+  },
+  "validacion": {
+    "citas": {
+      "modelo_elegido": "Holt-Winters",
+      "mape_por_modelo": {
+        "Holt-Winters": 7.49,
+        "Mismo mes del año anterior (línea base)": 8.24,
+        "Mismo mes del año anterior con crecimiento": 11.11
+      },
+      "origenes": 19,
+      "pronosticos_por_modelo": 114
+    },
+    "ingresos": {
+      "modelo_elegido": "Holt-Winters",
+      "mape_por_modelo": {
+        "Holt-Winters": 6.66,
+        "Mismo mes del año anterior (línea base)": 10.0,
+        "Mismo mes del año anterior con crecimiento": 12.65
+      },
+      "origenes": 19,
+      "pronosticos_por_modelo": 114
+    }
+  },
+  "proximo_mes": {
+    "mes": "2026-12-01",
+    "citas_por_dia_esperadas": 24.0,
+    "mismo_mes_historico_por_dia": 21.2,
+    "escala_vs_ultimos_12m": 1.065
+  },
+  "temporada": {
+    "ene": 79.7,
+    "feb": 83.2,
+    "mar": 95.0,
+    "abr": 97.9,
+    "may": 104.7,
+    "jun": 98.7,
+    "jul": 101.8,
+    "ago": 117.9,
+    "sep": 99.8,
+    "oct": 103.2,
+    "nov": 106.3,
+    "dic": 111.8
+  },
+  "dia_semana_citas_prom": {
+    "Martes": 16.8,
+    "Miércoles": 17.9,
+    "Jueves": 19.5,
+    "Viernes": 24.0,
+    "Sábado": 28.5,
+    "Domingo": 12.7
+  },
+  "quincena": {
+    "dias_quincena": 281,
+    "dias_resto": 962,
+    "diferencia_pct": 5.9,
+    "p_mann_whitney": 2.3012089572889397e-06
+  },
+  "no_show": {
+    "por_canal_pct": {
+      "Redes sociales": 8.9,
+      "Teléfono": 5.3,
+      "WhatsApp": 6.2
+    },
+    "por_dia_pct": {
+      "Martes": 6.8,
+      "Miércoles": 5.5,
+      "Jueves": 7.5,
+      "Viernes": 5.9,
+      "Sábado": 7.0,
+      "Domingo": 4.7
+    },
+    "chi2_p": 0.014508812172656253,
+    "no_show_12m": 339,
+    "ingreso_perdido_estimado_12m": 91600.0,
+    "tasa_12m_pct": 6.4
+  },
+  "precios": {
+    "ticket_promedio_ultimo_mes": 277.4,
+    "ticket_real_cambio_anual_pct": 4.8,
+    "pesos_de": "2026-10-01"
+  },
+  "clientes": {
+    "clientes_identificados": 3280.0,
+    "visitas_por_cliente_prom": 3.29,
+    "pct_clientes_que_regresan": 70.0,
+    "dias_entre_visitas_mediana": 103.0,
+    "pct_citas_sin_cliente_id": 56.5
+  },
+  "competencia": {
+    "disponible": true,
+    "establecimientos_estado": 2402,
+    "conteo_oficial_estado": 2402,
+    "diferencia_vs_oficial_pct": 0.0,
+    "en_cuarentena": 0,
+    "municipio_del_negocio": "Villa de Álvarez",
+    "establecimientos_municipio": 569,
+    "anillos": {
+      "500m": {
+        "establecimientos": 20,
+        "altas_ultimos_24m": 12
+      },
+      "1000m": {
+        "establecimientos": 100,
+        "altas_ultimos_24m": 49
+      }
+    },
+    "competidor_mas_cercano_m": 89.0,
+    "micro_pct_estado": 98.8,
+    "altas_ultimos_24m_estado": 1340,
+    "fecha_alta_mas_reciente": "2026-11-01",
+    "celdas_publicadas": 282,
+    "celdas_suprimidas": 167
+  },
+  "meses_casi_llenos": [],
+  "recomendaciones": [
+    {
+      "titulo": "Prepárate para mayo",
+      "por_que": "Es el mes más fuerte de los próximos seis: se esperan unos $202,158, 12 % más que el mismo mes del año pasado.",
+      "que_hacer": "Compra tinte y producto con tiempo, confirma que todo el personal trabaje y abre más espacios en la agenda."
+    },
+    {
+      "titulo": "Horas en que se llena el local",
+      "por_que": "Los sábados a las 18:00, viernes a las 18:00 y domingos a las 12:00 casi todas las sillas están ocupadas.",
+      "que_hacer": "Ten a todo el personal en esas horas y no agendes ahí servicios largos como mechas o keratina."
+    },
+    {
+      "titulo": "Horas con sillas vacías",
+      "por_que": "Los miércoles a las 10:00 se usa menos de un tercio de las sillas.",
+      "que_hacer": "Ofrece ahí promociones (2×1 en barba, descuento a estudiantes) o agenda los servicios de color, que tardan más."
+    },
+    {
+      "titulo": "Citas que no llegan",
+      "por_que": "En el último año no llegaron 339 citas, unos $91,600 que no entraron. Las que más fallan son las agendadas por Redes sociales (9 de cada 100).",
+      "que_hacer": "Confirma cada cita por mensaje un día antes y pide anticipo en servicios de más de una hora."
+    },
+    {
+      "titulo": "La quincena sí se nota",
+      "por_que": "En días de quincena llegan 6 % más clientes que en días parecidos.",
+      "que_hacer": "Lanza tus promociones fuera de quincena, cuando hay sillas libres; en quincena no hace falta descontar."
+    },
+    {
+      "titulo": "Mucha competencia cerca",
+      "por_que": "Hay 20 salones y peluquerías a menos de 5 cuadras y 12 abrieron en los últimos dos años.",
+      "que_hacer": "Destaca por especialidad, puntualidad y trato, no solo por precio."
+    }
+  ]
+}

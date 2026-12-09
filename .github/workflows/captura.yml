@@ -1,0 +1,82 @@
+name: Captura diaria y pipeline
+
+on:
+  schedule:
+    - cron: "17 13 * * *"          # todos los días 07:17 hora de Colima
+  workflow_dispatch:
+    inputs:
+      historico:
+        description: "Volver a bajar el histórico de clima (desde 2016)"
+        type: boolean
+        default: false
+      denue:
+        description: "Capturar el DENUE de salones y peluquerías"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: captura
+  cancel-in-progress: false
+
+jobs:
+  captura:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TDL_CONTACTO: ${{ vars.TDL_CONTACTO }}
+      CORRIDA: ${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+
+      - name: Clima diario (Open-Meteo)
+        continue-on-error: true
+        run: python -m extractores.clima --corrida "$CORRIDA"
+
+      - name: Clima histórico (primera vez o manual)
+        if: inputs.historico || hashFiles('data/bronce/clima/historico/*.json') == ''
+        continue-on-error: true
+        run: python -m extractores.clima --historico --corrida "$CORRIDA"
+
+      - name: INPC (Banxico)
+        continue-on-error: true
+        env:
+          BANXICO_TOKEN: ${{ secrets.BANXICO_TOKEN }}
+        run: python -m extractores.banxico --corrida "$CORRIDA"
+
+      - name: DENUE salones y peluquerías (día 1 del mes o manual)
+        continue-on-error: true
+        timeout-minutes: 15
+        env:
+          DENUE_TOKEN: ${{ secrets.DENUE_TOKEN }}
+        run: |
+          if [ "${{ inputs.denue }}" = "true" ] || [ "$(date -u +%d)" = "01" ]; then
+            python -m extractores.denue --corrida "$CORRIDA"
+          else
+            echo "Hoy no toca el DENUE"
+          fi
+
+      - name: Bronce -> puerta de calidad -> plata -> oro
+        run: python -m pipeline > /dev/null
+
+      - name: Pronóstico, patrones y recomendaciones
+        run: python -m pipeline.analisis > /dev/null
+
+      - name: Guardar datos y bitácora
+        if: always()
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data calidad/bitacora_captura.csv docs/img
+          if git diff --cached --quiet; then echo "Sin cambios"; else
+            git commit -m "captura: datos y bitácora $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase && git push
+          fi

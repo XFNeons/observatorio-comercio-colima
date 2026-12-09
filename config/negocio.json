@@ -1,0 +1,37 @@
+{
+  "_nota": "Edita este archivo con los datos reales de la peluquería. Los valores de ejemplo son ficticios.",
+  "nombre": "Peluquería de ejemplo",
+  "municipio": "010",
+  "ubicacion": {"lat": 19.2676, "lon": -103.7372, "_nota": "Punto aproximado del centro de Villa de Álvarez; cámbialo por la ubicación del local"},
+  "sillas": 3,
+  "personal": ["Estilista A", "Estilista B", "Estilista C"],
+  "horario": {
+    "lunes": null,
+    "martes": ["10:00", "20:00"],
+    "miercoles": ["10:00", "20:00"],
+    "jueves": ["10:00", "20:00"],
+    "viernes": ["10:00", "20:00"],
+    "sabado": ["09:00", "20:00"],
+    "domingo": ["10:00", "15:00"]
+  },
+  "servicios": {
+    "Corte caballero":        {"precio": 150,  "duracion_min": 30,  "categoria": "Corte"},
+    "Corte dama":             {"precio": 250,  "duracion_min": 45,  "categoria": "Corte"},
+    "Corte infantil":         {"precio": 120,  "duracion_min": 30,  "categoria": "Corte"},
+    "Barba":                  {"precio": 100,  "duracion_min": 20,  "categoria": "Barbería"},
+    "Corte y barba":          {"precio": 220,  "duracion_min": 45,  "categoria": "Barbería"},
+    "Tinte":                  {"precio": 650,  "duracion_min": 120, "categoria": "Color"},
+    "Mechas o rayitos":       {"precio": 900,  "duracion_min": 150, "categoria": "Color"},
+    "Tratamiento o keratina": {"precio": 1200, "duracion_min": 150, "categoria": "Tratamiento"},
+    "Peinado":                {"precio": 350,  "duracion_min": 60,  "categoria": "Peinado"},
+    "Alaciado o planchado":   {"precio": 300,  "duracion_min": 60,  "categoria": "Peinado"}
+  },
+  "canales": ["WhatsApp", "Sin cita", "Teléfono", "Redes sociales"],
+  "estados": ["atendida", "cancelada", "no_show"],
+  "metodos_pago": ["efectivo", "tarjeta", "transferencia"],
+  "radios_competencia_m": [500, 1000],
+  "mapeo_columnas": {"_nota": "Solo si tu archivo usa un nombre que no se reconoce solo. Ejemplo: \"Corte realizado\": \"servicio\""},
+  "valores_por_defecto": {"estado": "atendida", "canal": "No registrado", "estilista": "No registrado",
+                          "metodo_pago": "No registrado", "propina": "0", "cliente_id": "", "id_cita": ""},
+  "precio_tolerancia": [0.4, 2.5]
+}

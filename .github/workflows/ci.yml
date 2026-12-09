@@ -1,0 +1,49 @@
+name: Integración continua
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  calidad:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0             # gitleaks revisa todo el historial
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - run: pip install -r requirements-dev.txt
+
+      - name: Linter (ruff)
+        run: ruff check .
+
+      - name: Pruebas y cobertura (mínimo 60 %)
+        run: pytest --cov --cov-report=term --cov-report=xml --cov-fail-under=60
+
+      - name: Puerta de calidad de datos
+        run: |
+          python -m pipeline > reporte.json
+          python - <<'PY'
+          import json, sys
+          r = json.load(open("reporte.json"))
+          p = r["puerta_de_calidad"]
+          print(f"citas evaluadas {p['citas_evaluadas']}, aprobadas {p['tasa_aprobacion']:.2%}, cuarentena {p['citas_en_cuarentena']}")
+          sys.exit(0 if p["tasa_aprobacion"] >= 0.95 else 1)
+          PY
+
+      - name: Vulnerabilidades de dependencias (pip-audit)
+        run: pip-audit -r requirements.txt
+
+      - name: Secretos en el historial (gitleaks)
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

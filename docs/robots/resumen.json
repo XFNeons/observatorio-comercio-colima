@@ -1,5 +1,5 @@
 {
-  "revisado_utc": "2026-12-09T05:39:17+00:00",
+  "revisado_utc": "2026-12-09T05:41:14+00:00",
   "sitios": {
     "api.open-meteo.com": {
       "http": 200,
@@ -17,6 +17,12 @@
       "http": 200,
       "ruta": "/api/temporal/daily/point",
       "permitido": false,
+      "crawl_delay": null
+    },
+    "smn.conagua.gob.mx": {
+      "http": 500,
+      "ruta": "/tools/GUI/webservices/index.php",
+      "permitido": true,
       "crawl_delay": null
     },
     "www.banxico.org.mx": {

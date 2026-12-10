@@ -214,8 +214,8 @@
   },
   "precios": {
     "ticket_promedio_ultimo_mes": 277.4,
-    "ticket_real_cambio_anual_pct": 4.8,
-    "pesos_de": "2026-10-01"
+    "ticket_real_cambio_anual_pct": 1.8,
+    "pesos_de": "2026-11-01"
   },
   "clientes": {
     "clientes_identificados": 3280.0,

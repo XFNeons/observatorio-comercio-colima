@@ -2,6 +2,7 @@ fecha,municipio,temp_max_c,temp_min_c,lluvia_mm,prob_lluvia_pct,nubosidad_pct,vi
 2026-12-08,Villa de Álvarez,31.5,16.4,0.0,0.0,67.85,6.0,Despejado,0,data/bronce/clima/smn_diario/2026-12-09_054119.json,2026-12-09T05:41:19+00:00
 2026-12-09,Villa de Álvarez,32.2,17.1,0.0,0.0,67.85,5.9,Despejado,0,data/bronce/clima/smn_diario/2026-12-10_040740.json,2026-12-10T04:07:40+00:00
 2026-12-10,Villa de Álvarez,31.2,17.2,0.0,0.0,67.85,5.6,Despejado,0,data/bronce/clima/smn_diario/2026-12-11_063533.json,2026-12-11T06:35:33+00:00
-2026-12-11,Villa de Álvarez,31.0,17.1,0.7,0.0,89.48,5.3,Poco nuboso,1,data/bronce/clima/smn_diario/2026-12-11_063533.json,2026-12-11T06:35:33+00:00
-2026-12-12,Villa de Álvarez,30.6,16.1,0.7,0.0,89.66,5.8,Poco nuboso,2,data/bronce/clima/smn_diario/2026-12-11_063533.json,2026-12-11T06:35:33+00:00
-2026-12-13,Villa de Álvarez,30.4,15.8,0.0,0.0,84.64,5.6,Cielo nublado,3,data/bronce/clima/smn_diario/2026-12-11_063533.json,2026-12-11T06:35:33+00:00
+2026-12-11,Villa de Álvarez,31.1,16.2,0.8,0.0,67.85,5.4,Despejado,0,data/bronce/clima/smn_diario/2026-12-12_063233.json,2026-12-12T06:32:33+00:00
+2026-12-12,Villa de Álvarez,30.8,16.1,0.1,0.0,89.48,5.9,Poco nuboso,1,data/bronce/clima/smn_diario/2026-12-12_063233.json,2026-12-12T06:32:33+00:00
+2026-12-13,Villa de Álvarez,30.3,16.0,0.1,0.0,89.66,5.6,Medio nublado,2,data/bronce/clima/smn_diario/2026-12-12_063233.json,2026-12-12T06:32:33+00:00
+2026-12-14,Villa de Álvarez,30.7,15.4,0.0,0.0,84.64,5.9,Medio nublado,3,data/bronce/clima/smn_diario/2026-12-12_063233.json,2026-12-12T06:32:33+00:00

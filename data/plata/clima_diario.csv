@@ -79,33 +79,43 @@ fecha,municipio,temp_max_c,temp_min_c,lluvia_mm,prob_lluvia_pct,nubosidad_pct,vi
 2026-12-15,Minatitlán,27.2,12.7,0.0,0.0,73.36,4.9,Medio nublado,0,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
 2026-12-15,Tecomán,31.0,18.6,0.0,0.0,64.52,6.0,Cielo nublado,0,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
 2026-12-15,Villa de Álvarez,29.8,15.5,0.0,0.0,67.85,5.6,Medio nublado,0,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-16,Armería,31.2,19.4,0.0,0.0,93.3,5.9,Cielo nublado,1,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-16,Colima,30.1,16.3,0.0,0.0,90.86,5.2,Cielo nublado,1,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-16,Comala,28.9,15.0,0.0,0.0,87.8,5.0,Cielo nublado,1,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-16,Coquimatlán,30.2,16.4,0.0,0.0,92.17,5.2,Cielo nublado,1,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-16,Cuauhtémoc,28.3,14.6,0.0,0.0,86.56,5.4,Cielo nublado,1,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-16,Ixtlahuacán,32.2,17.2,0.0,0.0,91.34,5.4,Cielo nublado,1,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-16,Manzanillo,29.5,20.6,0.0,0.0,90.28,6.6,Cielo nublado,1,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-16,Minatitlán,28.1,13.6,0.0,0.0,90.41,4.6,Cielo nublado,1,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-16,Tecomán,31.5,19.1,0.0,0.0,80.4,5.8,Cielo nublado,1,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-16,Villa de Álvarez,29.8,16.1,0.0,0.0,89.48,5.2,Cielo nublado,1,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-17,Armería,31.6,19.9,0.0,0.0,89.95,6.1,Cielo nublado,2,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-17,Colima,30.8,16.9,0.0,0.0,89.35,5.4,Cielo nublado,2,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-17,Comala,29.3,15.6,0.0,0.0,90.6,5.1,Cielo nublado,2,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-17,Coquimatlán,30.9,17.0,0.0,0.0,89.84,5.4,Cielo nublado,2,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-17,Cuauhtémoc,29.0,15.0,0.0,0.0,88.75,5.3,Cielo nublado,2,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-17,Ixtlahuacán,32.7,17.9,0.0,0.0,90.22,6.0,Cielo nublado,2,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-17,Manzanillo,29.5,20.9,0.0,0.0,89.5,6.7,Cielo nublado,2,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-17,Minatitlán,28.2,14.4,0.0,0.0,91.85,4.7,Cielo nublado,2,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-17,Tecomán,31.9,19.5,0.0,0.0,78.71,6.0,Cielo nublado,2,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-17,Villa de Álvarez,30.5,16.6,0.0,0.0,89.66,5.3,Cielo nublado,2,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-18,Armería,31.6,20.0,0.0,0.0,68.15,5.3,Cielo nublado,3,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-18,Colima,30.7,16.6,0.0,0.0,83.4,5.9,Cielo nublado,3,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-18,Comala,29.0,15.3,0.0,0.0,85.41,5.5,Cielo nublado,3,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-18,Coquimatlán,30.8,16.9,0.0,0.0,80.2,5.5,Cielo nublado,3,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-18,Cuauhtémoc,28.6,15.0,0.0,0.0,85.61,5.5,Cielo nublado,3,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-18,Ixtlahuacán,32.7,17.9,0.0,0.0,78.19,5.1,Cielo nublado,3,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-18,Manzanillo,29.7,19.9,3.8,0.0,67.43,6.1,Cielo nublado,3,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-18,Minatitlán,27.1,13.9,0.0,0.0,82.77,5.1,Cielo nublado,3,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-18,Tecomán,31.9,19.6,0.0,0.0,60.1,5.3,Cielo nublado,3,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
-2026-12-18,Villa de Álvarez,30.3,16.3,0.0,0.0,84.64,5.8,Cielo nublado,3,data/bronce/clima/smn_diario/2026-12-16_063231.json,2026-12-16T06:32:31+00:00
+2026-12-16,Armería,31.3,19.8,0.0,0.0,66.58,5.6,Cielo nublado,0,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-16,Colima,30.1,16.8,0.0,0.0,67.01,5.0,Cielo nublado,0,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-16,Comala,28.7,15.4,0.0,0.0,74.07,4.8,Cielo nublado,0,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-16,Coquimatlán,30.2,16.9,0.0,0.0,66.62,5.0,Cielo nublado,0,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-16,Cuauhtémoc,28.2,14.9,0.0,0.0,73.13,5.2,Cielo nublado,0,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-16,Ixtlahuacán,32.1,17.7,0.0,0.0,65.39,5.3,Cielo nublado,0,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-16,Manzanillo,29.6,21.0,0.0,0.0,68.1,5.9,Cielo nublado,0,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-16,Minatitlán,27.8,13.8,0.0,0.0,73.36,4.4,Cielo nublado,0,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-16,Tecomán,31.6,19.5,0.0,0.0,64.52,5.6,Cielo nublado,0,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-16,Villa de Álvarez,29.8,16.5,0.0,0.0,67.85,5.0,Cielo nublado,0,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-17,Armería,31.7,20.3,0.0,0.0,93.3,5.5,Cielo nublado,1,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-17,Colima,31.2,17.7,0.0,0.0,90.86,5.0,Cielo nublado,1,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-17,Comala,29.8,16.3,0.0,0.0,87.8,4.9,Cielo nublado,1,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-17,Coquimatlán,31.2,17.8,0.0,0.0,92.17,5.0,Cielo nublado,1,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-17,Cuauhtémoc,29.3,15.7,0.0,0.0,86.56,5.0,Cielo nublado,1,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-17,Ixtlahuacán,32.6,18.4,0.0,0.0,91.34,5.3,Cielo nublado,1,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-17,Manzanillo,29.8,21.3,0.0,0.0,90.28,6.3,Cielo nublado,1,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-17,Minatitlán,28.7,15.1,0.0,0.0,90.41,4.5,Cielo nublado,1,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-17,Tecomán,31.9,20.0,0.0,0.0,80.4,5.5,Cielo nublado,1,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-17,Villa de Álvarez,30.9,17.4,0.0,0.0,89.48,5.0,Cielo nublado,1,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-18,Armería,30.8,21.1,0.5,0.0,89.95,5.5,Cielo nublado,2,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-18,Colima,30.3,17.1,3.3,0.0,89.35,4.9,Cielo nublado,2,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-18,Comala,29.0,15.9,4.4,0.0,90.6,4.8,Cielo nublado,2,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-18,Coquimatlán,30.2,17.4,3.4,0.0,89.84,5.0,Cielo nublado,2,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-18,Cuauhtémoc,28.5,15.2,4.2,0.0,88.75,4.9,Cielo nublado,2,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-18,Ixtlahuacán,31.4,19.2,1.1,0.0,90.22,5.4,Cielo nublado,2,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-18,Manzanillo,30.1,21.2,2.6,0.0,89.5,6.2,Cielo nublado,2,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-18,Minatitlán,28.1,14.1,6.8,90.0,91.85,4.9,Cielo nublado,2,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-18,Tecomán,30.9,20.9,0.4,0.0,78.71,5.6,Cielo nublado,2,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-18,Villa de Álvarez,30.1,16.8,3.6,0.0,89.66,4.9,Cielo nublado,2,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-19,Armería,26.6,18.8,0.5,0.0,68.15,7.4,Cielo nublado,3,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-19,Colima,22.8,16.1,3.5,0.0,83.4,5.8,Cielo nublado,3,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-19,Comala,21.2,14.9,4.5,0.0,85.41,5.0,Cielo nublado,3,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-19,Coquimatlán,22.8,16.3,3.5,0.0,80.2,5.8,Cielo nublado,3,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-19,Cuauhtémoc,20.7,14.4,4.5,0.0,85.61,5.1,Cielo nublado,3,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-19,Ixtlahuacán,24.7,17.4,1.1,0.0,78.19,6.0,Cielo nublado,3,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-19,Manzanillo,26.3,19.3,4.6,0.0,67.43,7.2,Cielo nublado,3,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-19,Minatitlán,19.0,14.2,7.1,90.0,82.77,5.1,Cielo nublado,3,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-19,Tecomán,26.3,18.6,0.5,0.0,60.1,7.0,Cielo nublado,3,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00
+2026-12-19,Villa de Álvarez,22.4,15.8,3.7,0.0,84.64,5.6,Cielo nublado,3,data/bronce/clima/smn_diario/2026-12-16_214217.json,2026-12-16T21:42:17+00:00

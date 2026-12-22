@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2026-12-21T21:40:24+00:00",
+  "generado_utc": "2026-12-22T19:54:34+00:00",
   "negocio": "Peluquería de ejemplo",
   "datos_de_ejemplo": true,
   "bronce": {
@@ -68,7 +68,7 @@
     }
   },
   "puerta_de_calidad": {
-    "corrida_utc": "2026-12-21T21:40:22+00:00",
+    "corrida_utc": "2026-12-22T19:54:33+00:00",
     "citas_evaluadas": 26917,
     "citas_validas": 26893,
     "citas_en_cuarentena": 24,
@@ -120,13 +120,13 @@
   },
   "clima": {
     "disponible": true,
-    "registros": 170,
-    "validos": 170,
+    "registros": 180,
+    "validos": 180,
     "cuarentena": 0,
     "desde": "2026-12-08",
-    "hasta": "2026-12-24",
-    "dias_observados": 14,
-    "archivos_bronce": 14,
+    "hasta": "2026-12-25",
+    "dias_observados": 15,
+    "archivos_bronce": 15,
     "completitud_pct": 100.0
   }
 }

@@ -48,3 +48,5 @@ inicio_utc,fin_utc,duracion_s,fuente,estado,registros,nuevos,error,corrida
 2026-12-22T19:54:31+00:00,2026-12-22T19:54:32+00:00,0.6,banxico_inpc_general_nacional,exito,143,0,,51154621116
 2026-12-23T19:35:14+00:00,2026-12-23T19:35:16+00:00,1.7,smn_diario,exito,40,1,,51420289099
 2026-12-23T19:35:16+00:00,2026-12-23T19:35:17+00:00,0.7,banxico_inpc_general_nacional,exito,143,0,,51420289099
+2026-12-24T19:31:04+00:00,2026-12-24T19:31:05+00:00,1.2,smn_diario,exito,40,1,,51653249057
+2026-12-24T19:31:05+00:00,2026-12-24T19:31:06+00:00,0.9,banxico_inpc_general_nacional,exito,143,0,,51653249057
